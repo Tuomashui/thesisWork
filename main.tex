@@ -1,0 +1,91 @@
+%%%%%%%%%%%%%%%%%%%
+%% LUT thesis template for LaTeX
+%%%%%%%%%%%%%%%%%%%
+%% Jouni Ritvanen, jouni.ritvanen@lut.fi
+%%%% tested in Overleaf and standalone LaTeX system
+%%%% Overleaf link: https://www.overleaf.com/read/qxdrdsqcmgmg
+%% Standalone configuration: LUT software center LaTeX tools: 
+%% Miktex 23.1
+%% tested front-ends: TeXworks 0.6.7 / TeXmaker 5.1.3 / TeXstudio 4.3.1
+%% standalone compilation:
+%% pdfLaTeX
+%% biber
+%% makeindex main.nlo -s nomencl.ist -o main.nls   %% for nomenclature
+%% pdfLaTeX
+%%%%%%%%%%%%%%%%%%%
+%% version 0.01/2023.07.21: First devel version
+%% version 0.02/2023.09.04: Second devel version
+%% version 0.03/2023.09.14: Third devel version
+%% version 0.04/2023.09.21: Fourth devel version
+%% version 1.00/2023.10.02: First release version
+%% version 1.01/2023.11.28: Part related to confidentiality is updated
+%% version 1.02/2024.09.04: Instructions and acknowledgements updated
+%% version 1.03/2025.06.03: Instructions added to define PDF meta-data
+%% version 1.04/2025.08.13: Declarations page added
+%%%%%%%%%%%%%%%%%%%
+%% Give first the meta-data for the PDF/A
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% IMPORTANT!!!!                                    %
+%% Mandatory data, update with your own data        %
+%% This data will appear in the pdf file properties %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{filecontents*}[overwrite]{\jobname.xmpdata}
+\Title{Yeast cell distribution estimation from Near-infrared absorbance data using Markov Chain Monte Carlo}
+\Author{Author_firstname Author_lastname}
+\Language{en-GB}
+\Subject{The abstract or short description.}
+\Keywords{template\sep thesis\sep LaTeX}
+\end{filecontents*}
+
+%% Document definition start
+\documentclass[a4paper,oneside,12pt,notitlepage]{article}
+\input{pref}  % settings
+\def\version{1.04/2025.08.13}   % version number
+% give you name here, will be printed on the front page, abstract, and tiivistelmä.
+\def\myname{Tuomas Huilla}
+% give your thesis information here (English), which will be printed on the front page and abstract.
+\def\mytitle{Yeast cell distribution estimation from Near-infrared absorbance data using Markov Chain Monte Carlo}
+\def\mysubtitle{Version \version}       % subtitle
+%%\def\mysubtitle{}                     % no subtitle
+\def\university{Lappeenranta–Lahti University of Technology LUT}
+%\def\school{LUT School of Engineering Sciences}
+%\def\school{LUT Business School}
+\def\school{LUT School of Engineering Science}
+\def\thesisyear{2026}
+%\def\thesistype{Bachelor’s thesis}
+\def\thesistype{Master’s thesis}
+\def\degreeprogramme{Degree Programme in Computational Engineering}
+\def\examinerA{Professor Lassi Roininen}
+\def\examinerB{doctoral scientist Tuomas Sihvonen}
+% give your thesis information here (Finnish), which will be printed on the tiivistelmä.
+\def\mytitleFIN{LUT opinnäytetyöpohja, \LaTeX}
+\def\mysubtitleFIN{Versio \version}
+\def\universityFIN{Lappeenrannan–Lahden teknillinen yliopisto LUT}
+\def\schoolFIN{LUTin insinööritieteiden tiedekunta}
+\def\thesistypeFIN{Kandidaatintyö}
+\def\thesistypeFIN{Diplomityö}
+\def\degreeprogrammeFIN{Laskennallisen tekniikan koulutusohjelma}
+\def\examinerAFIN{Professori Lassi Roininen}
+\def\examinerBFIN{Tutkijatohtori Tuomas Sihvonen}
+\begin{document}            % Document start
+\pagestyle{empty}           % Page layout: empty
+\setlength{\parindent}{0pt} % No indents
+\include{info}              % Add info page, remove or comment out
+\include{nimio}             % Add front page
+\include{abstract}          % Add eng abstract
+\include{tiivistelma}       % Add fin abstract
+\include{acknowledgments}   % Add acknowledgments
+\include{symbols}           % Add nomenclature
+\include{declarations}      % Add declarations
+\pagestyle{fancy}           % Page layout: fancy with page numbers
+\include{toc}               % Add table of content
+\include{lot_lof}           % Add figure and table lists
+\include{ch1}               % Add chapter 1
+\include{ch2}               % Add chapter 2
+\include{ch3}               % Add chapter 3
+\include{ch4}               % Add chapter 4
+\include{ch5}
+\include{conclusions}
+\include{references}        % Add references
+
+\end{document}          % End of document

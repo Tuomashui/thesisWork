@@ -1,0 +1,23 @@
+\babel@toc {english}{}\relax 
+\contentsline {section}{Abstract}{}{section*.1}%
+\babel@toc {finnish}{}\relax 
+\babel@toc {english}{}\relax 
+\contentsline {section}{Acknowledgements}{}{section*.3}%
+\contentsline {section}{Symbols and abbreviations}{}{section*.4}%
+\contentsline {section}{Declarations}{}{section*.5}%
+\contentsline {section}{Lists of figures and tables (optional)}{7}{section*.7}%
+\contentsline {section}{\numberline {1}Introduction}{8}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Backround}{8}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Objectives and delimitations}{8}{subsection.1.2}%
+\contentsline {section}{\numberline {2}Theory}{10}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Fermentation}{10}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Light scattering Mie theory}{10}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Near-infrared absorbance}{13}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Bayesian inverse problem}{14}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Kuinka syvällisesti haluun kirjottaa tästä bayesiläisyydestä ja mcmc:stä?}{14}{subsection.2.5}%
+\contentsline {section}{\numberline {3}Implementation}{16}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Problems tää kappale ei kyllä jää tähän mut kirjottelin mitä mieleen tuli}{16}{subsection.3.1}%
+\contentsline {section}{\numberline {4}Experiments (ehkä leivon myös noi fermentaatiot ja muut tän otsikon alle?) }{17}{section.4}%
+\contentsline {section}{\numberline {5}Results}{18}{section.5}%
+\contentsline {section}{\numberline {6}Conclusions}{19}{section.6}%
+\contentsline {section}{References}{20}{section*.9}%

@@ -1,0 +1,148 @@
+% This section adds chapter 1
+\section{Introduction}
+% example entries for nomenclature. These entries should be given throughout the text right after the symbol is used the first time. If "refpage" option is given, the corresponding page number is shown in nomenclature. The following nomenclature groups are used; A=Latin, B=Greek, C=Subscripts, D=Superscripts, E=Abbreviations, F=Dimensionless. This letter code should be placed first inside the [] brackets. The following letters inside square brackets [] are used to alphabetically sort the symbols and abbreviations in the list. The symbol or abbreviation itself is defined within the curly braces {} after the square brackets. The $$ signs create an equation form, i.e. a variable in italics. Inside the latter brackets, the legend and the unit are defined with the \nounit{} definition. For units, italics can be removed with the \mathrm{} command. See instructions https://www.overleaf.com/learn/latex/Nomenclatures or https://www.ctan.org/pkg/nomencl. 
+% A=Latin letters
+
+\nomenclature[Aa1]{$A$}{area\nomunit{$\mathrm{m^2}$}}
+\nomenclature[Aa2]{$a$}{constant}
+\nomenclature[Acd]{$C_\mathrm{D}$}{drag coefficient}
+\nomenclature[Acp]{$c_p$}{specific heat capacity at constant pressure\nomunit{$\mathrm{J/(kgK)}$}}
+\nomenclature[Acv]{$c_v$}{specific heat capacity at constant volume\nomunit{$\mathrm{J/(kgK)}$}}
+\nomenclature[Ad]{$d$}{diameter\nomunit{$\mathrm{m}$}}
+\nomenclature[AF]{$\mathbf{F}$}{force vector\nomunit{$\mathrm{N}$}}
+\nomenclature[Af]{$f$}{frequency\nomunit{$\mathrm{1/s,Hz}$}}
+\nomenclature[Ag]{$g$}{acceleration due to gravity\nomunit{$\mathrm{m/s^2}$}}
+\nomenclature[Ah]{$h$}{heat transfer coefficient\nomunit{$\mathrm{W/(m^2K)}$}}
+%\nomenclature[Ah2]{$h$}{specific enthalpy\nomunit{$\mathrm{J/kg}$}}
+\nomenclature[Aj]{$\mathbf{j}$}{flux vector\nomunit{$\mathrm{m/s}$}}
+\nomenclature[AL]{$L$}{characteristic length\nomunit{$\mathrm{m}$}}
+\nomenclature[Al]{$l$}{length\nomunit{$\mathrm{m}$}}
+\nomenclature[AM]{$M$}{torque\nomunit{$\mathrm{Nm}$}}
+\nomenclature[Am]{$m$}{mass\nomunit{$\mathrm{kg}$}}
+\nomenclature[AN]{$N$}{number of particles}
+\nomenclature[An2]{$\mathbf{n}$}{unit normal vector}
+\nomenclature[Ap]{$p$}{pressure\nomunit{$\mathrm{Pa}$}}
+\nomenclature[Aq]{$q$}{heat flux\nomunit{$\mathrm{W/m^2}$}}
+\nomenclature[Aqm]{$q_\mathrm{m}$}{mass flow rate\nomunit{$\mathrm{kg/s}$}}
+\nomenclature[Ar]{$r$}{radius\nomunit{$\mathrm{m}$}}
+\nomenclature[AT]{$T$}{temperature\nomunit{$\mathrm{K}$}}
+\nomenclature[At]{$t$}{time\nomunit{$\mathrm{s}$}}
+\nomenclature[AV]{$V$}{volume\nomunit{$\mathrm{m^3}$}}
+\nomenclature[Av]{$v$}{velocity magnitude\nomunit{$\mathrm{m/s}$}}
+\nomenclature[Av2]{$\mathbf{v}$}{velocity vector\nomunit{$\mathrm{m/s}$}}
+\nomenclature[Ax]{$x$}{x-coordinate (width)\nomunit{$\mathrm{m}$}}
+\nomenclature[Ay]{$y$}{y-coordinate (depth)\nomunit{$\mathrm{m}$}}
+\nomenclature[Az]{$z$}{z-coordinate (height)\nomunit{$\mathrm{m}$}}
+% B=Greek symbols
+%\nomenclature[Ba]{$\alpha$}{thermal expansion coefficient\nomunit{$\mathrm{1/K}$}}
+\nomenclature[Ba]{$\alpha$}{(alfa)\nomunit{$\mathrm{1/K}$}}
+\nomenclature[Bb]{$\beta$}{(beta)}
+\nomenclature[BG]{$\Gamma$}{(Gamma)}
+\nomenclature[Bg]{$\gamma$}{(gamma)}
+\nomenclature[BD1]{$\Delta$}{(Delta) usually used for change/difference}
+\nomenclature[BD2]{$\varDelta$}{(varDelta)}
+\nomenclature[Bd3]{$\delta$}{(delta) notice the difference to $\partial$ (partial differential)}
+\nomenclature[Be1]{$\epsilon$}{(epsilon)}
+\nomenclature[Be2]{$\upepsilon$}{(upepsilon)}
+\nomenclature[Bz]{$\zeta$}{(zeta)}
+\nomenclature[Be3]{$\eta$}{(eta)}
+\nomenclature[Bth]{$\theta$}{(theta)}
+\nomenclature[BTh]{$\Theta$}{(Theta)}
+\nomenclature[Bth2]{$\vartheta$}{(vartheta)}
+\nomenclature[Bi]{$\iota$}{(iota)}
+\nomenclature[Bk]{$\kappa$}{(kappa)}
+\nomenclature[BL]{$\Lambda$}{(Lambda)}
+\nomenclature[Bl]{$\lambda$}{(lambda)}
+\nomenclature[Bm]{$\mu$}{(mu)}
+\nomenclature[Bm2]{$\upmu$}{(upmu)}
+\nomenclature[Bn]{$\nu$}{(nu)}
+\nomenclature[BX]{$\Xi$}{(Xi)}
+\nomenclature[Bx]{$\xi$}{(xi)}
+\nomenclature[BP]{$\Pi$}{(Pi)}
+\nomenclature[Bp]{$\pi$}{(pi) e.g. pressure ratio, note the difference with (uppi) constant $\uppi=3.14\ldots$}
+\nomenclature[Br]{$\rho$}{(rho)}
+\nomenclature[Br2]{$\uprho$}{(uprho)}
+\nomenclature[BS]{$\Sigma$}{(Sigma)}
+\nomenclature[Bs]{$\sigma$}{(sigma)}
+\nomenclature[Bs2]{$\varsigma$}{(varsigma)}
+\nomenclature[Bta]{$\tau$}{(tau)}
+\nomenclature[Bu]{$\upsilon$}{(upsilon)}
+\nomenclature[Bph]{$\phi$}{(phi)}
+\nomenclature[BPh]{$\Phi$}{(Phi)}
+\nomenclature[Bph2]{$\varphi$}{(varphi)}
+\nomenclature[BX]{$\chi$}{(chi)}
+\nomenclature[BPs]{$\Psi$}{(Psi)}
+\nomenclature[Bps]{$\psi$}{(psi)}
+\nomenclature[BO]{$\Omega$}{(Omega)}
+\nomenclature[Bo]{$\omega$}{(omega)}
+% C=Subscripts
+\nomenclature[Ce]{eff}{effective}
+\nomenclature[Cma]{max}{maximum}
+\nomenclature[Cmi]{min}{minimum}
+\nomenclature[Cg]{g}{gas}
+\nomenclature[Ct]{tot}{total}
+\nomenclature[Cp]{p}{particle}
+\nomenclature[Cs]{s}{solid}
+\nomenclature[Cl]{l}{liquid}
+% D=Superscripts
+\nomenclature[Dp]{p}{partial layer}
+\nomenclature[Ds]{*}{dimensionless}
+% E=Abbreviations
+\nomenclature[E2]{2D}{two dimensional}
+\nomenclature[E3]{3D}{three dimensional}
+\nomenclature[Ec]{CFD}{computational fluid dynamics}
+\nomenclature[El]{LES}{large eddy simulation}
+\nomenclature[Ep]{PDF}{probability density function}
+% F=Dimensionless
+\nomenclature[FAr]{Ar}{Archimedes number}
+\nomenclature[FBi]{Bi}{Biot number}
+\nomenclature[FFO]{Fo}{Fourier number}
+\nomenclature[FGr]{Gr}{Grashof number}
+\nomenclature[FNu]{Nu}{Nusselt number}
+\nomenclature[FPr]{Pr}{Prandtl number}
+\nomenclature[FRe]{Re}{Reynolds number}
+\nomenclature[FSh]{Sh}{Sherwood number}
+\nomenclature[FSt1]{St}{Stanton number}
+\nomenclature[FSte]{Ste}{Stefan number}
+\nomenclature[FStk]{Stk}{Stokes number}
+
+
+\subsection{Backround}
+Near-infrared (NIR) is widely used in the chemical industry for process monitoring and control.
+NIR spectroscopy is a non-destructive and rapid analytical technique 
+that can provide absorbance information about the chemical composition and physical properties of materials.
+However, often the solutions are not clear and some particles are bigger than the wavelength of light, which causes 
+light to scatter.
+Light scattering is a phenomenon that occurs when light interacts with particles or surfaces,
+resulting in the redirection of light in different directions.
+Different sizes of particles scatter light differently and often make the NIR spectra difficult to interpret.
+
+Scattering of light is one of the most common methods for estimating particle sizes in aqueous solutions by 
+using two detectors and measuring the scattering at different angles with same the wavelength of the light and comparing the
+results with known theoretical models. If the particle size is smaller than the wavelength of light,
+Rayleigh scattering can be used to estimate the particle size, and if the particle size is larger than the wavelength of light, 
+Mie scattering can be used for the purpose.
+
+Sometimes it is not possible to use two detectors and measure the scattering at different angles, 
+but it is possible to measure the scattering at different wavelengths with the same detector. 
+The problem can be solved as an inverse problem, where the particle size distribution is estimated from the measured scattering data using
+Mie scattering theory and Markov Chain Monte Carlo (MCMC) methods.  
+This study aims to provide a method for estimating particle size distribution in aqueous solutions by using Mie scattering theory
+ with respect to wavelengths rather than scattering angles.
+
+ This study will focus on the yeast cells size distribution and fermentation. 
+ Yeast cells are studied in many fields, including food and beverage production, therefore,
+ it is well known how the yeast cells behave in different environments. 
+
+
+ \subsection{Objectives and delimitations}
+ Objective of this study is to estimate the yeast cell size distribution 
+ from the NIR absorbance data using MCMC methods
+ together with Mie scattering theory.
+ 
+ One major limitation of this study is that the yeast cells are assumed to be spherical, which is not the case in reality,
+ but it is a common assumption in many studies, because it allows the use of Mie scattering theory, 
+ which is based on the assumption of spherical particles. Some mathematical models have been developed to estimate the scattering
+ of light from non-spherical particles, but they are often more complex and require more computational resources.
+
+\clearpage  % This command will start the next section from the new page

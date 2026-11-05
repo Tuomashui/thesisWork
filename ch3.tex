@@ -1,0 +1,32 @@
+%% This section adds chapter 3
+\section{Implementation}
+Goal was to use raw absorbance data to estimate the yeast cell distribution. 
+The raw absorbance data was collected with the NIR spectrometer. 
+The was then formed into a matrix, where each row represents a sample and each column represents a wavelength.
+then from Mie theory, the scattering intensity was calculated for each sample and wavelength.
+Mie theory was calculated with yeast refractive index being $1.41$ for living yeast cells.
+Mie scattering was calculated for yeast cell diameters ranging from $0.1 \mu m$ to $20 \mu m$ 
+with a step size of $0.1 \mu m$.
+
+
+All the codes were written in MATLAB. For the MCMC, the Adaptive Metropolis-Hastings algorithm was 
+used to estimate the posterior distribution of the parameters of interest. Parameters of interest were the 
+yeast cell distribution cell diameter and variance, which was modeled as a log-normal distribution.
+Also the initial concentration was estimated as a parameter $I_0$.
+
+\subsection{Problems tää kappale ei kyllä jää tähän mut kirjottelin mitä mieleen tuli}
+How the scattering intensity can be applied to the absorbance data, without losing information?
+
+can the scattering be normalized?
+
+Does the scattering intensity have a linear relationship with the absorbance data?
+
+Can the scattering intensity estimate also the initial concentration of the yeast cells?
+
+How to discretize the particle radius
+
+
+
+\clearpage  % This command will start the next section from the new page
+
+

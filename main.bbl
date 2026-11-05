@@ -1,0 +1,61 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{vanDeHulst1981}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=cb00d3b99a40380d1cc806b63409c286}{%
+           family={Hulst},
+           familyi={H\bibinitperiod},
+           given={H.\bibnamedelimi C.},
+           giveni={H\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0,
+           prefix={van\bibnamedelima de},
+           prefixi={v\bibinitperiod\bibinitdelim d\bibinitperiod},
+           prefixun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Dover Publications}%
+      }
+      \strng{namehash}{cb00d3b99a40380d1cc806b63409c286}
+      \strng{fullhash}{cb00d3b99a40380d1cc806b63409c286}
+      \strng{fullhashraw}{cb00d3b99a40380d1cc806b63409c286}
+      \strng{bibnamehash}{cb00d3b99a40380d1cc806b63409c286}
+      \strng{authorbibnamehash}{cb00d3b99a40380d1cc806b63409c286}
+      \strng{authornamehash}{cb00d3b99a40380d1cc806b63409c286}
+      \strng{authorfullhash}{cb00d3b99a40380d1cc806b63409c286}
+      \strng{authorfullhashraw}{cb00d3b99a40380d1cc806b63409c286}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{0-486-64228-3}
+      \field{title}{Light Scattering by Small Particles}
+      \field{year}{1981}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
