@@ -51,6 +51,24 @@ circumference and the wavelength in the surrounding medium, while $m$
 describes the refractive index contrast between the particle and its
 surrounding medium.
 
+
+The infinite Mie series is truncated in numerical calculations. The
+maximum required multipole order can be estimated from the size parameter
+using
+
+\begin{align}
+n_{\max}
+&\approx
+x+4x^{1/3}+2.
+\end{align}
+
+This approximation provides a sufficient number of terms for evaluating
+the Mie series for a given particle size and wavelength. As the size
+parameter increases, higher-order multipole contributions become
+significant and a larger value of $n_{\max}$ is therefore required.
+
+
+
 The Mie solution is expressed in terms of Riccati--Bessel functions.
 The functions used in the formulation are defined as
 
@@ -69,9 +87,9 @@ $y_n(x)$ is the spherical Bessel function of the second kind, and
 $h_n^{(1)}(x)$ is the spherical Hankel function of the first kind.
 The index $n$ denotes the order of the corresponding spherical functions.
 The functions $\psi_n$ and $\xi_n$ are the Riccati--Bessel and
-Riccati--Hankel functions, respectively.
+Riccati-Hankel functions, respectively.
 
-The derivatives of the Riccati--Bessel and Riccati--Hankel functions
+The derivatives of the Riccati-Bessel and Riccati--Hankel functions
 with respect to their argument are given by
 
 \begin{align}
@@ -89,8 +107,7 @@ $n$th multipole order to the scattered electromagnetic field. They are
 obtained from the boundary conditions at the particle surface:
 
 \begin{align}
-a_n &=
-\frac{
+a_n &=\frac{
 m\psi_n(mx)\psi_n'(x)
 -
 \psi_n(x)\psi_n'(mx)
@@ -176,19 +193,25 @@ the two components,
 \begin{align}
 I_{\mathrm{sca}}(\theta)
 &=
-\frac{\lambda_m}{4\pi^2}
+\frac{1}{x^2}
 \left(
 |S_1(\theta)|^2+
 |S_2(\theta)|^2
 \right).
 \end{align}
 
-The scattering cross section $C_{\mathrm{sca}}$ describes the effective
+The extinction cross section is the sum of the scattering and absorbance cross sections,
+\begin{equation}
+Q_{\mathrm{ext}} 
+= 
+Q_{\mathrm{sca}} + Q_{\mathrm{abs}}
+\end{equation}
+The scattering cross section $Q_{\mathrm{sca}}$ describes the effective
 area of the particle responsible for scattering. It is obtained by
 summing the contributions from all multipole orders,
 
 \begin{align}
-C_{\mathrm{sca}}
+Q_{\mathrm{sca}}
 &=
 \frac{2}{x^2}
 \sum_{n=1}^{n_{\max}}
@@ -198,20 +221,17 @@ C_{\mathrm{sca}}
 \right).
 \end{align}
 
-The infinite Mie series is truncated in numerical calculations. The
-maximum required multipole order can be estimated from the size parameter
-using
 
 \begin{align}
-n_{\max}
-&\approx
-x+4x^{1/3}+2.
+Q_{\mathrm{ext}}
+&=
+\frac{2}{x^2}
+\sum_{n=1}^{n_{\max}}
+(2n+1)
+\left( \Re(a_n + b_n)
+\right).
 \end{align}
 
-This approximation provides a sufficient number of terms for evaluating
-the Mie series for a given particle size and wavelength. As the size
-parameter increases, higher-order multipole contributions become
-significant and a larger value of $n_{\max}$ is therefore required.
 
 
 
@@ -229,29 +249,18 @@ In this study the absorbance is measured with Flame-NIR spectrometer.
 The spectrometer has got a light source and a detector. 
 The wavelength region of the spectrometer is $0.956-1.702\mu$m and the detector is a InGaAs detector. 
 and the light source is a halogen lamp which provides non-polarized light.
-\subsection{Bayesian inverse problem}
 
+
+\subsection{Bayesian inverse problem}
 In this study the inverse problem is solved using Bayesian inference. 
 \begin{equation}
-    I(\lambda) = \frac{I_0 \displaystyle\int_{r_{\min}}^{r_{\max}} I_{\mathrm{sca}}(\lambda, r) \cdot \mathcal{LN}(r) \,dr}
-    {2k^2 \displaystyle\int_{r_{\min}}^{r_{\max}} Q_{\mathrm{sca}}(r)\,\pi r^2\,dr}.
+    I(\lambda) = I_0 \displaystyle\int_{r_{\min}}^{r_{\max}} I_{\mathrm{sca}}(\lambda, r) \cdot \mathcal{LN}(r) \,dr + B
 \end{equation}
 
 where $I(\lambda)$ is the measured scattering intensity at wavelength $\lambda$, 
 $I_{\mathrm{sca}}(\lambda, r)$ is the Mie scattering intensity for a particle of radius $r$ 
 at wavelength $\lambda$, and $\mathcal{LN}(r)$ is the log-normal particle size distribution function. 
-The goal is to estimate the particle size distribution $ \mathcal{LN}(r)$ from the measured scattering data $I(\lambda)$.
-
-The $I_{\mathrm{sca}}$ is obtained from the Mie scattering theory as:
-\begin{equation}
-    I_{\mathrm{sca}}(\lambda, r) = \frac{\lambda_m}{4\pi^2} \left( |S_1(\theta)|^2 + |S_2(\theta)|^2 \right),
-\end{equation}
-
-
-The $Q_{\mathrm{sca}}(r)$ is the scattering efficiency factor, which is calculated as:
-\begin{equation}
-    Q_{\mathrm{sca}}(r) = \frac{C_{\mathrm{sca}}(r)}{\pi r^2},
-\end{equation}
+The goal is to estimate the particle size distribution $ \mathcal{LN}(r)$ from the measured absorbance data $I(\lambda)$.
 
 Tähän alle ajattelin kirjotella miten nuo kulmaintegraalit 
 on johdettu tuosta Mie-teoriasta josta pääsee aasin siltana itse tohon inversio ongelmaan.
