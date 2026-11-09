@@ -232,6 +232,22 @@ Q_{\mathrm{ext}}
 \right).
 \end{align}
 
+The NIR detection area is limited 
+and therefore the scattering cross section is integrated 
+over the detector's angular range to obtain one
+value for each wavelength in the forward scattering 
+cross section $Q_{\mathrm{FS}}$,
+
+\begin{align}
+    Q_{\mathrm{FS}}(\lambda_i) 
+    = \frac{1}{x^2} \int_{\theta_{\mathrm{\min}}}^{\theta_{\mathrm{\max}}}
+    I_{\mathrm{sca}}(\theta) \sin\theta \, d\theta,
+\end{align}
+
+where the $\theta_{\mathrm{\min}} = 0^{\circ}$ and $\theta_{\mathrm{\max}} = \arcsin(\frac{\mathrm{NA}}{\mathrm{m_{water}}})$ is the 
+half cone angular range of the NIR detector with numerical aperture from the Flame-NIR data sheet (~\cite{oceanOptics2016})
+(NA) 0.22 
+ and refractive index $m_{water}=1.331$. 
 
 
 
@@ -252,68 +268,14 @@ and the light source is a halogen lamp which provides non-polarized light.
 
 
 \subsection{Bayesian inverse problem}
-In this study the inverse problem is solved using Bayesian inference. 
+The goal is to estimate the particle size distribution $ \mathcal{LN}(\mu, \sigma, r)$ 
+parameters from the measured NIR absorbance data $I(\lambda)$.
+
 \begin{equation}
-    I(\lambda) = I_0 \displaystyle\int_{r_{\min}}^{r_{\max}} I_{\mathrm{sca}}(\lambda, r) \cdot \mathcal{LN}(r) \,dr + B
+    I(\lambda) = I_0 \displaystyle\int_{r_{\min}}^{r_{\max}} \pi r^2(Q_{\mathrm{ext}}-Q_{\mathrm{FS}})(\lambda, r) \cdot \mathcal{LN}(\mu, \sigma, r) \,dr + B,
 \end{equation}
 
-where $I(\lambda)$ is the measured scattering intensity at wavelength $\lambda$, 
-$I_{\mathrm{sca}}(\lambda, r)$ is the Mie scattering intensity for a particle of radius $r$ 
-at wavelength $\lambda$, and $\mathcal{LN}(r)$ is the log-normal particle size distribution function. 
-The goal is to estimate the particle size distribution $ \mathcal{LN}(r)$ from the measured absorbance data $I(\lambda)$.
-
-Tähän alle ajattelin kirjotella miten nuo kulmaintegraalit 
-on johdettu tuosta Mie-teoriasta josta pääsee aasin siltana itse tohon inversio ongelmaan.
-
-
-\subsection{Kuinka syvällisesti haluun kirjottaa tästä bayesiläisyydestä ja mcmc:stä?}
-Posterior distribution is a probability distribution that represents 
-the uncertainty about a parameter after observing data. 
-It combines prior beliefs about the parameter with the likelihood of the observed data given the parameter. 
-The posterior distribution is obtained using Bayes' theorem, 
-which states that the posterior is proportional to the product of the prior and the likelihood.
-
-Negative log likelihood:
-\begin{align}
-\frac{N}{2}\log(2\pi) + N\log(\sigma)+ \frac{1}{2\sigma^2}\sum_{n=1}^{N} \left(y(t_n)-f(t_n;A_0,\theta)\right)^2
-\end{align}
-
-prior distribution:
-\begin{align}
-p(\theta) = \frac{1}{\sqrt{2\pi}\sigma_\theta} \exp\left(-\frac{(\theta-\mu_\theta)^2}{2\sigma_\theta^2}\right)
-\end{align} 
-
-The Adaptive Metropolis-Hastings algorithm is a Markov Chain Monte Carlo (MCMC) 
-method used for sampling from complex probability distributions. 
-It is an extension of the traditional Metropolis-Hastings algorithm
-that adapts the proposal distribution based on the samples generated during the sampling process.
-The algorithm was implemented in MATLAB and used to estimate the posterior distribution of the parameters of interest.
-The algorithm can be summarized in the following LateX pseudocode:
-
-
-\begin{algorithm}[H]
-    \SetAlgoLined
-    \KwResult{Posterior distribution of parameters $p(\theta \mid y)$}
-    Initialize $\theta^{(0)}$ and $\Sigma^{(0)}$\;
-    \For{$t = 1$ \KwTo $T$}{
-        Draw $\theta^* \sim q(\theta^* \mid \theta^{(t-1)}, \Sigma^{(t-1)})$\;
-        Calculate the acceptance probability:
-        $\alpha = \min\left\{1,
-        \frac{p(\theta^* \mid y)\,
-        q(\theta^{(t-1)} \mid \theta^*)}
-        {p(\theta^{(t-1)} \mid y)\,
-        q(\theta^* \mid \theta^{(t-1)})}
-        \right\}$\;
-        Generate $u \sim \mathcal{U}(0,1)$\;
-        \eIf{$u < \alpha$}{
-            Accept: $\theta^{(t)} = \theta^*$\;
-        }{
-            Reject: $\theta^{(t)} = \theta^{(t-1)}$\;
-        }
-        Update $\Sigma^{(t)}$ using the samples generated so far\;
-    }
-    \caption{Adaptive Metropolis-Hastings algorithm}
-\end{algorithm}
-
-
+where the effective cross section was defined as $\pi r^2(Q_{\mathrm{ext}}-Q_{\mathrm{FS}})(\lambda, r)$.
+The parameter \(I_0\) scales the particle contribution, and the parameter 
+$B$ accounts for a wavelength-independent offset.
 \clearpage  % This command will start the next section from the new page

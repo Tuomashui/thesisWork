@@ -19,6 +19,52 @@
 
 \refsection{0}
   \datalist[entry]{nyt/global//global/global/global}
+    \entry{genc2023}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=f1ef2873a72d69376da80025fdd1e28c}{%
+           family={Genc},
+           familyi={G\bibinitperiod},
+           given={Sinan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=caa837bbff5ebd8434e0c51c516e9853}{%
+           family={Icoz},
+           familyi={I\bibinitperiod},
+           given={Kutay},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fd2e7ea49711412e3820a026e3261b5f}{%
+           family={Erdem},
+           familyi={E\bibinitperiod},
+           given={Talha},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3628d06e9e12874ed09d8dc47b7021ba}
+      \strng{fullhash}{3628d06e9e12874ed09d8dc47b7021ba}
+      \strng{fullhashraw}{3628d06e9e12874ed09d8dc47b7021ba}
+      \strng{bibnamehash}{3628d06e9e12874ed09d8dc47b7021ba}
+      \strng{authorbibnamehash}{3628d06e9e12874ed09d8dc47b7021ba}
+      \strng{authornamehash}{3628d06e9e12874ed09d8dc47b7021ba}
+      \strng{authorfullhash}{3628d06e9e12874ed09d8dc47b7021ba}
+      \strng{authorfullhashraw}{3628d06e9e12874ed09d8dc47b7021ba}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Royal Society Open Science}
+      \field{number}{8}
+      \field{title}{Numerical analysis and experimental verification of optical scattering from microplastics}
+      \field{volume}{10}
+      \field{year}{2023}
+      \field{pages}{230586}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1098/rsos.230586
+      \endverb
+    \endentry
     \entry{vanDeHulst1981}{book}{}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=cb00d3b99a40380d1cc806b63409c286}{%
@@ -54,6 +100,42 @@
       \field{isbn}{0-486-64228-3}
       \field{title}{Light Scattering by Small Particles}
       \field{year}{1981}
+    \endentry
+    \entry{oceanOptics2016}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a9e561fb3f55673033be78d02cad21c5}{%
+           family={{Ocean Optics, Inc.}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Dunedin, FL}%
+      }
+      \list{organization}{1}{%
+        {Ocean Optics, Inc.}%
+      }
+      \strng{namehash}{a9e561fb3f55673033be78d02cad21c5}
+      \strng{fullhash}{a9e561fb3f55673033be78d02cad21c5}
+      \strng{fullhashraw}{a9e561fb3f55673033be78d02cad21c5}
+      \strng{bibnamehash}{a9e561fb3f55673033be78d02cad21c5}
+      \strng{authorbibnamehash}{a9e561fb3f55673033be78d02cad21c5}
+      \strng{authornamehash}{a9e561fb3f55673033be78d02cad21c5}
+      \strng{authorfullhash}{a9e561fb3f55673033be78d02cad21c5}
+      \strng{authorfullhashraw}{a9e561fb3f55673033be78d02cad21c5}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Document 225-20000-000-11-201604}
+      \field{title}{{Flame-NIR} Miniature Spectrometer User Manual}
+      \field{year}{2016}
+      \verb{urlraw}
+      \verb https://www.oceanoptics.com/wp-content/uploads/2024/12/FlameNIR.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.oceanoptics.com/wp-content/uploads/2024/12/FlameNIR.pdf
+      \endverb
     \endentry
   \enddatalist
 \endrefsection

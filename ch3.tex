@@ -1,18 +1,62 @@
 %% This section adds chapter 3
 \section{Implementation}
-Goal was to use raw absorbance data to estimate the yeast cell distribution. 
-The raw absorbance data was collected with the NIR spectrometer. 
-The was then formed into a matrix, where each row represents a sample and each column represents a wavelength.
-then from Mie theory, the scattering intensity was calculated for each sample and wavelength.
-Mie theory was calculated with yeast refractive index being $1.41$ for living yeast cells.
-Mie scattering was calculated for yeast cell diameters ranging from $0.1 \mu m$ to $20 \mu m$ 
-with a step size of $0.1 \mu m$.
+All the codes were written in MATLAB. For the MCMC, the delayed rejection adaptive Metropolis-Hastings (DRAM) algorithm was 
+used to estimate the posterior distribution of the parameters of interest. 
+
+delayed rejection adaptive Metropolis-Hastings (DRAM) algorithm is a Markov chain Monte Carlo (MCMC) 
+method that combines the delayed rejection 
+and adaptive Metropolis algorithms to improve the efficiency of sampling 
+from complex posterior distributions. 
+The DRAM algorithm is particularly useful for Bayesian inference problems 
+where the posterior distribution may be multimodal or have strong correlations between parameters.
+
+\begin{algorithm}[H]
+\caption{Delayed Rejection Adaptive Metropolis-Hastings (DRAM) algorithm}
+
+\begin{align*}
+&\boldsymbol{\beta}=(\mu,I_0,\sigma,\log\sigma_n,b)^\top \\[4pt]
+&\textbf{for } t=1,\ldots,T: \\
+&\quad x\gets\boldsymbol{\beta}_{t-1},\qquad C\gets C_{t-1} \\
+&\quad y\sim\mathcal{N}(x,C),\qquad u_1\sim\mathcal{U}(0,1) \\
+&\quad \textbf{if } u_1<\alpha_1(x,y): \\
+&\qquad \boldsymbol{\beta}_t\gets y \\
+&\quad \textbf{else}: \\
+&\qquad z\sim\mathcal{N}(x,\gamma^2 C),\qquad u_2\sim\mathcal{U}(0,1) \\
+&\qquad \boldsymbol{\beta}_t\gets
+  \begin{cases}
+    z, & u_2<\alpha_2(x,y,z),\\
+    x, & \text{otherwise}
+  \end{cases} \\
+&\quad C_t\gets
+  \begin{cases}
+    \dfrac{2.4^2}{d}\operatorname{Cov}
+    (\boldsymbol{\beta}_0,\ldots,\boldsymbol{\beta}_t)
+    +\varepsilon I_d, & \text{adaptation step},\\
+    C, & \text{otherwise}
+  \end{cases} \\
+&\textbf{end for}
+\end{align*}
+\end{algorithm}
 
 
-All the codes were written in MATLAB. For the MCMC, the Adaptive Metropolis-Hastings algorithm was 
-used to estimate the posterior distribution of the parameters of interest. Parameters of interest were the 
-yeast cell distribution cell diameter and variance, which was modeled as a log-normal distribution.
-Also the initial concentration was estimated as a parameter $I_0$.
+
+And the acceptance
+\begin{align*}
+q_C(v\mid u) &= \mathcal{N}(v;u,C), 
+\\
+\alpha_1(x,y) &= \min\left\{1,\frac{\pi(y)}{\pi(x)}\right\}, 
+\\
+\alpha_2(x,y,z) &=
+\begin{cases}
+0, & \pi(z)=0,\\[4pt]
+\min\left\{1,
+\frac{\pi(z)q_C(y\mid z)[1-\alpha_1(z,y)]}
+     {\pi(x)q_C(y\mid x)[1-\alpha_1(x,y)]}
+\right\}, & \pi(z)>0.
+\end{cases}
+\end{align*}
+
+
 
 \subsection{Problems tää kappale ei kyllä jää tähän mut kirjottelin mitä mieleen tuli}
 How the scattering intensity can be applied to the absorbance data, without losing information?
