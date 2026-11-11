@@ -2,22 +2,36 @@
 \section{Theory}
 
 \subsection{Fermentation}
- \begin{wrapfigure}{r}{0.6\textwidth}
-    \centering
-    \includegraphics[width=\linewidth]{figs/rawAbsorbance.pdf}
-    \caption{Raw fermentation NIR-absorbance spectra with $t_0$ being the beginning of measurements, 
-    $t_{800}$ is when the yeast cells have submerged to the solution, 
-    $t_{5000}$ is when the yeast cells are budding and 
-    $t_{8500}$ is when the fermentation has ended and the yeast cells start to die}
-\end{wrapfigure}
 
 
-Fermentation is a process where yeast cells eat sugars in aqueous solutions and as an by-product comes ethanol and carbon dioxide. 
+
+Fermentation is a process where the yeast cells eat sugars in aqueous solutions and as an by-product comes mainly ethanol and carbon dioxide
+this is shown in the Equation (\ref{eq:fermentation}). 
 Yeast cells eating the sugars is a very complex process and includes various steps on how the yeast cell processes the sugar.
-As yeast cells eat the sugars they become larger and eventually split in to two smaller cells. This is so called cell budding, 
-which is relevant for this study, because the yeast cells are not all the same size and they are constantly changing their size.
+As yeast cells eat the sugars they become larger and eventually split in to two smaller cells, which is called cell budding.
 
 
+\begin{figure}[htbp]
+    \centering
+    \begin{subfigure}[t]{0.5\linewidth}
+        \vspace{0pt}
+        \centering
+        \includegraphics[width=\linewidth]{figs/rawAbsorbance.pdf}
+        \caption{Raw fermentation NIR-absorbance spectra. At $t_0$,
+        measurements begin. At $t_{950}$, the yeast cells have submerged
+        in the solution. At $t_{3500}$, the yeast cells are budding.
+        At $t_{8000}$, fermentation has ended and the cells begin to die.}\label{fig:raw-absorbance}
+    \end{subfigure}\hfill%
+    \begin{subfigure}[t]{0.5\linewidth}
+        \vspace{0pt}
+        \centering
+        \includegraphics[width=\linewidth]{figs/one_wvl_time.pdf}
+        \caption{Absorbance at $0.956\,\mu\mathrm{m}$ with the
+        corresponding time points $t_0$, $t_{950}$, $t_{3500}$,
+        and $t_{8000}$.}\label{fig:one-wavelength}
+    \end{subfigure}
+\caption{NIR absorbance during fermentation.}\label{fig:fermentation}
+\end{figure}
 
 \begin{equation}
     \ce{C_6H_{12}O_6 ->  2 C_2H_5OH + 2 CO_2}
@@ -26,14 +40,21 @@ which is relevant for this study, because the yeast cells are not all the same s
 
 
 From literature we know that first the yeast cells sink to the bottom and 
-consume sugar and once that is done they start to move and start the cell budding process. The $CO_2$ 
-produced in the fermentation process is a gas and will rise to the top of the solution and escape from the solution, 
-making the solution move and mix constantly.
+consume sugar and once that is done they start to move and start the cell budding process that is shown in the Figure 
+~\ref{fig:fermentation}\subref{fig:one-wavelength}. The byproduct $CO_2$ 
+produced in the fermentation process is mainly gas and will escape from the solution, 
+making the it move and mix constantly which can be clearly seen in the Figure ~\ref{fig:fermentation}\subref{fig:one-wavelength} around $t_{3500}$. 
+The large deviation of the data is mainly from the $CO_2$ bubbles that are sticking to the NIR probe lens.
+
+As the yeast cells consume the sugar and start to bud, the NIR absorbance baseline starts to drift, because of the 
+Mie scattering. When some of the yeast cells are 
+larger than others this will create a nonlinear baseline drift.
+
 
 
 \subsection{Light scattering Mie theory}
 Mie scattering describes the scattering of electromagnetic radiation by spherical
-particles [\cite{vanDeHulst1981}]. It is applicable when the particle size is comparable to or larger
+particles (\cite{vanDeHulst1981}). It is applicable when the particle size is comparable to or larger
 than the wavelength of the incident radiation. The scattering problem is
 described using the size parameter and the relative refractive index,
 
@@ -145,9 +166,8 @@ angular functions $\pi_n(\theta)$ and $\tau_n(\theta)$,
 where $P_n^1$ denotes the associated Legendre function of the first kind
 and $\theta$ is the scattering angle.
 
-The angular scattering amplitudes $S_1(\theta)$ and $S_2(\theta)$ are
-obtained by summing the contributions of all multipole orders up to
-$n_{\max}$:
+ For numerical evaluation the angular scattering amplitudes 
+ $S_1(\theta)$ and $S_2(\theta)$ are truncated sums at order $n_{\max}$:
 
 \begin{align}
 S_1(\theta)
@@ -200,55 +220,58 @@ I_{\mathrm{sca}}(\theta)
 \right).
 \end{align}
 
-The extinction cross section is the sum of the scattering and absorbance cross sections,
+The extinction cross section is the sum of the scattering and
+absorption cross sections. Dividing each cross section by the
+projected area $\pi r^2$ of a spherical particle of radius $r$ gives
+the corresponding dimensionless efficiency factor, $Q_i = C_i/(\pi r^2)$. Thus,
+
 \begin{equation}
-Q_{\mathrm{ext}} 
-= 
-Q_{\mathrm{sca}} + Q_{\mathrm{abs}}
+    Q_{\mathrm{ext}} = Q_{\mathrm{sca}} + Q_{\mathrm{abs}}.
 \end{equation}
-The scattering cross section $Q_{\mathrm{sca}}$ describes the effective
-area of the particle responsible for scattering. It is obtained by
-summing the contributions from all multipole orders,
 
-\begin{align}
-Q_{\mathrm{sca}}
-&=
-\frac{2}{x^2}
-\sum_{n=1}^{n_{\max}}
-(2n+1)
-\left(
-|a_n|^2+|b_n|^2
-\right).
-\end{align}
+The scattering efficiency $Q_{\mathrm{sca}}$ accounts for light
+scattered in all directions, while the absorption efficiency
+$Q_{\mathrm{abs}}$ accounts for energy absorbed by the particle (\cite{kerker1969}).
+In Mie theory, the scattering and extinction efficiencies are
+computed from the multipole coefficients $a_n$ and $b_n$. 
 
-
-\begin{align}
-Q_{\mathrm{ext}}
-&=
-\frac{2}{x^2}
-\sum_{n=1}^{n_{\max}}
-(2n+1)
-\left( \Re(a_n + b_n)
-\right).
-\end{align}
-
-The NIR detection area is limited 
-and therefore the scattering cross section is integrated 
+The NIR detection area is limited and therefore the scattering cross section is integrated 
 over the detector's angular range to obtain one
 value for each wavelength in the forward scattering 
 cross section $Q_{\mathrm{FS}}$,
 
+\begin{equation}
+    \begin{aligned}
+        Q_{\mathrm{sca}}
+        &=
+        \frac{2}{x^2}
+        \sum_{n=1}^{n_{\max}}
+        (2n+1)\left(|a_n|^2 + |b_n|^2\right), \\
+        Q_{\mathrm{ext}}
+        &=
+        \frac{2}{x^2}
+        \sum_{n=1}^{n_{\max}}
+        (2n+1)\operatorname{Re}(a_n+b_n),
+    \end{aligned}
+\label{eq:QextQsca}
+\end{equation}
+
+
 \begin{align}
     Q_{\mathrm{FS}}(\lambda_i) 
     = \frac{1}{x^2} \int_{\theta_{\mathrm{\min}}}^{\theta_{\mathrm{\max}}}
-    I_{\mathrm{sca}}(\theta) \sin\theta \, d\theta,
+    I_{\mathrm{sca}}(\theta) \sin\theta \, d\theta.
 \end{align}
+\begin{wrapfigure}{r}{0.53\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{figs/Qext_Qsca.pdf}
+    \caption{The $Q_{ext}$ and $Q_{FS}$ with the same wavelength $0.956\mu$m}\label{fig:Qext_QscaF}
+\end{wrapfigure}
 
-where the $\theta_{\mathrm{\min}} = 0^{\circ}$ and $\theta_{\mathrm{\max}} = \arcsin(\frac{\mathrm{NA}}{\mathrm{m_{water}}})$ is the 
+where the $\theta_{\mathrm{\min}}=0^{\circ}$ and $\theta_{\mathrm{\max}}=\arcsin(\frac{\mathrm{NA}}{\mathrm{m_{water}}})$ is the 
 half cone angular range of the NIR detector with numerical aperture from the Flame-NIR data sheet (~\cite{oceanOptics2016})
 (NA) 0.22 
  and refractive index $m_{water}=1.331$. 
-
 
 
 \subsection{Near-infrared absorbance}

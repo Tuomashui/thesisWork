@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.29)  9 NOV 2026 19:03
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.29)  11 NOV 2026 23:53
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -2347,33 +2347,55 @@ No file main.nls.
 \openout2 = `ch2.aux'.
 
  (ch2.tex
-<figs/rawAbsorbance.pdf, id=158, 331.2375pt x 191.71625pt>
+<figs/rawAbsorbance.pdf, id=159, 194.7275pt x 129.48375pt>
 File: figs/rawAbsorbance.pdf Graphic file (type pdf)
 <use figs/rawAbsorbance.pdf>
-Package pdftex.def Info: figs/rawAbsorbance.pdf  used on input line 7.
-(pdftex.def)             Requested size: 264.61333pt x 153.16257pt.
+Package pdftex.def Info: figs/rawAbsorbance.pdf  used on input line 19.
+(pdftex.def)             Requested size: 220.50887pt x 146.63301pt.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <10.95> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 23.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <8> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 23.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <6> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 23.
+<figs/one_wvl_time.pdf, id=160, 203.76125pt x 131.49126pt>
+File: figs/one_wvl_time.pdf Graphic file (type pdf)
+<use figs/one_wvl_time.pdf>
+Package pdftex.def Info: figs/one_wvl_time.pdf  used on input line 28.
+(pdftex.def)             Requested size: 220.50887pt x 142.30537pt.
+ [10
 
-Underfull \hbox (badness 1931) in paragraph at lines 15--19
-\T1/ptm/m/n/12 yeast cells eat sug-ars in aque-
+
+
+
+ <./figs/rawAbsorbance.pdf> <./figs/one_wvl_time.pdf>] [11] [12] [13]
+<figs/Qext_Qsca.pdf, id=240, 188.705pt x 129.48375pt>
+File: figs/Qext_Qsca.pdf Graphic file (type pdf)
+<use figs/Qext_Qsca.pdf>
+Package pdftex.def Info: figs/Qext_Qsca.pdf  used on input line 267.
+(pdftex.def)             Requested size: 233.73885pt x 160.3843pt.
+
+Underfull \hbox (badness 7649) in paragraph at lines 271--275
+[]\T1/ptm/m/n/12 where the $\OML/ztmcm/m/it/12 ^^R[] \OT1/ztmcm/m/n/12 = 0[]$ \T1/ptm/m/n/12 and $\OML/ztmcm/m/it/12 ^^R[] \OT1/ztmcm/m/n/12 =
  []
 
-[10
 
+Overfull \hbox (4.29541pt too wide) in paragraph at lines 278--281
+\T1/ptm/m/n/12 Near-infrared mon-i-tor-ing is a non-invasive
+ []
 
-
-
- <./figs/rawAbsorbance.pdf>] [11] [12] [13] [14])
+[14 <./figs/Qext_Qsca.pdf>] [15])
 \openout2 = `ch3.aux'.
 
- (ch3.tex [15
+ (ch3.tex [16
 
 
 
 
-] [16])
+] [17])
 \openout2 = `ch4.aux'.
 
- (ch4.tex [17
+ (ch4.tex [18
 
 
 
@@ -2381,7 +2403,7 @@ Underfull \hbox (badness 1931) in paragraph at lines 15--19
 ])
 \openout2 = `ch5.aux'.
 
- (ch5.tex [18
+ (ch5.tex [19
 
 
 
@@ -2389,7 +2411,7 @@ Underfull \hbox (badness 1931) in paragraph at lines 15--19
 ])
 \openout2 = `conclusions.aux'.
 
- (conclusions.tex [19
+ (conclusions.tex [20
 
 
 
@@ -2402,7 +2424,7 @@ Overfull \hbox (15.72887pt too wide) in paragraph at lines 3--3
 \T1/ptm/m/n/12 225-20000-000-11-201604. Ocean Op-tics, Inc. Dunedin, FL. \T1/ptm/m/sc/12 url\T1/ptm/m/n/12 : [][]$https : / / www . oceanoptics .
  []
 
-[20
+[21
 
 
 
@@ -2413,23 +2435,23 @@ LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 61C604B8FB0C5A4A2CEA5AE14323BA99;2751.
+(rerunfilecheck)             Checksum: 87BF2DF3110B6DA09568364AE337C076;2392.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 40724 strings out of 467392
- 760767 string characters out of 5405638
- 1810958 words of memory out of 5000000
- 69280 multiletter control sequences out of 15000+600000
- 678965 words of font info for 109 fonts, out of 8000000 for 9000
+ 40802 strings out of 467392
+ 762318 string characters out of 5405638
+ 1811058 words of memory out of 5000000
+ 69350 multiletter control sequences out of 15000+600000
+ 695573 words of font info for 144 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  115i,24n,125p,1270b,2785s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/public/rsfs/rsfs10.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/urw/symbol/usyr.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/urw/symbol/usyr.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (20 pages, 486234 bytes).
+Output written on main.pdf (21 pages, 616980 bytes).
 PDF statistics:
- 323 PDF objects out of 1000 (max. 8388607)
- 72 named destinations out of 1000 (max. 500000)
- 143 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 369 PDF objects out of 1000 (max. 8388607)
+ 73 named destinations out of 1000 (max. 500000)
+ 153 words of extra memory for PDF output out of 10000 (max. 10000000)
 
