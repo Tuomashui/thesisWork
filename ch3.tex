@@ -1,7 +1,11 @@
 %% This section adds chapter 3
 \section{Implementation}
-All the codes were written in MATLAB. For the MCMC, the delayed rejection adaptive Metropolis-Hastings (DRAM) algorithm was 
-used to estimate the posterior distribution of the parameters of interest. 
+All code was written in MATLAB, with Marko Laine's 
+MCMC toolbox used for the Markov chain Monte Carlo 
+simulations (~\cite{laine2020mcmcstat}). For the MCMC, 
+the delayed rejection adaptive Metropolis-Hastings (DRAM) 
+algorithm was used to estimate the posterior distribution 
+of the parameters of interest. 
 
 delayed rejection adaptive Metropolis-Hastings (DRAM) algorithm is a Markov chain Monte Carlo (MCMC) 
 method that combines the delayed rejection 
@@ -58,7 +62,6 @@ q_C(v\mid u) &= \mathcal{N}(v;u,C),
 
 
 
-\subsection{Problems tää kappale ei kyllä jää tähän mut kirjottelin mitä mieleen tuli}
 How the scattering intensity can be applied to the absorbance data, without losing information?
 
 Does the NIR spectral resolution have to correspond to the Mie scattering grid resolution?

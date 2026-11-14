@@ -136,6 +136,42 @@
       \verb 10.1016/C2013-0-06195-6
       \endverb
     \endentry
+    \entry{laine2020mcmcstat}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=094be1bc3c2adf0ec3ceddae295ce426}{%
+           family={Laine},
+           familyi={L\bibinitperiod},
+           given={Marko},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{094be1bc3c2adf0ec3ceddae295ce426}
+      \strng{fullhash}{094be1bc3c2adf0ec3ceddae295ce426}
+      \strng{fullhashraw}{094be1bc3c2adf0ec3ceddae295ce426}
+      \strng{bibnamehash}{094be1bc3c2adf0ec3ceddae295ce426}
+      \strng{authorbibnamehash}{094be1bc3c2adf0ec3ceddae295ce426}
+      \strng{authornamehash}{094be1bc3c2adf0ec3ceddae295ce426}
+      \strng{authorfullhash}{094be1bc3c2adf0ec3ceddae295ce426}
+      \strng{authorfullhashraw}{094be1bc3c2adf0ec3ceddae295ce426}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Software}
+      \field{title}{{MCMC} toolbox for {MATLAB}}
+      \field{year}{2020}
+      \verb{doi}
+      \verb 10.5281/zenodo.4105824
+      \endverb
+      \verb{urlraw}
+      \verb https://github.com/mjlaine/mcmcstat
+      \endverb
+      \verb{url}
+      \verb https://github.com/mjlaine/mcmcstat
+      \endverb
+    \endentry
     \entry{oceanOptics2016}{manual}{}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=a9e561fb3f55673033be78d02cad21c5}{%

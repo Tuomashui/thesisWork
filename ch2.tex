@@ -276,13 +276,27 @@ half cone angular range of the NIR detector with numerical aperture from the Fla
 
 \subsection{Near-infrared absorbance}
 Near-infrared monitoring is a non-invasive techique from which absorbance is being gathered.
-Absorbance is the measurement between light that is being sended and the one that is being recieved. Absorbance is scaled between $0-1$ So when everything is absorbed it is one and when all light comes back it is zero. 
+Absorbance is the measurement between light that is being sended and the one that is being recieved. 
+Absorbance is defined as $A=-\log_{10}(\frac{I}{I_0})$, where $I_0$ is the sent light and $I$ the recieved. 
 Near infrared is light ranging from $400-2500$nm.
 
 
 \begin{align}
 A = \epsilon \cdot b \cdot c,
 \end{align}
+
+
+The transmittance is \(T = I/I_0\), and the absorbance is
+\[
+  A = -\log_{10}(T) = \varepsilon b c.
+\]
+\nomenclature[AT]{$T$}{Transmittance}
+\nomenclature[AI]{$I$}{Transmitted light intensity}
+\nomenclature[AI0]{$I_0$}{Reference light intensity}
+\nomenclature[AA]{$A$}{Absorbance}
+\nomenclature[Be]{$\varepsilon$}{Molar absorptivity}
+\nomenclature[Ab]{$b$}{Optical path length}
+\nomenclature[Ac]{$c$}{Concentration}
 
 In this study the absorbance is measured with Flame-NIR spectrometer.
 The spectrometer has got a light source and a detector. 
@@ -301,4 +315,8 @@ parameters from the measured NIR absorbance data $I(\lambda)$.
 where the effective cross section was defined as $\pi r^2(Q_{\mathrm{ext}}-Q_{\mathrm{FS}})(\lambda, r)$.
 The parameter \(I_0\) scales the particle contribution, and the parameter 
 $B$ accounts for a wavelength-independent offset.
+
+
+
+
 \clearpage  % This command will start the next section from the new page
