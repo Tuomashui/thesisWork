@@ -19,6 +19,206 @@
 
 \refsection{0}
   \datalist[entry]{nyt/global//global/global/global}
+    \entry{basso2008}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=4ef4e4374646d31445ea266efd9388c3}{%
+           family={Basso},
+           familyi={B\bibinitperiod},
+           given={Luiz\bibnamedelima C.},
+           giveni={L\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=74f628b82057439f85b90c6d357f3e25}{%
+           family={Amorim},
+           familyi={A\bibinitperiod},
+           given={Henrique\bibnamedelima V.},
+           giveni={H\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod},
+           prefixun=0}}%
+        {{un=0,uniquepart=base,hash=a17d6bf7b60f21167e22c43b387463e3}{%
+           family={Oliveira},
+           familyi={O\bibinitperiod},
+           given={Antonio\bibnamedelima J.},
+           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod},
+           prefixun=0}}%
+        {{un=0,uniquepart=base,hash=9cbd4184199d973739ba6ccb5029d0a1}{%
+           family={Lopes},
+           familyi={L\bibinitperiod},
+           given={Mario\bibnamedelima L.},
+           giveni={M\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{41070c9e4c2a22b798a2d23aa7a178f5}
+      \strng{fullhash}{6895bdd4fd75e57f148a3fa6e9c011d5}
+      \strng{fullhashraw}{6895bdd4fd75e57f148a3fa6e9c011d5}
+      \strng{bibnamehash}{6895bdd4fd75e57f148a3fa6e9c011d5}
+      \strng{authorbibnamehash}{6895bdd4fd75e57f148a3fa6e9c011d5}
+      \strng{authornamehash}{41070c9e4c2a22b798a2d23aa7a178f5}
+      \strng{authorfullhash}{6895bdd4fd75e57f148a3fa6e9c011d5}
+      \strng{authorfullhashraw}{6895bdd4fd75e57f148a3fa6e9c011d5}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{FEMS Yeast Research}
+      \field{number}{7}
+      \field{title}{Yeast selection for fuel ethanol production in {Brazil}}
+      \field{volume}{8}
+      \field{year}{2008}
+      \field{pages}{1155\bibrangedash 1163}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1111/j.1567-1364.2008.00428.x
+      \endverb
+    \endentry
+    \entry{gallone2016}{article}{}{}
+      \name{author}{19}{}{%
+        {{un=0,uniquepart=base,hash=e68bc28a27526ac4058e84bfce16c26f}{%
+           family={Gallone},
+           familyi={G\bibinitperiod},
+           given={Brigida},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cc70da17886be87f1b10ec8f5f0cba2e}{%
+           family={Steensels},
+           familyi={S\bibinitperiod},
+           given={Jan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e250502e734816ce396720e41ca95eb4}{%
+           family={Prahl},
+           familyi={P\bibinitperiod},
+           given={Troels},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4c2cfeb5e99c7715b8a5258d5c9293b9}{%
+           family={Soriaga},
+           familyi={S\bibinitperiod},
+           given={Leah},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ab8f4ba27b65d3e51fdfc334d3e557f7}{%
+           family={Saels},
+           familyi={S\bibinitperiod},
+           given={Veerle},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8a3073bd47fb36a409c0f2f6e8145d65}{%
+           family={Herrera-Malaver},
+           familyi={H\bibinithyphendelim M\bibinitperiod},
+           given={Beatriz},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c3c76e7727d289d176c4b2640917e44d}{%
+           family={Merlevede},
+           familyi={M\bibinitperiod},
+           given={Adriaan},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=104c302b9b2197c1a73c1c1156c0748e}{%
+           family={Roncoroni},
+           familyi={R\bibinitperiod},
+           given={Miguel},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=336f74c674b91f6eb0fe8b7c9431b194}{%
+           family={Voordeckers},
+           familyi={V\bibinitperiod},
+           given={Karin},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4b1035724a682493cf01fbef14c05c4f}{%
+           family={Miraglia},
+           familyi={M\bibinitperiod},
+           given={Loren},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b97e21f858e03a44c869c26fc52f1db2}{%
+           family={Teiling},
+           familyi={T\bibinitperiod},
+           given={Clotilde},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=87215eeb73c648e99ca2f76d38749b2f}{%
+           family={Steffy},
+           familyi={S\bibinitperiod},
+           given={Brian},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=64d6daff2df5e93e0dcff6b9a5c1a53d}{%
+           family={Taylor},
+           familyi={T\bibinitperiod},
+           given={Maryann},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aaa8afda7361e62d325d80a3d3e10625}{%
+           family={Schwartz},
+           familyi={S\bibinitperiod},
+           given={Ariel},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f3cb421eca33abee360179abe224fa2b}{%
+           family={Richardson},
+           familyi={R\bibinitperiod},
+           given={Toby},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bd2442401e3152b3c654fe279cdcdedf}{%
+           family={White},
+           familyi={W\bibinitperiod},
+           given={Christopher},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d7489364c6e0c28e3d7288573c2a155c}{%
+           family={Baele},
+           familyi={B\bibinitperiod},
+           given={Guy},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b4a04cb245ece2e771e331dd691351fb}{%
+           family={Maere},
+           familyi={M\bibinitperiod},
+           given={Steven},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ac4468e29b91d3755c5c9f6d44a05a23}{%
+           family={Verstrepen},
+           familyi={V\bibinitperiod},
+           given={Kevin\bibnamedelima J.},
+           giveni={K\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f0696005a52ddbc926fad0bef5080f95}
+      \strng{fullhash}{897978998d93039be5bb292faa96b69c}
+      \strng{fullhashraw}{897978998d93039be5bb292faa96b69c}
+      \strng{bibnamehash}{897978998d93039be5bb292faa96b69c}
+      \strng{authorbibnamehash}{897978998d93039be5bb292faa96b69c}
+      \strng{authornamehash}{f0696005a52ddbc926fad0bef5080f95}
+      \strng{authorfullhash}{897978998d93039be5bb292faa96b69c}
+      \strng{authorfullhashraw}{897978998d93039be5bb292faa96b69c}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Cell}
+      \field{number}{6}
+      \field{title}{Domestication and Divergence of {Saccharomyces cerevisiae} Beer Yeasts}
+      \field{volume}{166}
+      \field{year}{2016}
+      \field{pages}{1397\bibrangedash 1410.e16}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1016/j.cell.2016.08.020
+      \endverb
+    \endentry
     \entry{genc2023}{article}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=f1ef2873a72d69376da80025fdd1e28c}{%
@@ -63,6 +263,42 @@
       \range{pages}{1}
       \verb{doi}
       \verb 10.1098/rsos.230586
+      \endverb
+    \endentry
+    \entry{huilla2025}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=48ec6d00b956ba2bbf7d5987bccf2141}{%
+           family={Huilla},
+           familyi={H\bibinitperiod},
+           given={Tuomas},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Lappeenranta--Lahti University of Technology LUT}%
+      }
+      \strng{namehash}{48ec6d00b956ba2bbf7d5987bccf2141}
+      \strng{fullhash}{48ec6d00b956ba2bbf7d5987bccf2141}
+      \strng{fullhashraw}{48ec6d00b956ba2bbf7d5987bccf2141}
+      \strng{bibnamehash}{48ec6d00b956ba2bbf7d5987bccf2141}
+      \strng{authorbibnamehash}{48ec6d00b956ba2bbf7d5987bccf2141}
+      \strng{authornamehash}{48ec6d00b956ba2bbf7d5987bccf2141}
+      \strng{authorfullhash}{48ec6d00b956ba2bbf7d5987bccf2141}
+      \strng{authorfullhashraw}{48ec6d00b956ba2bbf7d5987bccf2141}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Käymisreaktion monitorointi lähi-infrapunaspektroskopialla}
+      \field{type}{Bachelor's thesis}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://lutpub.lut.fi/handle/10024/170249
+      \endverb
+      \verb{url}
+      \verb https://lutpub.lut.fi/handle/10024/170249
       \endverb
     \endentry
     \entry{vanDeHulst1981}{book}{}{}
@@ -207,6 +443,72 @@
       \verb{url}
       \verb https://www.oceanoptics.com/wp-content/uploads/2024/12/FlameNIR.pdf
       \endverb
+    \endentry
+    \entry{paszkot2022}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=5d2f6ed566aed87daf97e0dd8cf759d5}{%
+           family={Paszkot},
+           familyi={P\bibinitperiod},
+           given={Justyna},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8358107af5406e3c29ad5e63ba78d97e}{%
+           family={Kawa-Rygielska},
+           familyi={K\bibinithyphendelim R\bibinitperiod},
+           given={Joanna},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{207d6bde86bfa26cbb459ea530c66da4}
+      \strng{fullhash}{207d6bde86bfa26cbb459ea530c66da4}
+      \strng{fullhashraw}{207d6bde86bfa26cbb459ea530c66da4}
+      \strng{bibnamehash}{207d6bde86bfa26cbb459ea530c66da4}
+      \strng{authorbibnamehash}{207d6bde86bfa26cbb459ea530c66da4}
+      \strng{authornamehash}{207d6bde86bfa26cbb459ea530c66da4}
+      \strng{authorfullhash}{207d6bde86bfa26cbb459ea530c66da4}
+      \strng{authorfullhashraw}{207d6bde86bfa26cbb459ea530c66da4}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Molecules}
+      \field{number}{13}
+      \field{title}{Yeast Strains and Wort Color as Factors Affecting Effects of the Ethanol Fermentation Process}
+      \field{volume}{27}
+      \field{year}{2022}
+      \field{pages}{3971}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/molecules27133971
+      \endverb
+    \endentry
+    \entry{scottLaboratories2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0452239dbe881bae60dab41945e57c22}{%
+           family={{Scott Laboratories}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{0452239dbe881bae60dab41945e57c22}
+      \strng{fullhash}{0452239dbe881bae60dab41945e57c22}
+      \strng{fullhashraw}{0452239dbe881bae60dab41945e57c22}
+      \strng{bibnamehash}{0452239dbe881bae60dab41945e57c22}
+      \strng{authorbibnamehash}{0452239dbe881bae60dab41945e57c22}
+      \strng{authornamehash}{0452239dbe881bae60dab41945e57c22}
+      \strng{authorfullhash}{0452239dbe881bae60dab41945e57c22}
+      \strng{authorfullhashraw}{0452239dbe881bae60dab41945e57c22}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://scottlab.com/yeast-nutrition-101}}
+      \field{month}{7}
+      \field{note}{Accessed 17 November 2026}
+      \field{title}{Yeast Nutrition 101}
+      \field{year}{2026}
     \endentry
   \enddatalist
 \endrefsection

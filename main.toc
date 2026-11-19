@@ -10,12 +10,16 @@
 \contentsline {subsection}{\numberline {1.1}Backround}{12}{subsection.1.1}%
 \contentsline {subsection}{\numberline {1.2}Objectives and delimitations}{12}{subsection.1.2}%
 \contentsline {section}{\numberline {2}Theory}{14}{section.2}%
-\contentsline {subsection}{\numberline {2.1}Fermentation}{14}{subsection.2.1}%
-\contentsline {subsection}{\numberline {2.2}Light scattering Mie theory}{15}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}Near-infrared absorbance}{18}{subsection.2.3}%
-\contentsline {subsection}{\numberline {2.4}Bayesian inverse problem}{19}{subsection.2.4}%
-\contentsline {section}{\numberline {3}Implementation}{20}{section.3}%
-\contentsline {section}{\numberline {4}Experiments}{22}{section.4}%
-\contentsline {section}{\numberline {5}Results}{23}{section.5}%
-\contentsline {section}{\numberline {6}Conclusions}{24}{section.6}%
-\contentsline {section}{References}{25}{section*.10}%
+\contentsline {subsection}{\numberline {2.1}Yeast}{14}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Near-infrared absorbance}{15}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Fermentation}{16}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Light scattering Mie theory}{17}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Bayesian inverse problem}{20}{subsection.2.5}%
+\contentsline {section}{\numberline {3}Implementation}{22}{section.3}%
+\contentsline {section}{\numberline {4}Experiments}{24}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Fermentation data}{24}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Spectroscopic measurements}{24}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Estimation of the cell size distribution}{24}{subsection.4.3}%
+\contentsline {section}{\numberline {5}Results}{25}{section.5}%
+\contentsline {section}{\numberline {6}Conclusions}{26}{section.6}%
+\contentsline {section}{References}{27}{section*.11}%

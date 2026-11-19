@@ -93,10 +93,10 @@
 \nomenclatureentry{FSt1St@[{St}]\begingroup Stanton number\nomeqref {0}|nompageref}{12}
 \nomenclatureentry{FSteSte@[{Ste}]\begingroup Stefan number\nomeqref {0}|nompageref}{12}
 \nomenclatureentry{FStkStk@[{Stk}]\begingroup Stokes number\nomeqref {0}|nompageref}{12}
-\nomenclatureentry{AT$T$@[{$T$}]\begingroup Transmittance\nomeqref {20}|nompageref}{19}
-\nomenclatureentry{AI$I$@[{$I$}]\begingroup Transmitted light intensity\nomeqref {20}|nompageref}{19}
-\nomenclatureentry{AI0$I_0$@[{$I_0$}]\begingroup Reference light intensity\nomeqref {20}|nompageref}{19}
-\nomenclatureentry{AA$A$@[{$A$}]\begingroup Absorbance\nomeqref {20}|nompageref}{19}
-\nomenclatureentry{Be$\varepsilon$@[{$\varepsilon$}]\begingroup Molar absorptivity\nomeqref {20}|nompageref}{19}
-\nomenclatureentry{Ab$b$@[{$b$}]\begingroup Optical path length\nomeqref {20}|nompageref}{19}
-\nomenclatureentry{Ac$c$@[{$c$}]\begingroup Concentration\nomeqref {20}|nompageref}{19}
+\nomenclatureentry{AT$T$@[{$T$}]\begingroup Transmittance\nomeqref {1}|nompageref}{15}
+\nomenclatureentry{AI$I$@[{$I$}]\begingroup Transmitted light intensity\nomeqref {1}|nompageref}{15}
+\nomenclatureentry{AI0$I_0$@[{$I_0$}]\begingroup Reference light intensity\nomeqref {1}|nompageref}{15}
+\nomenclatureentry{AA$A$@[{$A$}]\begingroup Absorbance\nomeqref {1}|nompageref}{15}
+\nomenclatureentry{Be$\varepsilon$@[{$\varepsilon$}]\begingroup Molar absorptivity\nomeqref {1}|nompageref}{15}
+\nomenclatureentry{Ab$b$@[{$b$}]\begingroup Optical path length\nomeqref {1}|nompageref}{15}
+\nomenclatureentry{Ac$c$@[{$c$}]\begingroup Concentration\nomeqref {1}|nompageref}{15}

@@ -1,10 +1,95 @@
 %% This section adds chapter 2
 \section{Theory}
+During fermentation, yeast converts sugars into ethanol and carbon
+dioxide, while changes in the cell population and the surrounding
+liquid affect its optical properties. Near-infrared (NIR) spectroscopy
+provides a way to follow these changes through measurements of
+wavelength-dependent absorbance. In a yeast suspension, the measured
+signal depends on both molecular absorption and light scattering by
+the cells. Understanding these contributions provides the basis for
+estimating cell size distributions from fermentation spectra.
+
+This section introduces the properties of yeast relevant to
+fermentation, followed by the principles of NIR spectroscopy and the
+changes that occur during the fermentation process. It then presents
+Mie scattering theory and its application to modelling the optical
+response of a population of yeast cells.
+
+\subsection{Yeast}
+Yeasts have an important role in food production, beverage fermentation,
+and industrial biotechnology. One of the most widely used yeast species is
+\textit{Saccharomyces cerevisiae}, which converts fermentable sugars into
+ethanol and carbon dioxide. This process underlies the production of
+beer, wine, and other alcoholic beverages, while carbon dioxide
+production is also important in breadmaking \citep{gallone2016}.
+The same capacity to convert sugars into ethanol is exploited in the
+production of renewable fuels. For example, selected
+\textit{S.~cerevisiae} strains are used in Brazil to produce fuel
+ethanol from sugarcane-derived feedstocks \citep{basso2008}.
+
+In brewing, yeast strain selection affects both fermentation performance
+and the sensory properties of the finished beer. Brewing strains differ
+in their ability to consume wort sugars and in the aroma compounds they
+produce during fermentation \citep{gallone2016}. Beer colour depends
+strongly on the wort, particularly on the malts used to prepare it.
+Wort composition can also influence yeast physiology, so differences
+observed after fermentation may reflect both the strain and the
+conditions under which it was grown \citep{paszkot2022}.
+
+Yeast cell size distributions can provide information about these differences.
+\citet[Table~4 and Figures~2--3]{paszkot2022} compared yeast biomass
+collected after primary fermentation. The SafAle S-04 ale strain and
+the SafLager S-23 lager strain had similar mean cell diameters,
+approximately \(5.9\,\mu\mathrm{m}\), whereas the Voss kveik and
+Belle Saison strains had smaller mean diameters under the conditions
+studied. The authors also observed differences in the size distributions
+of some strains between pale and dark worts. Cell size is therefore
+best interpreted alongside the yeast strain and fermentation conditions.
+A change in size distribution can indicate a change in the cell
+population. Figure~\ref{fig:YeastLife} shows how the yeast population progresses
+through the lag, growth, and stationary phases during fermentation.
+
+These observations motivate the use of cell size distributions to
+characterise yeast populations during fermentation. In this work,
+near-infrared absorbance spectra are fitted with a Mie scattering model
+to estimate a spherical-equivalent cell size distribution. The resulting
+estimates are used to investigate whether the median cell radius and
+distribution width change over the course of fermentation.
+
+
+\begin{figure}[h]
+     \centering
+    \vspace{0pt}
+    \centering
+    \includegraphics[width=\linewidth]{figs/yeastnutritionphases.png}
+    \caption{Life cycle of yeast cells \citep{scottLaboratories2026}}\label{fig:YeastLife}
+\end{figure}
+
+
+\subsection{Near-infrared absorbance}
+Near-infrared monitoring is a non-invasive techique from which absorbance is being gathered.
+Absorbance is the measurement between light that is being sended and the one that is being recieved. 
+Absorbance is defined as $A=-\log_{10}(\frac{I}{I_0})$, where $I_0$ is the sent light and $I$ the recieved. 
+Near infrared is light ranging from $400-2500$nm.
+The transmittance is \(T = I/I_0\), and the absorbance is
+\begin{equation}
+     A = -\log_{10}(T) = \varepsilon b c.
+\end{equation}
+ 
+\nomenclature[AT]{$T$}{Transmittance}
+\nomenclature[AI]{$I$}{Transmitted light intensity}
+\nomenclature[AI0]{$I_0$}{Reference light intensity}
+\nomenclature[AA]{$A$}{Absorbance}
+\nomenclature[Be]{$\varepsilon$}{Molar absorptivity}
+\nomenclature[Ab]{$b$}{Optical path length}
+\nomenclature[Ac]{$c$}{Concentration}
+
+In this study the absorbance is measured with Flame-NIR spectrometer.
+The spectrometer has got a light source and a detector. 
+The wavelength region of the spectrometer is $0.956-1.702\mu$m and the detector is a InGaAs detector. 
+and the light source is a halogen lamp which provides non-polarized light.
 
 \subsection{Fermentation}
-
-
-
 Fermentation is a process where the yeast cells eat sugars in aqueous solutions and as an by-product comes mainly ethanol and carbon dioxide
 this is shown in the Equation (\ref{eq:fermentation}). 
 Yeast cells eating the sugars is a very complex process and includes various steps on how the yeast cell processes the sugar.
@@ -13,7 +98,7 @@ As yeast cells eat the sugars they become larger and eventually split in to two 
 
 \begin{figure}[htbp]
     \centering
-    \begin{subfigure}[t]{0.5\linewidth}
+    \begin{subfigure}[t]{0.47\linewidth}
         \vspace{0pt}
         \centering
         \includegraphics[width=\linewidth]{figs/rawAbsorbance.pdf}
@@ -22,7 +107,7 @@ As yeast cells eat the sugars they become larger and eventually split in to two 
         in the solution. At $t_{3500}$, the yeast cells are budding.
         At $t_{8000}$, fermentation has ended and the cells begin to die.}\label{fig:raw-absorbance}
     \end{subfigure}\hfill%
-    \begin{subfigure}[t]{0.5\linewidth}
+    \begin{subfigure}[t]{0.47\linewidth}
         \vspace{0pt}
         \centering
         \includegraphics[width=\linewidth]{figs/one_wvl_time.pdf}
@@ -241,67 +326,34 @@ value for each wavelength in the forward scattering
 cross section $Q_{\mathrm{FS}}$,
 
 \begin{equation}
-    \begin{aligned}
-        Q_{\mathrm{sca}}
-        &=
-        \frac{2}{x^2}
-        \sum_{n=1}^{n_{\max}}
-        (2n+1)\left(|a_n|^2 + |b_n|^2\right), \\
-        Q_{\mathrm{ext}}
-        &=
-        \frac{2}{x^2}
-        \sum_{n=1}^{n_{\max}}
-        (2n+1)\operatorname{Re}(a_n+b_n),
-    \end{aligned}
-\label{eq:QextQsca}
+    Q_{\mathrm{sca}}=\frac{2}{x^2}\sum_{n=1}^{n_{\max}}(2n+1)\left(|a_n|^2 + |b_n|^2\right), \\
+\label{eq:Qsca}
+\end{equation}
+
+\begin{equation}
+    Q_{\mathrm{ext}}=\frac{2}{x^2}\sum_{n=1}^{n_{\max}}(2n+1)\operatorname{Re}(a_n+b_n),
+    \label{eq:Qext}
 \end{equation}
 
 
-\begin{align}
+\begin{equation}
     Q_{\mathrm{FS}}(\lambda_i) 
     = \frac{1}{x^2} \int_{\theta_{\mathrm{\min}}}^{\theta_{\mathrm{\max}}}
     I_{\mathrm{sca}}(\theta) \sin\theta \, d\theta.
-\end{align}
-\begin{wrapfigure}{r}{0.53\textwidth}
+    \label{eq:Qfs}
+\end{equation}
+
+\begin{figure}
     \centering
-    \includegraphics[width=\linewidth]{figs/Qext_Qsca.pdf}
+    \includegraphics[width=0.75\linewidth]{figs/Qext_Qsca.pdf}
     \caption{The $Q_{ext}$ and $Q_{FS}$ with the same wavelength $0.956\mu$m}\label{fig:Qext_QscaF}
-\end{wrapfigure}
+\end{figure}
 
 where the $\theta_{\mathrm{\min}}=0^{\circ}$ and $\theta_{\mathrm{\max}}=\arcsin(\frac{\mathrm{NA}}{\mathrm{m_{water}}})$ is the 
 half cone angular range of the NIR detector with numerical aperture from the Flame-NIR data sheet (~\cite{oceanOptics2016})
 (NA) 0.22 
  and refractive index $m_{water}=1.331$. 
 
-
-\subsection{Near-infrared absorbance}
-Near-infrared monitoring is a non-invasive techique from which absorbance is being gathered.
-Absorbance is the measurement between light that is being sended and the one that is being recieved. 
-Absorbance is defined as $A=-\log_{10}(\frac{I}{I_0})$, where $I_0$ is the sent light and $I$ the recieved. 
-Near infrared is light ranging from $400-2500$nm.
-
-
-\begin{align}
-A = \epsilon \cdot b \cdot c,
-\end{align}
-
-
-The transmittance is \(T = I/I_0\), and the absorbance is
-\[
-  A = -\log_{10}(T) = \varepsilon b c.
-\]
-\nomenclature[AT]{$T$}{Transmittance}
-\nomenclature[AI]{$I$}{Transmitted light intensity}
-\nomenclature[AI0]{$I_0$}{Reference light intensity}
-\nomenclature[AA]{$A$}{Absorbance}
-\nomenclature[Be]{$\varepsilon$}{Molar absorptivity}
-\nomenclature[Ab]{$b$}{Optical path length}
-\nomenclature[Ac]{$c$}{Concentration}
-
-In this study the absorbance is measured with Flame-NIR spectrometer.
-The spectrometer has got a light source and a detector. 
-The wavelength region of the spectrometer is $0.956-1.702\mu$m and the detector is a InGaAs detector. 
-and the light source is a halogen lamp which provides non-polarized light.
 
 
 \subsection{Bayesian inverse problem}
