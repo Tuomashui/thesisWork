@@ -16,30 +16,31 @@ where the posterior distribution may be multimodal or have strong correlations b
 
 \begin{algorithm}[H]
 \caption{Delayed Rejection Adaptive Metropolis-Hastings (DRAM) algorithm}
+\label{alg:dram}
 
-\begin{align*}
-&\boldsymbol{\beta}=(\mu,I_0,\sigma,\log\sigma_n,b)^\top \\[4pt]
-&\textbf{for } t=1,\ldots,T: \\
-&\quad x\gets\boldsymbol{\beta}_{t-1},\qquad C\gets C_{t-1} \\
-&\quad y\sim\mathcal{N}(x,C),\qquad u_1\sim\mathcal{U}(0,1) \\
-&\quad \textbf{if } u_1<\alpha_1(x,y): \\
-&\qquad \boldsymbol{\beta}_t\gets y \\
-&\quad \textbf{else}: \\
-&\qquad z\sim\mathcal{N}(x,\gamma^2 C),\qquad u_2\sim\mathcal{U}(0,1) \\
+\begin{align}
+&\boldsymbol{\beta}=(\mu,I_0,\sigma,\log\sigma_n,b)^\top \tag{1}\label{line:dram-parameters}\\[4pt]
+&\textbf{for } t=1,\ldots,T: \tag{2}\label{line:dram-loop}\\
+&\quad x\gets\boldsymbol{\beta}_{t-1},\qquad C\gets C_{t-1} \tag{3}\label{line:dram-current-state}\\
+&\quad y\sim\mathcal{N}(x,C),\qquad u_1\sim\mathcal{U}(0,1) \tag{4}\label{line:dram-first-proposal}\\
+&\quad \textbf{if } u_1<\alpha_1(x,y): \tag{5}\label{line:dram-first-test}\\
+&\qquad \boldsymbol{\beta}_t\gets y \tag{6}\label{line:dram-first-accept}\\
+&\quad \textbf{else}: \tag{7}\label{line:dram-else}\\
+&\qquad z\sim\mathcal{N}(x,\gamma^2 C),\qquad u_2\sim\mathcal{U}(0,1) \tag{8}\label{line:dram-second-proposal}\\
 &\qquad \boldsymbol{\beta}_t\gets
   \begin{cases}
     z, & u_2<\alpha_2(x,y,z),\\
     x, & \text{otherwise}
-  \end{cases} \\
+  \end{cases} \tag{9}\label{line:dram-second-update}\\
 &\quad C_t\gets
   \begin{cases}
     \dfrac{2.4^2}{d}\operatorname{Cov}
     (\boldsymbol{\beta}_0,\ldots,\boldsymbol{\beta}_t)
     +\varepsilon I_d, & \text{adaptation step},\\
     C, & \text{otherwise}
-  \end{cases} \\
-&\textbf{end for}
-\end{align*}
+  \end{cases} \tag{10}\label{line:dram-covariance}\\
+&\textbf{end for} \tag{11}\label{line:dram-end-loop}
+\end{align}
 \end{algorithm}
 
 

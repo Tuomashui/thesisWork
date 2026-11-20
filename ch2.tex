@@ -343,31 +343,89 @@ cross section $Q_{\mathrm{FS}}$,
     \label{eq:Qfs}
 \end{equation}
 
-\begin{figure}
+Figure~\ref{fig:Qext_QscaF} compares the extinction efficiency
+$Q_{\mathrm{ext}}$ with the forward scattering efficiency collected
+by the detector, $Q_{\mathrm{FS}}$, calculated from Mie theory as functions of particle radius.
+
+\begin{figure}[h]
     \centering
     \includegraphics[width=0.75\linewidth]{figs/Qext_Qsca.pdf}
-    \caption{The $Q_{ext}$ and $Q_{FS}$ with the same wavelength $0.956\mu$m}\label{fig:Qext_QscaF}
+    \caption{The $Q_{ext}$ (\ref{eq:Qext}) and $Q_{FS}$ (\ref{eq:Qfs}) with the same wavelength $0.956\mu$m and refractive index $m_{water}=1.331$,
+    where $\theta_{\mathrm{\min}}=0^{\circ}$ and $\theta_{\mathrm{\max}}=\arcsin(\frac{\mathrm{NA}}{\mathrm{m_{water}}})$ is the 
+    half cone angular range of the NIR detector with numerical aperture (NA) from the Flame-NIR data sheet 
+    $\mathrm{NA}=0.22$ (~\cite{oceanOptics2016}).}\label{fig:Qext_QscaF}
 \end{figure}
-
-where the $\theta_{\mathrm{\min}}=0^{\circ}$ and $\theta_{\mathrm{\max}}=\arcsin(\frac{\mathrm{NA}}{\mathrm{m_{water}}})$ is the 
-half cone angular range of the NIR detector with numerical aperture from the Flame-NIR data sheet (~\cite{oceanOptics2016})
-(NA) 0.22 
- and refractive index $m_{water}=1.331$. 
-
 
 
 \subsection{Bayesian inverse problem}
-The goal is to estimate the particle size distribution $ \mathcal{LN}(\mu, \sigma, r)$ 
-parameters from the measured NIR absorbance data $I(\lambda)$.
+The aim is to assess how much of the measured NIR absorbance spectrum
+can be explained by light scattering from yeast cells. To do this,
+the model predicts the apparent absorbance $I(\lambda)$ for a given
+distribution of cell radii:
 
 \begin{equation}
     I(\lambda) = I_0 \displaystyle\int_{r_{\min}}^{r_{\max}} \pi r^2(Q_{\mathrm{ext}}-Q_{\mathrm{FS}})(\lambda, r) \cdot \mathcal{LN}(\mu, \sigma, r) \,dr + B,
 \end{equation}
 
-where the effective cross section was defined as $\pi r^2(Q_{\mathrm{ext}}-Q_{\mathrm{FS}})(\lambda, r)$.
-The parameter \(I_0\) scales the particle contribution, and the parameter 
-$B$ accounts for a wavelength-independent offset.
+At each wavelength, the integral weights the effective cross section
+of a cell of radius $r$ by the lognormal radius density
+$\mathcal{LN}(\mu,\sigma,r)$ and sums the contributions over the
+modelled radius interval. The effective cross
+section uses the Mie extinction efficiency $Q_{\mathrm{ext}}$
+from Eq.~\eqref{eq:Qext} and subtracts the forward scattering
+efficiency $Q_{\mathrm{FS}}$ from Eq.~\eqref{eq:Qfs} to account for
+scattered light collected by the detector. The extinction term includes
+both scattering and absorption by the cells. The parameters $\mu$ and
+$\sigma$ are the median cell radius and the standard deviation of
+log-radius, respectively. The scale factor $I_0$ sets the magnitude of
+the cell contribution, and $B$ is a wavelength-independent offset.
 
+Fitting the model to the measured spectrum estimates the cell size
+distribution and shows how closely the model reproduces the measured
+wavelength dependence. The inverse problem uses the absorbance observations
+$\mathbf{y}=(y_1,\ldots,y_n)$ at measured wavelengths
+$\lambda_1,\ldots,\lambda_n$ to estimate the forward-model parameters.
+Each $y_i$ is modelled as $I(\lambda_i;\boldsymbol{\phi})$ plus an
+independent, zero-mean Gaussian error with common standard deviation
+$s_\varepsilon$. The unknown parameter vector is
+$\boldsymbol{\phi}=(\mu,\sigma,I_0,B,\eta)$, where
+$\eta=\log s_\varepsilon$ controls the likelihood through
+$s_\varepsilon=\exp(\eta)$. Under these assumptions, the likelihood is
+\begin{equation}
+    p(\mathbf{y}\mid\boldsymbol{\phi})
+    =
+    \left(2\pi e^{2\eta}\right)^{-n/2}
+    \exp\left[
+        -\frac{1}{2e^{2\eta}}
+        \sum_{i=1}^{n}
+        \left(y_i-I(\lambda_i;\boldsymbol{\phi})\right)^2
+    \right],
+\end{equation}
+
+The corresponding negative log-likelihood is
+\begin{equation}
+    -\log p(\mathbf{y}\mid\boldsymbol{\phi})
+    =
+    \frac{1}{2e^{2\eta}}
+    \sum_{i=1}^{n}
+    \left(y_i-I(\lambda_i;\boldsymbol{\phi})\right)^2
+    + n\eta + \frac{n}{2}\log(2\pi).
+\end{equation}
+
+The likelihood combines with the prior density
+$p(\boldsymbol{\phi})$ to give the posterior density
+\[
+    p(\boldsymbol{\phi}\mid\mathbf{y})
+    \propto p(\mathbf{y}\mid\boldsymbol{\phi})p(\boldsymbol{\phi}).
+\]
+The delayed rejection adaptive Metropolis algorithm described in
+Section~3 is used to sample this posterior. The fitted absorbance
+spectrum is obtained by evaluating the forward model at the
+componentwise posterior median $\widehat{\boldsymbol{\phi}}$,
+\begin{equation}
+    \widehat{I}(\lambda)
+    = I(\lambda;\widehat{\boldsymbol{\phi}}).
+\end{equation}
 
 
 

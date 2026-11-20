@@ -22,4 +22,4 @@
 \contentsline {subsection}{\numberline {4.3}Estimation of the cell size distribution}{24}{subsection.4.3}%
 \contentsline {section}{\numberline {5}Results}{25}{section.5}%
 \contentsline {section}{\numberline {6}Conclusions}{26}{section.6}%
-\contentsline {section}{References}{27}{section*.11}%
+\contentsline {section}{References}{27}{section*.33}%

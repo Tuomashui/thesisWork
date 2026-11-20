@@ -3,4 +3,4 @@
 \babel@toc {english}{}\relax 
 \contentsline {figure}{\numberline {1}{\ignorespaces Life cycle of yeast cells \citep {scottLaboratories2026}}}{15}{figure.caption.8}%
 \contentsline {figure}{\numberline {2}{\ignorespaces NIR absorbance during fermentation.}}{16}{figure.caption.9}%
-\contentsline {figure}{\numberline {3}{\ignorespaces The $Q_{ext}$ and $Q_{FS}$ with the same wavelength $0.956\mu $m}}{20}{figure.caption.10}%
+\contentsline {figure}{\numberline {3}{\ignorespaces The $Q_{ext}$ (\ref {eq:Qext}) and $Q_{FS}$ (\ref {eq:Qfs}) with the same wavelength $0.956\mu $m and refractive index $m_{water}=1.331$, where $\theta _{\mathrm {\min }}=0^{\circ }$ and $\theta _{\mathrm {\max }}=\arcsin (\frac {\mathrm {NA}}{\mathrm {m_{water}}})$ is the half cone angular range of the NIR detector with numerical aperture (NA) from the Flame-NIR data sheet $\mathrm {NA}=0.22$ (~\blx@tocontentsinit {0}\cite {oceanOptics2016}).}}{20}{figure.caption.10}%
