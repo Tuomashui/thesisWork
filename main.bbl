@@ -408,6 +408,62 @@
       \verb https://github.com/mjlaine/mcmcstat
       \endverb
     \endentry
+    \entry{marbaArdebol2018}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=1fd6f16958890cc09f33d26d9437b30b}{%
+           family={Marbà-Ardébol},
+           familyi={M\bibinithyphendelim A\bibinitperiod},
+           given={Anna-Maria},
+           giveni={A\bibinithyphendelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eb7b24ae5bc46ed408d8134ad1b58bd2}{%
+           family={Emmerich},
+           familyi={E\bibinitperiod},
+           given={Jörn},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=83c8f2dd02a2f074dd51d2380da012a2}{%
+           family={Muthig},
+           familyi={M\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=223825fec80b73e83074ecab54f7ea21}{%
+           family={Neubauer},
+           familyi={N\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=32b61c9429548b19e6583cc52c02553a}{%
+           family={Junne},
+           familyi={J\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9eeba0a9b29d71878744f6c98ec0d82b}
+      \strng{fullhash}{680fad0e259e46da2347f790cc808a16}
+      \strng{fullhashraw}{680fad0e259e46da2347f790cc808a16}
+      \strng{bibnamehash}{680fad0e259e46da2347f790cc808a16}
+      \strng{authorbibnamehash}{680fad0e259e46da2347f790cc808a16}
+      \strng{authornamehash}{9eeba0a9b29d71878744f6c98ec0d82b}
+      \strng{authorfullhash}{680fad0e259e46da2347f790cc808a16}
+      \strng{authorfullhashraw}{680fad0e259e46da2347f790cc808a16}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{73}
+      \field{journaltitle}{Microbial Cell Factories}
+      \field{title}{Real-time monitoring of the budding index in \textit{Saccharomyces cerevisiae} batch cultivations with in situ microscopy}
+      \field{volume}{17}
+      \field{year}{2018}
+      \verb{doi}
+      \verb 10.1186/s12934-018-0922-y
+      \endverb
+    \endentry
     \entry{oceanOptics2016}{manual}{}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=a9e561fb3f55673033be78d02cad21c5}{%

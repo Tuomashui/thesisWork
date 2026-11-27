@@ -718,14 +718,14 @@ OUTPUT ch1.aux
 INPUT .\ch1.tex
 INPUT .\ch1.tex
 INPUT ch1.tex
+INPUT C:\Users\Admin\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\times\ptmri8t.tfm
+INPUT C:\Users\Admin\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\times\ptmri8t.vf
 INPUT .\ch2.tex
 INPUT .\ch2.tex
 OUTPUT ch2.aux
 INPUT .\ch2.tex
 INPUT .\ch2.tex
 INPUT ch2.tex
-INPUT C:\Users\Admin\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\times\ptmri8t.tfm
-INPUT C:\Users\Admin\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\times\ptmri8t.vf
 INPUT .\figs\yeastnutritionphases.png
 INPUT .\figs\yeastnutritionphases.png
 INPUT .\figs\yeastnutritionphases.png

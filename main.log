@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.11.5)  19 NOV 2026 20:20
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.11.5)  27 NOV 2026 13:39
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -2356,13 +2356,13 @@ Overfull \hbox (22.30988pt too wide) in paragraph at lines 3--11
 
 
 ]
-<figs/yeastnutritionphases.png, id=219, 789.70032pt x 512.66531pt>
+<figs/yeastnutritionphases.png, id=221, 789.70032pt x 512.66531pt>
 File: figs/yeastnutritionphases.png Graphic file (type png)
 <use figs/yeastnutritionphases.png>
 Package pdftex.def Info: figs/yeastnutritionphases.png  used on input line 64.
 (pdftex.def)             Requested size: 441.01773pt x 286.30052pt.
  [15 <./figs/yeastnutritionphases.png>]
-<figs/rawAbsorbance.pdf, id=230, 194.7275pt x 129.48375pt>
+<figs/rawAbsorbance.pdf, id=232, 194.7275pt x 129.48375pt>
 File: figs/rawAbsorbance.pdf Graphic file (type pdf)
 <use figs/rawAbsorbance.pdf>
 Package pdftex.def Info: figs/rawAbsorbance.pdf  used on input line 104.
@@ -2373,13 +2373,13 @@ LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <8> not available
 (Font)              Font shape `OT1/ptm/b/n' tried instead on input line 108.
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <6> not available
 (Font)              Font shape `OT1/ptm/b/n' tried instead on input line 108.
-<figs/one_wvl_time.pdf, id=231, 203.76125pt x 131.49126pt>
+<figs/one_wvl_time.pdf, id=233, 203.76125pt x 131.49126pt>
 File: figs/one_wvl_time.pdf Graphic file (type pdf)
 <use figs/one_wvl_time.pdf>
 Package pdftex.def Info: figs/one_wvl_time.pdf  used on input line 113.
 (pdftex.def)             Requested size: 207.27887pt x 133.76817pt.
  [16 <./figs/rawAbsorbance.pdf> <./figs/one_wvl_time.pdf>] [17] [18] [19]
-<figs/Qext_Qsca.pdf, id=309, 188.705pt x 129.48375pt>
+<figs/Qext_Qsca.pdf, id=311, 188.705pt x 129.48375pt>
 File: figs/Qext_Qsca.pdf Graphic file (type pdf)
 <use figs/Qext_Qsca.pdf>
 Package pdftex.def Info: figs/Qext_Qsca.pdf  used on input line 352.
@@ -2446,17 +2446,17 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 40902 strings out of 467392
- 764110 string characters out of 5405639
- 1816431 words of memory out of 5000000
- 69416 multiletter control sequences out of 15000+600000
+ 40908 strings out of 467392
+ 764306 string characters out of 5405639
+ 1816509 words of memory out of 5000000
+ 69421 multiletter control sequences out of 15000+600000
  695573 words of font info for 144 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  115i,24n,125p,1264b,3432s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/public/rsfs/rsfs10.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/urw/symbol/usyr.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/urw/symbol/usyr.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (27 pages, 680303 bytes).
+Output written on main.pdf (27 pages, 682724 bytes).
 PDF statistics:
- 476 PDF objects out of 1000 (max. 8388607)
- 104 named destinations out of 1000 (max. 500000)
+ 480 PDF objects out of 1000 (max. 8388607)
+ 105 named destinations out of 1000 (max. 500000)
  182 words of extra memory for PDF output out of 10000 (max. 10000000)
 
