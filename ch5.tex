@@ -1,15 +1,6 @@
 \section{Results}
 \subsection{Measured fermentation spectra}
-
-The four spectra recorded at 0.000, 0.791, 2.916 and 6.666~h showed
-a similar wavelength dependence. Absorbance decreased through the middle
-of the measured range and rose again at the longest wavelengths
-(Figure~\ref{fig:comparison-raw}). The fitted Mie spectra reproduced
-the broad S-shaped decrease. The residuals showed peaks and troughs at
-similar wavelengths across the four measurements, including a positive
-residual at the long-wavelength end. At several wavelengths, zero lay outside the pointwise 95\% credible bands for the Mie residual.
-
-\begin{figure}[htbp]
+\begin{figure}[H]
     \centering
     \includegraphics[width=\linewidth]{figs/fermentation/spectra_raw.pdf}
     \caption{Raw fermentation spectra and their residuals at four acquisition
@@ -17,9 +8,17 @@ residual at the long-wavelength end. At several wavelengths, zero lay outside th
     fits and dashed blue lines the extended multiplicative scatter correction
     (EMSC) reconstructions. Residuals are observed minus fitted absorbance.
     Gray shading spans the pointwise 2.5th to 97.5th percentiles obtained
-    from the retained Mie draws, conditional on the sampled chain.}
-    \label{fig:comparison-raw}
+    from the retained Mie draws, conditional on the sampled chain.}\label{fig:comparison-raw}
 \end{figure}
+
+
+The four spectra recorded at 0.000, 0.791, 2.916 and 6.666~h showed
+a similar wavelength dependence. Absorbance decreased through the middle
+of the measured range and rose again at the longest wavelengths shown in the
+Figure~\ref{fig:comparison-raw}. The fitted Mie spectra reproduced
+the broad S-shaped decrease. The residuals showed peaks and troughs at
+similar wavelengths across the four measurements, including a positive
+residual at the long-wavelength end. At several wavelengths, zero lay outside the pointwise 95\% credible bands for the Mie residual.
 
 Across the four times, the root mean square error (RMSE) ranged from
 0.0650 to 0.0880 absorbance units for the Mie model and from 0.2407
@@ -33,6 +32,15 @@ The EMSC errors therefore quantify how closely this empirical model
 reconstructed the measured spectra.
 
 \subsection{Effect of constraining the absorbance baseline}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{figs/fermentation/spectra_nonnegative.pdf}
+    \caption{Shifted fermentation spectra with the Mie baseline restricted
+    to $[0,3]$ absorbance units. The observations, fits, residuals and
+    pointwise Mie credible bands use the conventions of
+    Figure~\ref{fig:comparison-raw}.}
+    \label{fig:comparison-nonnegative}
+\end{figure}
 
 Adding 0.9284 absorbance units made the measured spectra nonnegative.
 Each shifted spectrum was then fitted independently with its Mie baseline
@@ -42,16 +50,6 @@ reference-relative measurements. In all four constrained fits, the
 posterior median baseline lay close to zero (0.010--0.013), and the
 posterior median Mie scale lay close to its upper bound of one
 (0.971--0.980, Table~\ref{tab:spectra-parameter-estimates}).
-
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=\linewidth]{figs/fermentation/spectra_nonnegative.pdf}
-    \caption{Shifted fermentation spectra with the Mie baseline restricted
-    to $[0,3]$ absorbance units. The observations, fits, residuals and
-    pointwise Mie credible bands use the conventions of
-    Figure~\ref{fig:comparison-raw}.}
-    \label{fig:comparison-nonnegative}
-\end{figure}
 
 Under the baseline constraint, the Mie fits followed a nearly linear
 decline and missed more of the curvature in the observations
@@ -87,21 +85,7 @@ Synthetic & 8000 & -- & 0.7409 & 0.1696 & 0.1712 \\
 \end{table}
 
 \subsection{Parameter recovery on synthetic spectra}
-
-The simulations used known parameter values. The radius
-parameter is $\exp(\mu)$, the median of the underlying lognormal
-distribution before applying the lower particle-radius cutoff of
-0.5~$\mu$m. The individual fits gave quite different recovery errors
-(Figures~\ref{fig:comparison-synthetic} and \ref{fig:spectra-parameter-medians}).
-For the spectrum generated at 3.66~$\mu$m, the posterior median was
-3.52~$\mu$m. For the spectra generated at 1.00, 1.91 and 7.00~$\mu$m,
-the corresponding estimates were 5.54, 9.40 and 4.31~$\mu$m.
-In the 1.91~$\mu$m case, the spectral RMSE was 0.1691 absorbance
-units, close to the simulated noise standard deviation of 0.15,
-despite the large radius error. Thus, a fit close to the noise level
-could still give poor radius recovery in an individual chain.
-
-\begin{figure}[htbp]
+\begin{figure}[H]
     \centering
     \includegraphics[width=\linewidth]{figs/fermentation/spectra_synthetic.pdf}
     \caption{Synthetic absorbance spectra, fitted curves and residuals,
@@ -112,18 +96,21 @@ could still give poor radius recovery in an individual chain.
     \label{fig:comparison-synthetic}
 \end{figure}
 
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=\linewidth]{figs/fermentation/spectra_parameter_medians.pdf}
-    \caption{Posterior medians of the five Mie parameters. The horizontal
-    coordinates identify acquisition rows for the measured spectra and
-    matched case labels for the simulations. Crosses indicate the synthetic
-    generating values. The baseline and noise standard deviation are in
-    absorbance units.}
-    \label{fig:spectra-parameter-medians}
-\end{figure}
 
-\begin{table}[htbp]
+The simulations used known parameter values. The radius
+parameter is $\exp(\mu)$, the median of the underlying lognormal
+distribution before applying the lower particle-radius cutoff of
+0.5~$\mu$m. The individual fits gave quite different recovery errors
+shown in the Figure~\ref{fig:comparison-synthetic}.
+For the spectrum generated at 3.66~$\mu$m, the posterior median was
+3.52~$\mu$m. For the spectra generated at 1.00, 1.91 and 7.00~$\mu$m,
+the corresponding estimates were 5.54, 9.40 and 4.31~$\mu$m.
+In the 1.91~$\mu$m case, the spectral RMSE was 0.1691 absorbance
+units, close to the simulated noise standard deviation of 0.05,
+despite the large radius error. Thus, a fit close to the noise level
+could still give poor radius recovery in an individual chain.
+
+\begin{table}[H]
 \centering
 \small
 \setlength{\tabcolsep}{3.5pt}
@@ -155,7 +142,7 @@ four cases, the joint acceptance rates were 48.3--48.6\% for the raw
 spectra, 38.1--41.5\% for the constrained fits and 15.5--30.9\% for
 the synthetic spectra (Table~\ref{tab:spectra-mcmc}). Across the four raw chains, the estimated effective sample size for the sampled log-radius parameter ranged from 552 to 662 of the 2,300 retained draws. For the synthetic chains it ranged from 18 to 131, indicating greater Monte Carlo uncertainty in the synthetic radius estimates.
 
-\begin{table}[htbp]
+\begin{table}[H]
 \centering
 \caption{Joint MCMC acceptance (percent of iterations accepting an update, including delayed rejection). All five parameters are updated together. Each chain ran for 15,000 iterations, with 3,500 discarded and every fifth subsequent draw retained (2,300 draws).}
 \label{tab:spectra-mcmc}
@@ -182,7 +169,7 @@ from 1.380 to 1.500, mean RMSE fell from 0.1124 to 0.0680 absorbance
 units. At 1.525 it rose to 0.0950. Of the five values tested,
 $1.500+0.010i$ gave the lowest RMSE at each acquisition time.
 
-\begin{table}[htbp]
+\begin{table}[H]
 \centering
 \caption{Raw-spectrum RMSE in absorbance units for the complex yeast refractive-index grids. Each entry uses the best fit on the common radius and width search grid, with a fitted scale and signed baseline. The mean weights the acquisition rows equally.}\label{tab:mie-indices}
 \begin{tabular}{lrrrrr}\hline
