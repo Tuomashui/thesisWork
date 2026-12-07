@@ -5,6 +5,7 @@
 \contentsline {section}{Acknowledgements}{}{section*.3}%
 \contentsline {section}{Symbols and abbreviations}{}{section*.4}%
 \contentsline {section}{Declarations}{}{section*.5}%
+<<<<<<< HEAD
 \contentsline {section}{Lists of figures and tables}{9}{section*.7}%
 \contentsline {section}{\numberline {1}Introduction}{10}{section.1}%
 \contentsline {subsection}{\numberline {1.1}Backround}{10}{subsection.1.1}%
@@ -22,3 +23,27 @@
 \contentsline {subsection}{\numberline {4.3}Estimation of the cell size distribution}{22}{subsection.4.3}%
 \contentsline {section}{\numberline {5}Results}{23}{section.5}%
 \contentsline {subsection}{\numberline {5.1}Measured fermentation spectra}{23}{subsection.5.1}%
+=======
+\contentsline {section}{Lists of figures and tables}{11}{section*.7}%
+\contentsline {section}{\numberline {1}Introduction}{13}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Backround}{13}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Objectives and delimitations}{14}{subsection.1.2}%
+\contentsline {section}{\numberline {2}Theory}{15}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Yeast}{15}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Near-infrared absorbance}{16}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Fermentation}{17}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Light scattering Mie theory}{18}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Bayesian inverse problem}{21}{subsection.2.5}%
+\contentsline {section}{\numberline {3}Implementation}{23}{section.3}%
+\contentsline {section}{\numberline {4}Experiments}{25}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Fermentation data}{25}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Spectroscopic measurements}{25}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Estimation of the cell size distribution}{25}{subsection.4.3}%
+\contentsline {section}{\numberline {5}Results}{26}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Measured fermentation spectra}{26}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Effect of constraining the absorbance baseline}{26}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Parameter recovery on synthetic spectra}{26}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Sensitivity to the complex refractive index}{32}{subsection.5.4}%
+\contentsline {section}{\numberline {6}Conclusions}{33}{section.6}%
+\contentsline {section}{References}{34}{section*.41}%
+>>>>>>> parent of 905b766 (pusku pöytäkoneelta)

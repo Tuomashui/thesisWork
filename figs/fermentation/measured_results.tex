@@ -1,0 +1,43 @@
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figs/fermentation/measured_spectra.pdf}
+\caption{Measured reference-relative absorbance, fitted Mie spectra, and residuals (measured minus fitted) at selected fermentation times.}
+\label{fig:report-measured-spectra}
+\end{figure}
+\begin{table}[htbp]
+\centering
+\caption{In-sample fit improvement over a wavelength-independent baseline. RMSE is in absorbance units.}
+\label{tab:report-fit-quality}
+\begin{tabular}{rrrrr}
+\hline
+Row & Time (h) & Baseline RMSE & Mie RMSE & RSS reduction (\%) \\
+\hline
+1001 & 0.83 & 0.2412 & 0.0652 & 92.7 \\
+5001 & 4.17 & 0.2819 & 0.0766 & 92.6 \\
+9001 & 7.50 & 0.3237 & 0.0894 & 92.4 \\
+\hline
+\end{tabular}
+\end{table}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.86\linewidth]{figs/fermentation/supported_radii.pdf}
+\caption{Profile-likelihood ranges for model-estimated median cell radius. Each segment spans consecutive grid values satisfying $2\Delta\mathrm{NLL}\leq 3.84$. Diamonds indicate the best grid fits.}
+\label{fig:report-supported-radii}
+\end{figure}
+\begin{table}[htbp]
+\centering
+\caption{Sensitivity of the measured-spectrum fits to the starting median radius. The intervals are the central 95\% of the retained samples within each chain.}
+\label{tab:report-measured-chains}
+\begin{tabular}{rrrrr}
+\hline
+Time (h) & Start ($\mu$m) & Median ($\mu$m) & Interval ($\mu$m) & RMSE \\
+\hline
+0.83 & 3.625 & 3.609 & 3.548--3.654 & 0.0690 \\
+0.83 & 6.225 & 6.221 & 6.159--6.278 & 0.0652 \\
+4.17 & 3.625 & 3.610 & 3.560--3.657 & 0.0803 \\
+4.17 & 6.225 & 6.215 & 6.153--6.277 & 0.0766 \\
+7.50 & 3.625 & 3.620 & 3.566--3.663 & 0.0925 \\
+7.50 & 6.200 & 6.207 & 6.148--6.267 & 0.0894 \\
+\hline
+\end{tabular}
+\end{table}

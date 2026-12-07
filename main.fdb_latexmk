@@ -1,13 +1,23 @@
 # Fdb version 4
+<<<<<<< HEAD
 ["biber main"] 0 "main.bcf" "main.bbl" "main" 0 -1
   "main.bcf" 1796668234 111130 ebb1c34d8e186b8fd1572d1575607327 "pdflatex"
+=======
+["biber main"] 1796047936.29569 "main.bcf" "main.bbl" "main" 1796050638.14211 0
+  "main.bcf" 1796050637 111340 382d51ec2d0ebe8ace3e305457eaeca9 "pdflatex"
+>>>>>>> parent of 905b766 (pusku pöytäkoneelta)
   "ref.bib" 1796042929 5054 be60064710800e7322f5963dbaf9bb3c ""
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
+<<<<<<< HEAD
 ["pdflatex"] 1796668232.6982 "c:/Users/tuoma/Documents/LATEX/THESIS/thesisWork/main.tex" "main.pdf" "main" 1796668235.55078 2
   "C:/Users/tuoma/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1796235130 95356 043d47899ea2cded8f553d8421c1ecba ""
+=======
+["pdflatex"] 1796050635.26866 "c:/Users/tuoma/Documents/LATEX/THESIS/thesisWork/main.tex" "main.pdf" "main" 1796050638.14271 0
+  "C:/Users/tuoma/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1796046330 95356 043d47899ea2cded8f553d8421c1ecba ""
+>>>>>>> parent of 905b766 (pusku pöytäkoneelta)
   "C:/Users/tuoma/AppData/Local/MiKTeX/fonts/tfm/public/rsfs/rsfs10.tfm" 1793272364 688 37338d6ab346c2f1466b29e195316aa4 ""
   "C:/Users/tuoma/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1793272269 13402714 2f6237aa0254c07480305215fe44e636 ""
   "C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc" 1458473887 4993 80dc9bab7f31fb78a000ccfed0e27cab ""
@@ -231,7 +241,6 @@
   "C:/Users/tuoma/AppData/Local/Programs/MiKTeX/tex/latex/etoolbox/etoolbox.sty" 1759409308 46885 8953c67ffba03252c6090aa19568b8ba ""
   "C:/Users/tuoma/AppData/Local/Programs/MiKTeX/tex/latex/everyshi/everyshi.sty" 1623003237 2368 ef01f98551a0f54407358b67f8a6c5e1 ""
   "C:/Users/tuoma/AppData/Local/Programs/MiKTeX/tex/latex/fancyhdr/fancyhdr.sty" 1740138435 31715 19e60610b63819fe670dfa1cd84a4e94 ""
-  "C:/Users/tuoma/AppData/Local/Programs/MiKTeX/tex/latex/float/float.sty" 1469023953 6916 16d2656a1984957e674b149555f1ea1d ""
   "C:/Users/tuoma/AppData/Local/Programs/MiKTeX/tex/latex/geometry/geometry.cfg" 1773583286 1083 f69f5eb2d8e249286c59dd1340122e59 ""
   "C:/Users/tuoma/AppData/Local/Programs/MiKTeX/tex/latex/geometry/geometry.sty" 1773583286 41904 7711079366884e0d15963c9d40019853 ""
   "C:/Users/tuoma/AppData/Local/Programs/MiKTeX/tex/latex/graphics-cfg/color.cfg" 1465894292 1213 620bba36b25224fa9b7e1ccb4ecb76fd ""
@@ -336,6 +345,7 @@
   "C:/Users/tuoma/AppData/Local/Programs/MiKTeX/tex/latex/xmpincl/xmpincl.sty" 1633254124 2832 d498c59e94b7dfa3b4bcf74380ad6348 ""
   "C:/Users/tuoma/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-base.sty" 1790507212 21018 955548352792464694c40798885ec82e ""
   "C:/Users/tuoma/AppData/Local/Programs/MiKTeX/tex/latex/zref/zref-savepos.sty" 1790507212 2791 ffb112d39ccd093f977c07ad0cab2e4d ""
+<<<<<<< HEAD
   "abstract.aux" 1796668234 4642 b892540704e39d9ff81ad2f37fcdccf3 "pdflatex"
   "abstract.tex" 1796668220 1203 02274690de86d60b4c5c86a0fe6e6a43 ""
   "acknowledgments.aux" 1796668234 4657 3704dc5cdcee9f5b332061e1b1d194db "pdflatex"
@@ -354,16 +364,37 @@
   "conclusions.aux" 1796668234 4561 327e6abdf676fa4a710950a7d97e9af0 "pdflatex"
   "conclusions.tex" 1796668221 3840 04d9ca2912dd2866a398f1bd152228a3 ""
   "declarations.aux" 1796668234 4650 ccfb7e211d24151f3b33f4d95b83ceba "pdflatex"
+=======
+  "abstract.aux" 1796050637 4615 9160c7b22eab2434f22ef8a553ff755e "pdflatex"
+  "abstract.tex" 1788766161 1093 e16261eab7bdf22363ee0f5e528cdecd ""
+  "acknowledgments.aux" 1796050637 4630 adedeb97743342932d5017607384c8db "pdflatex"
+  "acknowledgments.tex" 1793634198 302 e6267d00cbfea2156fb4fbc90224bc1b ""
+  "c:/Users/tuoma/Documents/LATEX/THESIS/thesisWork/main.tex" 1794229148 4321 d4736a9e5db95f3c4b118645c83bb275 ""
+  "ch1.aux" 1796050637 4886 fc719518210e0268b10eeba985bf22a5 "pdflatex"
+  "ch1.tex" 1796042929 9694 98ea3d689ed584049c127821bdf3a9a1 ""
+  "ch2.aux" 1796050637 8171 07a9f43f79c72e08f7e16259ec2653c5 "pdflatex"
+  "ch2.tex" 1796043272 17055 53c63ecf62ebf41e97834e3553246f11 ""
+  "ch3.aux" 1796050637 5634 77e16bea93c97067a6c75f1add2c5ed4 "pdflatex"
+  "ch3.tex" 1796042929 3054 03e7ef396440b3b37ba6e69dc3dd1e8d ""
+  "ch4.aux" 1796050637 5042 da79b2a85972882c37299e4acaf6437e "pdflatex"
+  "ch4.tex" 1796044251 2284 fd64a1ec6ab9644b6f52d00d4181aa3c ""
+  "ch5.aux" 1796050637 11153 626f68f620b371fd6a924ee164efca34 "pdflatex"
+  "ch5.tex" 1796050634 10340 192a9fea51556dcc94f3244210e30ae3 ""
+  "conclusions.aux" 1796050637 4643 b12e427da38f25f783ff538370aade29 "pdflatex"
+  "conclusions.tex" 1791898755 848 12d3ff73e05548f93992d85c358f4198 ""
+  "declarations.aux" 1796050637 4625 8fdf52ea5cc17ae5a62bfc5157ded5d1 "pdflatex"
+>>>>>>> parent of 905b766 (pusku pöytäkoneelta)
   "declarations.tex" 1794938770 830 3231442f2cec398a73aa3dd2f2c92786 ""
   "figs/LUT-LOGO-RGB_Apple-PDF.pdf" 1785409207 326678 7279fe62f8be671d866d80b0909ecbaa ""
   "figs/Qext_Qsca.pdf" 1794432960 30644 dbde0aaa73e2fcff5f5a458944e07811 ""
   "figs/fermentation/spectra_nonnegative.pdf" 1796050523 129624 d9a01ed761a3bb211564626fa5418bfe ""
   "figs/fermentation/spectra_parameter_medians.pdf" 1796050526 57393 67c1bb9e9be87daf759c2396cb43202b ""
   "figs/fermentation/spectra_raw.pdf" 1796050521 129351 b7cd9ffdc03bf51d222b65008d253f1b ""
-  "figs/fermentation/spectra_synthetic.pdf" 1796136850 198897 7f7bee7b169f64491dfb72f4375b4419 ""
+  "figs/fermentation/spectra_synthetic.pdf" 1796050525 129031 0e3598e52e7d723fe9cd01a5b0936515 ""
   "figs/one_wvl_time.pdf" 1794425128 103091 a7b7d4cd9fedf46c01c54a64fba5e510 ""
   "figs/rawAbsorbance.pdf" 1794425478 19197 eb0f7f746ee822fa6dc2d26d576257dd ""
   "figs/yeastnutritionphases.png" 1794931355 49226 1534cbbdb7cefa6b9d3c21f77d9fe2be ""
+<<<<<<< HEAD
   "info.aux" 1796668234 4548 555ea8d9101b3b5238c854f08bd6b11d "pdflatex"
   "info.tex" 1785409618 1 68b329da9893e34099c7d8ad5cb9c940 ""
   "lot_lof.aux" 1796668234 4664 10658a75a2c761110c5a5f66edf0e4aa "pdflatex"
@@ -388,6 +419,33 @@
   "tiivistelma.aux" 1796668234 4599 c9c60de40a21e845623be4bc0fbf776c "pdflatex"
   "tiivistelma.tex" 1794938773 1137 3260e28749a5c460caa27ae31fd8e3b3 ""
   "toc.aux" 1796668234 4547 291c09f13c01188617141c80305685e7 "pdflatex"
+=======
+  "info.aux" 1796050637 4521 35ff613dbd61ecd28bac2ba7185e4def "pdflatex"
+  "info.tex" 1785409618 1 68b329da9893e34099c7d8ad5cb9c940 ""
+  "lot_lof.aux" 1796050637 4638 cc267b0f52e786d060192ba0eea00796 "pdflatex"
+  "lot_lof.tex" 1794930456 364 a563f95ecd9114a439c95815c63c3726 ""
+  "main.aux" 1796050637 3623 63b7ae06f2e02f22794c96b235a4e347 "pdflatex"
+  "main.bbl" 1796047940 23173 c3c1061298a038b65fc3a20636354255 "biber main"
+  "main.lof" 1796050637 2438 1b3b51811ef2f5603f4a37513271d480 "pdflatex"
+  "main.lot" 1796050637 1374 1d0d7918b18e950ed446e7864cbde0c4 "pdflatex"
+  "main.nls" 1794930456 8048 03f21f83fda63190b8560a4200efa854 ""
+  "main.out" 1796050637 3598 d71a5567a93f5f8b166323a38be5fe03 "pdflatex"
+  "main.run.xml" 1796050637 2607 d6b4f47769e3337c7c8e0fb51d54695a "pdflatex"
+  "main.tex" 1794229148 4321 d4736a9e5db95f3c4b118645c83bb275 ""
+  "main.toc" 1796050637 2149 e9a125db546043dfc212a24affcceafe "pdflatex"
+  "main.xmpdata" 1796050635 254 b9c6e9a74c55c8730b0f9fccb173c965 "pdflatex"
+  "nimio.aux" 1796050637 4522 d896b5f513cc9b550eebc2ded25c1a6b "pdflatex"
+  "nimio.tex" 1785409207 517 89d6dc99483205ef36498e93811ca408 ""
+  "pdfa.xmpi" 1796050636 5651 daf7b84164cf8a32fe2e9714b58d2383 "pdflatex"
+  "pref.tex" 1796046085 7721 2054e0d68d6a8d450506d8568fc8d54c ""
+  "references.aux" 1796050637 4687 2dbe6627cbe6eb4f58025755bd8b7d2b "pdflatex"
+  "references.tex" 1785409207 266 a9689cb2e1bdde4f989b7a2f055b839b ""
+  "symbols.aux" 1796050637 4631 5b2c6fbafd28e8a44fdd90431dbf152b "pdflatex"
+  "symbols.tex" 1794930456 323 d1a0d8e0f31031f2b482f711be1a167f ""
+  "tiivistelma.aux" 1796050637 4572 68f03f54eea41900b3ea68b971d09cb9 "pdflatex"
+  "tiivistelma.tex" 1794938773 1137 3260e28749a5c460caa27ae31fd8e3b3 ""
+  "toc.aux" 1796050637 4522 6c02a9d511588325a57d86b107588800 "pdflatex"
+>>>>>>> parent of 905b766 (pusku pöytäkoneelta)
   "toc.tex" 1785409207 290 4e7e12ce8beb259597e2a8603154507b ""
   (generated)
   "abstract.aux"

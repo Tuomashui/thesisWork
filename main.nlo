@@ -1,36 +1,36 @@
-\nomenclatureentry{AT$T$@[{$T$}]\begingroup Transmittance\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{AI$I$@[{$I$}]\begingroup Transmitted light intensity\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{AI0$I_0$@[{$I_0$}]\begingroup Reference light intensity\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{AA$A$@[{$A$}]\begingroup Absorbance\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{Be$\varepsilon$@[{$\varepsilon$}]\begingroup Molar absorptivity\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{Ab$b$@[{$b$}]\begingroup Optical path length\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{Ac$c$@[{$c$}]\begingroup Concentration\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{Ar$r$@[{$r$}]\begingroup Particle radius~$\mathrm{\mu m}$\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{Armin$r_{\min}$@[{$r_{\min}$}]\begingroup Lower radius bound~$\mathrm{\mu m}$\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{Armax$r_{\max}$@[{$r_{\max}$}]\begingroup Upper radius bound~$\mathrm{\mu m}$\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{AIscat$I_{\mathrm{sca}}$@[{$I_{\mathrm{sca}}$}]\begingroup Angular scattering intensity\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{AS1$S_1$@[{$S_1$}]\begingroup First angular scattering amplitude\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{AS2$S_2$@[{$S_2$}]\begingroup Second angular scattering amplitude\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{ACext$C_{\mathrm{ext}}$@[{$C_{\mathrm{ext}}$}]\begingroup Extinction cross section~$\mathrm{m^2}$\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{ACsca$C_{\mathrm{sca}}$@[{$C_{\mathrm{sca}}$}]\begingroup Scattering cross section~$\mathrm{m^2}$\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{ACabs$C_{\mathrm{abs}}$@[{$C_{\mathrm{abs}}$}]\begingroup Absorption cross section~$\mathrm{m^2}$\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{AQext$Q_{\mathrm{ext}}$@[{$Q_{\mathrm{ext}}$}]\begingroup Extinction efficiency\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{AQsca$Q_{\mathrm{sca}}$@[{$Q_{\mathrm{sca}}$}]\begingroup Scattering efficiency\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{AQabs$Q_{\mathrm{abs}}$@[{$Q_{\mathrm{abs}}$}]\begingroup Absorption efficiency\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{AQFS$Q_{\mathrm{FS}}$@[{$Q_{\mathrm{FS}}$}]\begingroup Forward scattering efficiency collected by the detector\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{AI0fit$I_{0,\mathrm{fit}}$@[{$I_{0,\mathrm{fit}}$}]\begingroup Scale factor for the particle contribution\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{ABfit$B$@[{$B$}]\begingroup Wavelength-independent absorbance offset\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{ANpdf$\mathcal{LN}(\mu,\sigma,r)$@[{$\mathcal{LN}(\mu,\sigma,r)$}]\begingroup Lognormal radius probability density\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{Amu$\mu$@[{$\mu$}]\begingroup Median of the lognormal radius distribution~$\mathrm{\mu m}$\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{Asigma$\sigma$@[{$\sigma$}]\begingroup Standard deviation of log-radius\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{Aphi$\boldsymbol{\phi}$@[{$\boldsymbol{\phi}$}]\begingroup Vector of unknown model parameters\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{Ay$\mathbf{y}$@[{$\mathbf{y}$}]\begingroup Vector of measured absorbance values\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{Aq$\pi(\boldsymbol{\phi})$@[{$\pi(\boldsymbol{\phi})$}]\begingroup Prior density of the model parameters\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{Alambda$\lambda$@[{$\lambda$}]\begingroup Wavelength~$\mathrm{\mu m}$\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{Aeta$\eta$@[{$\eta$}]\begingroup Logarithm of the measurement noise standard deviation\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{Asnoise$s_\varepsilon$@[{$s_\varepsilon$}]\begingroup Measurement noise standard deviation\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{ANobs$n$@[{$n$}]\begingroup Number of measured wavelengths\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{EMCMCMCMC@[{MCMC}]\begingroup Markov chain Monte Carlo\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{ENIRNIR@[{NIR}]\begingroup Near-infrared\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{EDRAMDRAM@[{DRAM}]\begingroup Delayed rejection adaptive Metropolis\nomeqref {1}|nompageref}{13}
-\nomenclatureentry{ENANA@[{NA}]\begingroup Numerical aperture\nomeqref {1}|nompageref}{13}
+\nomenclatureentry{AT$T$@[{$T$}]\begingroup Transmittance\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AI$I$@[{$I$}]\begingroup Transmitted light intensity\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AI0$I_0$@[{$I_0$}]\begingroup Reference light intensity\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AA$A$@[{$A$}]\begingroup Absorbance\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Be$\varepsilon$@[{$\varepsilon$}]\begingroup Molar absorptivity\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Ab$b$@[{$b$}]\begingroup Optical path length\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Ac$c$@[{$c$}]\begingroup Concentration\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Ar$r$@[{$r$}]\begingroup Particle radius~$\mathrm{\mu m}$\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Armin$r_{\min}$@[{$r_{\min}$}]\begingroup Lower radius bound~$\mathrm{\mu m}$\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Armax$r_{\max}$@[{$r_{\max}$}]\begingroup Upper radius bound~$\mathrm{\mu m}$\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AIscat$I_{\mathrm{sca}}$@[{$I_{\mathrm{sca}}$}]\begingroup Angular scattering intensity\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AS1$S_1$@[{$S_1$}]\begingroup First angular scattering amplitude\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AS2$S_2$@[{$S_2$}]\begingroup Second angular scattering amplitude\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{ACext$C_{\mathrm{ext}}$@[{$C_{\mathrm{ext}}$}]\begingroup Extinction cross section~$\mathrm{m^2}$\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{ACsca$C_{\mathrm{sca}}$@[{$C_{\mathrm{sca}}$}]\begingroup Scattering cross section~$\mathrm{m^2}$\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{ACabs$C_{\mathrm{abs}}$@[{$C_{\mathrm{abs}}$}]\begingroup Absorption cross section~$\mathrm{m^2}$\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AQext$Q_{\mathrm{ext}}$@[{$Q_{\mathrm{ext}}$}]\begingroup Extinction efficiency\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AQsca$Q_{\mathrm{sca}}$@[{$Q_{\mathrm{sca}}$}]\begingroup Scattering efficiency\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AQabs$Q_{\mathrm{abs}}$@[{$Q_{\mathrm{abs}}$}]\begingroup Absorption efficiency\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AQFS$Q_{\mathrm{FS}}$@[{$Q_{\mathrm{FS}}$}]\begingroup Forward scattering efficiency collected by the detector\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AI0fit$I_{0,\mathrm{fit}}$@[{$I_{0,\mathrm{fit}}$}]\begingroup Scale factor for the particle contribution\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{ABfit$B$@[{$B$}]\begingroup Wavelength-independent absorbance offset\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{ANpdf$\mathcal{LN}(\mu,\sigma,r)$@[{$\mathcal{LN}(\mu,\sigma,r)$}]\begingroup Lognormal radius probability density\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Amu$\mu$@[{$\mu$}]\begingroup Median of the lognormal radius distribution~$\mathrm{\mu m}$\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Asigma$\sigma$@[{$\sigma$}]\begingroup Standard deviation of log-radius\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Aphi$\boldsymbol{\phi}$@[{$\boldsymbol{\phi}$}]\begingroup Vector of unknown model parameters\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Ay$\mathbf{y}$@[{$\mathbf{y}$}]\begingroup Vector of measured absorbance values\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Aq$\pi(\boldsymbol{\phi})$@[{$\pi(\boldsymbol{\phi})$}]\begingroup Prior density of the model parameters\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Alambda$\lambda$@[{$\lambda$}]\begingroup Wavelength~$\mathrm{\mu m}$\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Aeta$\eta$@[{$\eta$}]\begingroup Logarithm of the measurement noise standard deviation\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Asnoise$s_\varepsilon$@[{$s_\varepsilon$}]\begingroup Measurement noise standard deviation\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{ANobs$n$@[{$n$}]\begingroup Number of measured wavelengths\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{EMCMCMCMC@[{MCMC}]\begingroup Markov chain Monte Carlo\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{ENIRNIR@[{NIR}]\begingroup Near-infrared\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{EDRAMDRAM@[{DRAM}]\begingroup Delayed rejection adaptive Metropolis\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{ENANA@[{NA}]\begingroup Numerical aperture\nomeqref {1}|nompageref}{14}
