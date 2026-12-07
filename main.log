@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.29)  30 NOV 2026 16:57
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.29)  2 DEC 2026 20:36
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1941,29 +1941,36 @@ Package mhchem Warning: You did not specify a 'version' option for the mhchem
 (mhchem)                compatibility mode), because you might get slightly
 (mhchem)                different output with the same input in future versions.
 
+) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count486
+\float@exts=\toks38
+\float@box=\box65
+\@float@everytoks=\toks39
+\@floatcapt=\box66
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/wrapfig\wrapfig.sty
 \wrapoverhang=\dimen263
 \WF@size=\dimen264
-\c@WF@wrappedlines=\count486
-\WF@box=\box65
-\WF@everypar=\toks38
+\c@WF@wrappedlines=\count487
+\WF@box=\box67
+\WF@everypar=\toks40
 Package: wrapfig 2003/01/31  v 3.6
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/appendix\appendix.sty
 Package: appendix 2020/02/08 v1.2c extra appendix facilities
-\c@@pps=\count487
-\c@@ppsavesec=\count488
-\c@@ppsaveapp=\count489
+\c@@pps=\count488
+\c@@ppsavesec=\count489
+\c@@ppsaveapp=\count490
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/totalcount\totalcount.sty
 Package: totalcount 2018/01/21 v1.0a Total values of counters (AR)
-\c@totalcount@figure=\count490
-\c@totalcount@table=\count491
+\c@totalcount@figure=\count491
+\c@totalcount@table=\count492
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/algorithm2e\algorithm2e.sty
 Package: algorithm2e 2017/07/18 v5.2 algorithms environments
-\c@AlgoLine=\count492
+\c@AlgoLine=\count493
 \algocf@hangindent=\skip153
  (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/ifoddpage\ifoddpage.sty
 Package: ifoddpage 2022/10/18 v1.2 Conditionals for odd/even page detection
-\c@checkoddpage=\count493
+\c@checkoddpage=\count494
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/tools\xspace.sty
 Package: xspace 2014/10/28 v1.13 Space after command names (DPC,MH)
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/relsize\relsize.sty
@@ -1984,34 +1991,34 @@ Package: relsize 2013/03/29 ver 4.1
 \interspacealgoruled=\dimen269
 \interspacetitleboxruled=\dimen270
 \algocf@ruledwidth=\skip162
-\algocf@inoutbox=\box66
-\algocf@inputbox=\box67
+\algocf@inoutbox=\box68
+\algocf@inputbox=\box69
 \AlCapSkip=\skip163
 \AlCapHSkip=\skip164
 \algoskipindent=\skip165
-\algocf@nlbox=\box68
-\algocf@hangingbox=\box69
-\algocf@untilbox=\box70
+\algocf@nlbox=\box70
+\algocf@hangingbox=\box71
+\algocf@untilbox=\box72
 \algocf@skipuntil=\skip166
-\algocf@capbox=\box71
+\algocf@capbox=\box73
 \algocf@lcaptionbox=\skip167
 \algoheightruledefault=\skip168
 \algoheightrule=\skip169
 \algotitleheightruledefault=\skip170
 \algotitleheightrule=\skip171
-\c@algocfline=\count494
-\c@algocfproc=\count495
-\c@algocf=\count496
-\algocf@algoframe=\box72
-\algocf@algobox=\box73
+\c@algocfline=\count495
+\c@algocfproc=\count496
+\c@algocf=\count497
+\algocf@algoframe=\box74
+\algocf@algobox=\box75
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/pgfplots\pgfplots.sty (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.revision.tex)
 Package: pgfplots 2026/08/26 v1.18.3 Data Visualization (1.18.3)
  (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.sty (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.sty (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-common.tex
-\pgfutil@everybye=\toks39
+\pgfutil@everybye=\toks41
 \pgfutil@tempdima=\dimen271
 \pgfutil@tempdimb=\dimen272
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-latex.def
-\pgfutil@abb=\box74
+\pgfutil@abb=\box76
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.code.tex (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
 Package: pgfrcs 2026-08-01 v3.1.12 (3.1.12)
 ))
@@ -2019,10 +2026,10 @@ Package: pgf 2026-08-01 v3.1.12 (3.1.12)
  (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.sty (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.sty (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys.code.tex
 Package: pgfsys 2026-08-01 v3.1.12 (3.1.12)
  (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex
-\pgfkeys@pathtoks=\toks40
-\pgfkeys@temptoks=\toks41
+\pgfkeys@pathtoks=\toks42
+\pgfkeys@temptoks=\toks43
  (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeyslibraryfiltered.code.tex
-\pgfkeys@tmptoks=\toks42
+\pgfkeys@tmptoks=\toks44
 ))
 \pgf@x=\dimen273
 \pgf@y=\dimen274
@@ -2036,14 +2043,14 @@ Package: pgfsys 2026-08-01 v3.1.12 (3.1.12)
 \pgf@yd=\dimen282
 \w@pgf@writea=\write6
 \r@pgf@reada=\read6
-\c@pgf@counta=\count497
-\c@pgf@countb=\count498
-\c@pgf@countc=\count499
-\c@pgf@countd=\count500
-\t@pgf@toka=\toks43
-\t@pgf@tokb=\toks44
-\t@pgf@tokc=\toks45
-\pgf@sys@id@count=\count501
+\c@pgf@counta=\count498
+\c@pgf@countb=\count499
+\c@pgf@countc=\count500
+\c@pgf@countd=\count501
+\t@pgf@toka=\toks45
+\t@pgf@tokb=\toks46
+\t@pgf@tokc=\toks47
+\pgf@sys@id@count=\count502
  (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.cfg
 File: pgf.cfg 2026-08-01 v3.1.12 (3.1.12)
 )
@@ -2054,21 +2061,21 @@ File: pgfsys-pdftex.def 2026-08-01 v3.1.12 (3.1.12)
 File: pgfsys-common-pdf.def 2026-08-01 v3.1.12 (3.1.12)
 ))) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsyssoftpath.code.tex
 File: pgfsyssoftpath.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfsyssoftpath@smallbuffer@items=\count502
-\pgfsyssoftpath@bigbuffer@items=\count503
+\pgfsyssoftpath@smallbuffer@items=\count503
+\pgfsyssoftpath@bigbuffer@items=\count504
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsysprotocol.code.tex
 File: pgfsysprotocol.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore.code.tex
 Package: pgfcore 2026-08-01 v3.1.12 (3.1.12)
  (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparser.code.tex
 \pgfmath@dimen=\dimen283
-\pgfmath@count=\count504
-\pgfmath@box=\box75
-\pgfmath@toks=\toks46
-\pgfmath@stack@operand=\toks47
-\pgfmath@stack@operation=\toks48
+\pgfmath@count=\count505
+\pgfmath@box=\box77
+\pgfmath@toks=\toks48
+\pgfmath@stack@operand=\toks49
+\pgfmath@stack@operation=\toks50
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.basic.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.trigonometric.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.random.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.comparison.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.base.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.round.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.misc.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.integerarithmetics.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat.code.tex
-\c@pgfmathroundto@lastzeros=\count505
+\c@pgfmathroundto@lastzeros=\count506
 )) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepoints.code.tex
 File: pgfcorepoints.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@picminx=\dimen284
@@ -2095,10 +2102,10 @@ File: pgfcorepathusage.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@shorten@start@additional=\dimen301
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorescopes.code.tex
 File: pgfcorescopes.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfpic=\box76
-\pgf@hbox=\box77
-\pgf@layerbox@main=\box78
-\pgf@picture@serial@count=\count506
+\pgfpic=\box78
+\pgf@hbox=\box79
+\pgf@layerbox@main=\box80
+\pgf@picture@serial@count=\count507
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoregraphicstate.code.tex
 File: pgfcoregraphicstate.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgflinewidth=\dimen302
@@ -2119,13 +2126,13 @@ File: pgfcorearrows.code.tex 2026-08-01 v3.1.12 (3.1.12)
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreshade.code.tex
 File: pgfcoreshade.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@max=\dimen307
-\pgf@sys@shading@range@num=\count507
-\pgf@shadingcount=\count508
+\pgf@sys@shading@range@num=\count508
+\pgf@shadingcount=\count509
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreimage.code.tex
 File: pgfcoreimage.code.tex 2026-08-01 v3.1.12 (3.1.12)
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreexternal.code.tex
 File: pgfcoreexternal.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfexternal@startupbox=\box79
+\pgfexternal@startupbox=\box81
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorelayers.code.tex
 File: pgfcorelayers.code.tex 2026-08-01 v3.1.12 (3.1.12)
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransparency.code.tex
@@ -2136,7 +2143,7 @@ File: pgfcorepatterns.code.tex 2026-08-01 v3.1.12 (3.1.12)
 File: pgfcorerdf.code.tex 2026-08-01 v3.1.12 (3.1.12)
 ))) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduleshapes.code.tex
 File: pgfmoduleshapes.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfnodeparttextbox=\box80
+\pgfnodeparttextbox=\box82
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduleplot.code.tex
 File: pgfmoduleplot.code.tex 2026-08-01 v3.1.12 (3.1.12)
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-0-65.sty
@@ -2149,13 +2156,13 @@ Package: pgfcomp-version-1-18 2026-08-01 v3.1.12 (3.1.12)
 Package: pgffor 2026-08-01 v3.1.12 (3.1.12)
 \pgffor@iter=\dimen310
 \pgffor@skip=\dimen311
-\pgffor@stack=\toks49
-\pgffor@toks=\toks50
+\pgffor@stack=\toks51
+\pgffor@toks=\toks52
 )) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz\tikz.code.tex
 Package: tikz 2026-08-01 v3.1.12 (3.1.12)
  (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibraryplothandlers.code.tex
 File: pgflibraryplothandlers.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgf@plot@mark@count=\count509
+\pgf@plot@mark@count=\count510
 \pgfplotmarksize=\dimen312
 )
 \tikz@lastx=\dimen313
@@ -2166,51 +2173,51 @@ File: pgflibraryplothandlers.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \tikz@lastmovetoy=\dimen318
 \tikzleveldistance=\dimen319
 \tikzsiblingdistance=\dimen320
-\tikz@figbox=\box81
-\tikz@figbox@bg=\box82
-\tikz@tempbox=\box83
-\tikz@tempbox@bg=\box84
-\tikztreelevel=\count510
-\tikznumberofchildren=\count511
-\tikznumberofcurrentchild=\count512
-\tikz@fig@count=\count513
+\tikz@figbox=\box83
+\tikz@figbox@bg=\box84
+\tikz@tempbox=\box85
+\tikz@tempbox@bg=\box86
+\tikztreelevel=\count511
+\tikznumberofchildren=\count512
+\tikznumberofcurrentchild=\count513
+\tikz@fig@count=\count514
  (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodulematrix.code.tex
 File: pgfmodulematrix.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfmatrixcurrentrow=\count514
-\pgfmatrixcurrentcolumn=\count515
-\pgf@matrix@numberofcolumns=\count516
+\pgfmatrixcurrentrow=\count515
+\pgfmatrixcurrentcolumn=\count516
+\pgf@matrix@numberofcolumns=\count517
 )
-\tikz@expandcount=\count517
+\tikz@expandcount=\count518
  (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarytopaths.code.tex
 File: tikzlibrarytopaths.code.tex 2026-08-01 v3.1.12 (3.1.12)
 ))) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.code.tex (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotscore.code.tex
-\t@pgfplots@toka=\toks51
-\t@pgfplots@tokb=\toks52
-\t@pgfplots@tokc=\toks53
+\t@pgfplots@toka=\toks53
+\t@pgfplots@tokb=\toks54
+\t@pgfplots@tokc=\toks55
 \pgfplots@tmpa=\dimen321
-\c@pgfplots@coordindex=\count518
-\c@pgfplots@scanlineindex=\count519
+\c@pgfplots@coordindex=\count519
+\c@pgfplots@scanlineindex=\count520
  (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgfplotssysgeneric.code.tex)) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pgfplotslibrary.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfcompatib\pgfplotsoldpgfsupp_loader.code.tex (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibraryfpu.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfcompatib\pgfplotsoldpgfsupp_pgfutil-common-lists.tex)) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotsutil.code.tex (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure\pgfplotsliststructure.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure\pgfplotsliststructureext.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure\pgfplotsarray.code.tex
-\c@pgfplotsarray@tmp=\count520
+\c@pgfplotsarray@tmp=\count521
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure\pgfplotsmatrix.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/numtable\pgfplotstableshared.code.tex
-\c@pgfplotstable@counta=\count521
-\t@pgfplotstable@a=\toks54
+\c@pgfplotstable@counta=\count522
+\t@pgfplotstable@a=\toks56
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure\pgfplotsdeque.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotsbinary.code.tex (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotsbinary.data.code.tex)) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotsutil.verb.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pgflibrarypgfplots.surfshading.code.tex
-\c@pgfplotslibrarysurf@no=\count522
- (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgflibrarypgfplots.surfshading.pgfsys-pdftex.def))) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotscolormap.code.tex (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotscolor.code.tex)) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsstackedplots.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsplothandlers.code.tex (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsmeshplothandler.code.tex (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsmeshplotimage.code.tex))) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.scaling.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotscoordprocessing.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.errorbars.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.markers.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsticks.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.paths.code.tex)
-(C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarydecorations.code.tex (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduledecorations.code.tex
+\c@pgfplotslibrarysurf@no=\count523
+ (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgflibrarypgfplots.surfshading.pgfsys-pdftex.def))) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotscolormap.code.tex (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotscolor.code.tex)) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsstackedplots.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsplothandlers.code.tex (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsmeshplothandler.code.tex (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsmeshplotimage.code.tex))) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.scaling.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotscoordprocessing.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.errorbars.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.markers.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsticks.code.tex)
+(C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.paths.code.tex) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarydecorations.code.tex (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduledecorations.code.tex
 \pgfdecoratedcompleteddistance=\dimen322
 \pgfdecoratedremainingdistance=\dimen323
 \pgfdecoratedinputsegmentcompleteddistance=\dimen324
 \pgfdecoratedinputsegmentremainingdistance=\dimen325
 \pgf@decorate@distancetomove=\dimen326
-\pgf@decorate@repeatstate=\count523
+\pgf@decorate@repeatstate=\count524
 \pgfdecorationsegmentamplitude=\dimen327
 \pgfdecorationsegmentlength=\dimen328
 )
-\tikz@lib@dec@box=\box85
+\tikz@lib@dec@box=\box87
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarydecorations.pathmorphing.code.tex (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorations\pgflibrarydecorations.pathmorphing.code.tex)) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarydecorations.pathreplacing.code.tex (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorations\pgflibrarydecorations.pathreplacing.code.tex)) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\tikzlibrarypgfplots.contourlua.code.tex)
-\pgfplots@numplots=\count524
+\pgfplots@numplots=\count525
 \pgfplots@xmin@reg=\dimen329
 \pgfplots@xmax@reg=\dimen330
 \pgfplots@ymin@reg=\dimen331
@@ -2222,14 +2229,14 @@ File: tikzlibraryplotmarks.code.tex 2026-08-01 v3.1.12 (3.1.12)
  (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibraryplotmarks.code.tex
 File: pgflibraryplotmarks.code.tex 2026-08-01 v3.1.12 (3.1.12)
 ))) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\tikzlibrarypgfplots.groupplots.code.tex
-\pgfplots@group@current@plot=\count525
-\pgfplots@group@current@row=\count526
-\pgfplots@group@current@column=\count527
+\pgfplots@group@current@plot=\count526
+\pgfplots@group@current@row=\count527
+\pgfplots@group@current@column=\count528
  (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarycalc.code.tex
 File: tikzlibrarycalc.code.tex 2026-08-01 v3.1.12 (3.1.12)
 ))
-Package hyperref Info: Option `colorlinks' set `true' on input line 47.
-Package hyperref Info: Option `breaklinks' set `true' on input line 47.
+Package hyperref Info: Option `colorlinks' set `true' on input line 48.
+Package hyperref Info: Option `breaklinks' set `true' on input line 48.
  (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang2.sty
@@ -2254,7 +2261,7 @@ File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
 \@nomenclaturefile=\write7
 \openout7 = `main.nlo'.
 
-Package nomencl Info: Writing nomenclature file main.nlo on input line 101.
+Package nomencl Info: Writing nomenclature file main.nlo on input line 102.
 Package csquotes Info: Allocating character ".
 )
 LaTeX Font Info:    Trying to load font information for T1+ptm on input line 70.
@@ -2286,17 +2293,17 @@ LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 70.
 LaTeX Font Info:    ... okay on input line 70.
  (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count528
+\scratchcounter=\count529
 \scratchdimen=\dimen335
-\scratchbox=\box86
-\nofMPsegments=\count529
-\nofMParguments=\count530
-\everyMPshowfont=\toks55
-\MPscratchCnt=\count531
+\scratchbox=\box88
+\nofMPsegments=\count530
+\nofMParguments=\count531
+\everyMPshowfont=\toks57
+\MPscratchCnt=\count532
 \MPscratchDim=\dimen336
-\MPnumerator=\count532
-\makeMPintoPDFobject=\count533
-\everyMPtoPDFconversion=\toks56
+\MPnumerator=\count533
+\makeMPintoPDFobject=\count534
+\everyMPtoPDFconversion=\toks58
 ) (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
@@ -2324,6 +2331,7 @@ Package biblatex Info: ... file 'main.bbl' found.
 Package biblatex Info: Reference section=0 on input line 70.
 Package biblatex Info: Reference segment=0 on input line 70.
 Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 Package caption Info: listings package is loaded.
 Package caption Info: wrapfig package is loaded.
@@ -2364,7 +2372,7 @@ Package caption Info: End \AtBeginDocument code.
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 Package csquotes Info: Making character " active on input line 70.
-\c@lstlisting=\count534
+\c@lstlisting=\count535
 Package tocbasic Info: setting babel extension for `lol' on input line 70.
 (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape.sty
 Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
@@ -2393,22 +2401,22 @@ Package soulutf8 Warning: This package is obsolete,
 Package: soul 2026-03-06 v3.2 Permit use of UTF-8 characters in soul (HO)
  (C:\Users\tuoma\AppData\Local\Programs\MiKTeX\tex/generic/soul\soul-ori.sty
 Package: soul-ori 2026-03-06 v3.2 letterspacing/underlining (mf)
-\SOUL@word=\toks57
-\SOUL@lasttoken=\toks58
-\SOUL@syllable=\toks59
-\SOUL@cmds=\toks60
-\SOUL@buffer=\toks61
-\SOUL@token=\toks62
+\SOUL@word=\toks59
+\SOUL@lasttoken=\toks60
+\SOUL@syllable=\toks61
+\SOUL@cmds=\toks62
+\SOUL@buffer=\toks63
+\SOUL@token=\toks64
 \SOUL@syllgoal=\dimen337
 \SOUL@syllwidth=\dimen338
 \SOUL@charkern=\dimen339
 \SOUL@hyphkern=\dimen340
 \SOUL@dimen=\dimen341
 \SOUL@dimeni=\dimen342
-\SOUL@minus=\count535
-\SOUL@comma=\count536
-\SOUL@apo=\count537
-\SOUL@grave=\count538
+\SOUL@minus=\count536
+\SOUL@comma=\count537
+\SOUL@apo=\count538
+\SOUL@grave=\count539
 \SOUL@spaceskip=\skip172
 \SOUL@ttwidth=\dimen343
 \SOUL@uldp=\dimen344
@@ -2429,7 +2437,7 @@ Package babel Info: Main language set to 'english'.
  (nimio.tex
 
 pdfTeX warning: pdflatex (file ./figs/LUT-LOGO-RGB_Apple-PDF.pdf): PDF inclusion: found PDF version <1.6>, but at most version <1.5> allowed
-<figs/LUT-LOGO-RGB_Apple-PDF.pdf, id=97, 363.43378pt x 160.37415pt>
+<figs/LUT-LOGO-RGB_Apple-PDF.pdf, id=101, 363.43378pt x 160.37415pt>
 File: figs/LUT-LOGO-RGB_Apple-PDF.pdf Graphic file (type pdf)
 <use figs/LUT-LOGO-RGB_Apple-PDF.pdf>
 Package pdftex.def Info: figs/LUT-LOGO-RGB_Apple-PDF.pdf  used on input line 3.
@@ -2556,7 +2564,12 @@ File: upsy.fd 2001/06/04 font definitions for U/psy.
 
 
 
-])
+]
+Overfull \hbox (11.59387pt too wide) in paragraph at lines 7--7
+ \T1/ptm/m/n/12 index Mie grids. Each en-try rep-re-sents the best fit on the ra-dius and distribution- 
+ []
+
+)
 \tf@lot=\write11
 \openout11 = `main.lot'.
 
@@ -2582,13 +2595,13 @@ Overfull \hbox (22.30988pt too wide) in paragraph at lines 3--11
 
 
 ]
-<figs/yeastnutritionphases.png, id=291, 789.70032pt x 512.66531pt>
+<figs/yeastnutritionphases.png, id=296, 789.70032pt x 512.66531pt>
 File: figs/yeastnutritionphases.png Graphic file (type png)
 <use figs/yeastnutritionphases.png>
 Package pdftex.def Info: figs/yeastnutritionphases.png  used on input line 64.
 (pdftex.def)             Requested size: 441.01773pt x 286.30052pt.
  [16 <./figs/yeastnutritionphases.png>]
-<figs/rawAbsorbance.pdf, id=302, 194.7275pt x 129.48375pt>
+<figs/rawAbsorbance.pdf, id=307, 194.7275pt x 129.48375pt>
 File: figs/rawAbsorbance.pdf Graphic file (type pdf)
 <use figs/rawAbsorbance.pdf>
 Package pdftex.def Info: figs/rawAbsorbance.pdf  used on input line 106.
@@ -2599,13 +2612,13 @@ LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <8> not available
 (Font)              Font shape `OT1/ptm/b/n' tried instead on input line 110.
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <6> not available
 (Font)              Font shape `OT1/ptm/b/n' tried instead on input line 110.
-<figs/one_wvl_time.pdf, id=303, 203.76125pt x 131.49126pt>
+<figs/one_wvl_time.pdf, id=308, 203.76125pt x 131.49126pt>
 File: figs/one_wvl_time.pdf Graphic file (type pdf)
 <use figs/one_wvl_time.pdf>
 Package pdftex.def Info: figs/one_wvl_time.pdf  used on input line 115.
 (pdftex.def)             Requested size: 207.27887pt x 133.76817pt.
  [17 <./figs/rawAbsorbance.pdf> <./figs/one_wvl_time.pdf>] [18] [19] [20]
-<figs/Qext_Qsca.pdf, id=381, 188.705pt x 129.48375pt>
+<figs/Qext_Qsca.pdf, id=386, 188.705pt x 129.48375pt>
 File: figs/Qext_Qsca.pdf Graphic file (type pdf)
 <use figs/Qext_Qsca.pdf>
 Package pdftex.def Info: figs/Qext_Qsca.pdf  used on input line 354.
@@ -2622,12 +2635,12 @@ Package pdftex.def Info: figs/Qext_Qsca.pdf  used on input line 354.
 \openout2 = `ch4.aux'.
 
  (ch4.tex
-Overfull \hbox (1.56104pt too wide) in paragraph at lines 17--24
+Overfull \hbox (1.56104pt too wide) in paragraph at lines 15--22
 \T1/ptm/m/n/12 The mea-sure-ments were made with an Ocean Op-tics Flame-NIR spec-trom-e-ter and a tungsten-
  []
 
 
-Overfull \hbox (8.36682pt too wide) in paragraph at lines 25--32
+Overfull \hbox (8.36682pt too wide) in paragraph at lines 23--29
 []\T1/ptm/m/n/12 Each spec-trum con-tained 128 wave-length chan-nels span-ning ap-prox-i-mately $\OT1/ztmcm/m/n/12 0\OML/ztmcm/m/it/12 :\OT1/ztmcm/m/n/12 956$ \T1/ptm/m/n/12 to $\OT1/ztmcm/m/n/12 1\OML/ztmcm/m/it/12 :\OT1/ztmcm/m/n/12 702\OML/ztmcm/m/it/12 ^^V\OT1/ztmcm/m/n/12 m$\T1/ptm/m/n/12 .
  []
 
@@ -2640,36 +2653,37 @@ Overfull \hbox (8.36682pt too wide) in paragraph at lines 25--32
 \openout2 = `ch5.aux'.
 
  (ch5.tex
-<figs/fermentation/spectra_raw.pdf, id=457, 432.79091pt x 464.84364pt>
+<figs/fermentation/spectra_raw.pdf, id=460, 432.79091pt x 464.84364pt>
 File: figs/fermentation/spectra_raw.pdf Graphic file (type pdf)
 <use figs/fermentation/spectra_raw.pdf>
-Package pdftex.def Info: figs/fermentation/spectra_raw.pdf  used on input line 14.
-(pdftex.def)             Requested size: 441.01773pt x 473.68738pt.
-<figs/fermentation/spectra_nonnegative.pdf, id=460, 432.79091pt x 464.84465pt>
-File: figs/fermentation/spectra_nonnegative.pdf Graphic file (type pdf)
-<use figs/fermentation/spectra_nonnegative.pdf>
-Package pdftex.def Info: figs/fermentation/spectra_nonnegative.pdf  used on input line 48.
-(pdftex.def)             Requested size: 441.01773pt x 473.68842pt.
+Package pdftex.def Info: figs/fermentation/spectra_raw.pdf  used on input line 13.
+(pdftex.def)             Requested size: 374.86775pt x 402.63747pt.
  [26
 
 
 
 
-] [27 <./figs/fermentation/spectra_raw.pdf>] [28 <./figs/fermentation/spectra_nonnegative.pdf>]
-<figs/fermentation/spectra_synthetic.pdf, id=530, 432.79091pt x 463.83289pt>
+ <./figs/fermentation/spectra_raw.pdf>] [27] [28] [29]
+<figs/fermentation/spectra_nonnegative.pdf, id=513, 432.79091pt x 464.84465pt>
+File: figs/fermentation/spectra_nonnegative.pdf Graphic file (type pdf)
+<use figs/fermentation/spectra_nonnegative.pdf>
+Package pdftex.def Info: figs/fermentation/spectra_nonnegative.pdf  used on input line 185.
+(pdftex.def)             Requested size: 441.01773pt x 473.68842pt.
+ [30] [31 <./figs/fermentation/spectra_nonnegative.pdf>]
+<figs/fermentation/spectra_synthetic.pdf, id=548, 759.83875pt x 582.175pt>
 File: figs/fermentation/spectra_synthetic.pdf Graphic file (type pdf)
 <use figs/fermentation/spectra_synthetic.pdf>
-Package pdftex.def Info: figs/fermentation/spectra_synthetic.pdf  used on input line 106.
-(pdftex.def)             Requested size: 441.01773pt x 472.6574pt.
-<figs/fermentation/spectra_parameter_medians.pdf, id=533, 432.79091pt x 372.13731pt>
+Package pdftex.def Info: figs/fermentation/spectra_synthetic.pdf  used on input line 208.
+(pdftex.def)             Requested size: 441.01773pt x 337.91046pt.
+<figs/fermentation/spectra_parameter_medians.pdf, id=551, 432.79091pt x 372.13731pt>
 File: figs/fermentation/spectra_parameter_medians.pdf Graphic file (type pdf)
 <use figs/fermentation/spectra_parameter_medians.pdf>
-Package pdftex.def Info: figs/fermentation/spectra_parameter_medians.pdf  used on input line 117.
+Package pdftex.def Info: figs/fermentation/spectra_parameter_medians.pdf  used on input line 218.
 (pdftex.def)             Requested size: 441.01773pt x 379.2173pt.
- [29] [30 <./figs/fermentation/spectra_synthetic.pdf>] [31 <./figs/fermentation/spectra_parameter_medians.pdf>] [32])
+ [32 <./figs/fermentation/spectra_synthetic.pdf>] [33 <./figs/fermentation/spectra_parameter_medians.pdf>])
 \openout2 = `conclusions.aux'.
 
- (conclusions.tex [33
+ (conclusions.tex [34
 
 
 
@@ -2682,7 +2696,7 @@ Overfull \hbox (15.72887pt too wide) in paragraph at lines 3--3
 \T1/ptm/m/n/12 225-20000-000-11-201604. Ocean Op-tics, Inc. Dunedin, FL. \T1/ptm/m/sc/12 url\T1/ptm/m/n/12 : [][]$https : / / www . oceanoptics .
  []
 
-[34
+[35
 
 
 
@@ -2693,23 +2707,23 @@ LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: D71A5567A93F5F8B166323A38BE5FE03;3598.
+(rerunfilecheck)             Checksum: 14AD33F87B3F7DD4F1C487B1CCE4D95C;3721.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 61288 strings out of 467392
- 1341089 string characters out of 5405638
- 2457475 words of memory out of 5000000
- 89437 multiletter control sequences out of 15000+600000
+ 61343 strings out of 467392
+ 1342025 string characters out of 5405638
+ 2458194 words of memory out of 5000000
+ 89486 multiletter control sequences out of 15000+600000
  695573 words of font info for 144 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  115i,24n,125p,1270b,3996s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/public/rsfs/rsfs10.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/urw/symbol/usyr.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/urw/symbol/usyr.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/tuoma/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (34 pages, 1026028 bytes).
+Output written on main.pdf (35 pages, 1140269 bytes).
 PDF statistics:
- 694 PDF objects out of 1000 (max. 8388607)
- 124 named destinations out of 1000 (max. 500000)
- 246 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 708 PDF objects out of 1000 (max. 8388607)
+ 126 named destinations out of 1000 (max. 500000)
+ 254 words of extra memory for PDF output out of 10000 (max. 10000000)
 
