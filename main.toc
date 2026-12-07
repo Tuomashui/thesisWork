@@ -5,26 +5,26 @@
 \contentsline {section}{Acknowledgements}{}{section*.3}%
 \contentsline {section}{Symbols and abbreviations}{}{section*.4}%
 \contentsline {section}{Declarations}{}{section*.5}%
-\contentsline {section}{Lists of figures and tables}{11}{section*.7}%
-\contentsline {section}{\numberline {1}Introduction}{13}{section.1}%
-\contentsline {subsection}{\numberline {1.1}Backround}{13}{subsection.1.1}%
-\contentsline {subsection}{\numberline {1.2}Objectives and delimitations}{14}{subsection.1.2}%
-\contentsline {section}{\numberline {2}Theory}{15}{section.2}%
-\contentsline {subsection}{\numberline {2.1}Yeast}{15}{subsection.2.1}%
-\contentsline {subsection}{\numberline {2.2}Near-infrared absorbance}{16}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}Fermentation}{17}{subsection.2.3}%
-\contentsline {subsection}{\numberline {2.4}Light scattering Mie theory}{18}{subsection.2.4}%
-\contentsline {subsection}{\numberline {2.5}Bayesian inverse problem}{21}{subsection.2.5}%
-\contentsline {section}{\numberline {3}Implementation}{23}{section.3}%
-\contentsline {section}{\numberline {4}Experiments}{25}{section.4}%
-\contentsline {subsection}{\numberline {4.1}Fermentation data}{25}{subsection.4.1}%
-\contentsline {subsection}{\numberline {4.2}Spectroscopic measurements}{25}{subsection.4.2}%
-\contentsline {subsection}{\numberline {4.3}Estimation of the cell size distribution}{25}{subsection.4.3}%
-\contentsline {section}{\numberline {5}Results}{26}{section.5}%
-\contentsline {subsection}{\numberline {5.1}Measured fermentation spectra}{26}{subsection.5.1}%
-\contentsline {subsection}{\numberline {5.2}Sensitivity to the complex refractive index}{29}{subsection.5.2}%
-\contentsline {subsection}{\numberline {5.3}Effect of constraining the absorbance baseline}{29}{subsection.5.3}%
-\contentsline {subsection}{\numberline {5.4}Parameter recovery on synthetic spectra}{31}{subsection.5.4}%
-\contentsline {subsection}{\numberline {5.5}Multimodality}{33}{subsection.5.5}%
-\contentsline {section}{\numberline {6}Conclusions}{34}{section.6}%
-\contentsline {section}{References}{35}{section*.41}%
+\contentsline {section}{Lists of figures and tables}{9}{section*.7}%
+\contentsline {section}{\numberline {1}Introduction}{11}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Backround}{11}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Objectives and delimitations}{12}{subsection.1.2}%
+\contentsline {section}{\numberline {2}Theory}{13}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Yeast}{13}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Near-infrared absorbance}{14}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Fermentation}{15}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Light scattering Mie theory}{16}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Bayesian inverse problem}{19}{subsection.2.5}%
+\contentsline {section}{\numberline {3}Implementation}{21}{section.3}%
+\contentsline {section}{\numberline {4}Experiments}{23}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Fermentation data}{23}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Spectroscopic measurements}{23}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Estimation of the cell size distribution}{23}{subsection.4.3}%
+\contentsline {section}{\numberline {5}Results}{24}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Measured fermentation spectra}{24}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Sensitivity to the complex refractive index}{27}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Effect of constraining the absorbance baseline}{28}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Parameter recovery on synthetic spectra}{29}{subsection.5.4}%
+\contentsline {subsection}{\numberline {5.5}Multimodality}{31}{subsection.5.5}%
+\contentsline {section}{\numberline {6}Conclusions}{32}{section.6}%
+\contentsline {section}{References}{34}{section*.41}%

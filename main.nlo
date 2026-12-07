@@ -1,102 +1,36 @@
-\nomenclatureentry{Aa1$A$@[{$A$}]\begingroup area\nomunit{$\mathrm{m^2}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Aa2$a$@[{$a$}]\begingroup constant\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Acd$C_\mathrm{D}$@[{$C_\mathrm{D}$}]\begingroup drag coefficient\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Acp$c_p$@[{$c_p$}]\begingroup specific heat capacity at constant pressure\nomunit{$\mathrm{J/(kgK)}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Acv$c_v$@[{$c_v$}]\begingroup specific heat capacity at constant volume\nomunit{$\mathrm{J/(kgK)}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Ad$d$@[{$d$}]\begingroup diameter\nomunit{$\mathrm{m}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{AF$\mathbf{F}$@[{$\mathbf{F}$}]\begingroup force vector\nomunit{$\mathrm{N}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Af$f$@[{$f$}]\begingroup frequency\nomunit{$\mathrm{1/s,Hz}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Ag$g$@[{$g$}]\begingroup acceleration due to gravity\nomunit{$\mathrm{m/s^2}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Ah$h$@[{$h$}]\begingroup heat transfer coefficient\nomunit{$\mathrm{W/(m^2K)}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Aj$\mathbf{j}$@[{$\mathbf{j}$}]\begingroup flux vector\nomunit{$\mathrm{m/s}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{AL$L$@[{$L$}]\begingroup characteristic length\nomunit{$\mathrm{m}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Al$l$@[{$l$}]\begingroup length\nomunit{$\mathrm{m}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{AM$M$@[{$M$}]\begingroup torque\nomunit{$\mathrm{Nm}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Am$m$@[{$m$}]\begingroup mass\nomunit{$\mathrm{kg}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{AN$N$@[{$N$}]\begingroup number of particles\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{An2$\mathbf{n}$@[{$\mathbf{n}$}]\begingroup unit normal vector\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Ap$p$@[{$p$}]\begingroup pressure\nomunit{$\mathrm{Pa}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Aq$q$@[{$q$}]\begingroup heat flux\nomunit{$\mathrm{W/m^2}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Aqm$q_\mathrm{m}$@[{$q_\mathrm{m}$}]\begingroup mass flow rate\nomunit{$\mathrm{kg/s}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Ar$r$@[{$r$}]\begingroup radius\nomunit{$\mathrm{m}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{AT$T$@[{$T$}]\begingroup temperature\nomunit{$\mathrm{K}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{At$t$@[{$t$}]\begingroup time\nomunit{$\mathrm{s}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{AV$V$@[{$V$}]\begingroup volume\nomunit{$\mathrm{m^3}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Av$v$@[{$v$}]\begingroup velocity magnitude\nomunit{$\mathrm{m/s}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Av2$\mathbf{v}$@[{$\mathbf{v}$}]\begingroup velocity vector\nomunit{$\mathrm{m/s}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Ax$x$@[{$x$}]\begingroup x-coordinate (width)\nomunit{$\mathrm{m}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Ay$y$@[{$y$}]\begingroup y-coordinate (depth)\nomunit{$\mathrm{m}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Az$z$@[{$z$}]\begingroup z-coordinate (height)\nomunit{$\mathrm{m}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Ba$\alpha$@[{$\alpha$}]\begingroup (alfa)\nomunit{$\mathrm{1/K}$}\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bb$\beta$@[{$\beta$}]\begingroup (beta)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{BG$\Gamma$@[{$\Gamma$}]\begingroup (Gamma)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bg$\gamma$@[{$\gamma$}]\begingroup (gamma)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{BD1$\Delta$@[{$\Delta$}]\begingroup (Delta) usually used for change/difference\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{BD2$\varDelta$@[{$\varDelta$}]\begingroup (varDelta)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bd3$\delta$@[{$\delta$}]\begingroup (delta) notice the difference to $\partial$ (partial differential)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Be1$\epsilon$@[{$\epsilon$}]\begingroup (epsilon)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Be2$\upepsilon$@[{$\upepsilon$}]\begingroup (upepsilon)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bz$\zeta$@[{$\zeta$}]\begingroup (zeta)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Be3$\eta$@[{$\eta$}]\begingroup (eta)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bth$\theta$@[{$\theta$}]\begingroup (theta)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{BTh$\Theta$@[{$\Theta$}]\begingroup (Theta)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bth2$\vartheta$@[{$\vartheta$}]\begingroup (vartheta)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bi$\iota$@[{$\iota$}]\begingroup (iota)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bk$\kappa$@[{$\kappa$}]\begingroup (kappa)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{BL$\Lambda$@[{$\Lambda$}]\begingroup (Lambda)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bl$\lambda$@[{$\lambda$}]\begingroup (lambda)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bm$\mu$@[{$\mu$}]\begingroup (mu)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bm2$\upmu$@[{$\upmu$}]\begingroup (upmu)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bn$\nu$@[{$\nu$}]\begingroup (nu)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{BX$\Xi$@[{$\Xi$}]\begingroup (Xi)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bx$\xi$@[{$\xi$}]\begingroup (xi)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{BP$\Pi$@[{$\Pi$}]\begingroup (Pi)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bp$\pi$@[{$\pi$}]\begingroup (pi) e.g. pressure ratio, note the difference with (uppi) constant $\uppi=3.14\ldots$\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Br$\rho$@[{$\rho$}]\begingroup (rho)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Br2$\uprho$@[{$\uprho$}]\begingroup (uprho)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{BS$\Sigma$@[{$\Sigma$}]\begingroup (Sigma)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bs$\sigma$@[{$\sigma$}]\begingroup (sigma)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bs2$\varsigma$@[{$\varsigma$}]\begingroup (varsigma)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bta$\tau$@[{$\tau$}]\begingroup (tau)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bu$\upsilon$@[{$\upsilon$}]\begingroup (upsilon)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bph$\phi$@[{$\phi$}]\begingroup (phi)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{BPh$\Phi$@[{$\Phi$}]\begingroup (Phi)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bph2$\varphi$@[{$\varphi$}]\begingroup (varphi)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{BX$\chi$@[{$\chi$}]\begingroup (chi)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{BPs$\Psi$@[{$\Psi$}]\begingroup (Psi)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bps$\psi$@[{$\psi$}]\begingroup (psi)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{BO$\Omega$@[{$\Omega$}]\begingroup (Omega)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Bo$\omega$@[{$\omega$}]\begingroup (omega)\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Ceeff@[{eff}]\begingroup effective\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Cmamax@[{max}]\begingroup maximum\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Cmimin@[{min}]\begingroup minimum\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Cgg@[{g}]\begingroup gas\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Cttot@[{tot}]\begingroup total\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Cpp@[{p}]\begingroup particle\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Css@[{s}]\begingroup solid\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Cll@[{l}]\begingroup liquid\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Dpp@[{p}]\begingroup partial layer\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{Ds*@[{*}]\begingroup dimensionless\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{E22D@[{2D}]\begingroup two dimensional\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{E33D@[{3D}]\begingroup three dimensional\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{EcCFD@[{CFD}]\begingroup computational fluid dynamics\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{ElLES@[{LES}]\begingroup large eddy simulation\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{EpPDF@[{PDF}]\begingroup probability density function\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{FArAr@[{Ar}]\begingroup Archimedes number\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{FBiBi@[{Bi}]\begingroup Biot number\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{FFOFo@[{Fo}]\begingroup Fourier number\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{FGrGr@[{Gr}]\begingroup Grashof number\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{FNuNu@[{Nu}]\begingroup Nusselt number\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{FPrPr@[{Pr}]\begingroup Prandtl number\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{FReRe@[{Re}]\begingroup Reynolds number\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{FShSh@[{Sh}]\begingroup Sherwood number\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{FSt1St@[{St}]\begingroup Stanton number\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{FSteSte@[{Ste}]\begingroup Stefan number\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{FStkStk@[{Stk}]\begingroup Stokes number\nomeqref {0}|nompageref}{13}
-\nomenclatureentry{AT$T$@[{$T$}]\begingroup Transmittance\nomeqref {1}|nompageref}{16}
-\nomenclatureentry{AI$I$@[{$I$}]\begingroup Transmitted light intensity\nomeqref {1}|nompageref}{16}
-\nomenclatureentry{AI0$I_0$@[{$I_0$}]\begingroup Reference light intensity\nomeqref {1}|nompageref}{16}
-\nomenclatureentry{AA$A$@[{$A$}]\begingroup Absorbance\nomeqref {1}|nompageref}{16}
-\nomenclatureentry{Be$\varepsilon$@[{$\varepsilon$}]\begingroup Molar absorptivity\nomeqref {1}|nompageref}{16}
-\nomenclatureentry{Ab$b$@[{$b$}]\begingroup Optical path length\nomeqref {1}|nompageref}{16}
-\nomenclatureentry{Ac$c$@[{$c$}]\begingroup Concentration\nomeqref {1}|nompageref}{16}
+\nomenclatureentry{AT$T$@[{$T$}]\begingroup Transmittance\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AI$I$@[{$I$}]\begingroup Transmitted light intensity\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AI0$I_0$@[{$I_0$}]\begingroup Reference light intensity\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AA$A$@[{$A$}]\begingroup Absorbance\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Be$\varepsilon$@[{$\varepsilon$}]\begingroup Molar absorptivity\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Ab$b$@[{$b$}]\begingroup Optical path length\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Ac$c$@[{$c$}]\begingroup Concentration\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Ar$r$@[{$r$}]\begingroup Particle radius~$\mathrm{\mu m}$\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Armin$r_{\min}$@[{$r_{\min}$}]\begingroup Lower radius bound~$\mathrm{\mu m}$\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Armax$r_{\max}$@[{$r_{\max}$}]\begingroup Upper radius bound~$\mathrm{\mu m}$\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AIscat$I_{\mathrm{sca}}$@[{$I_{\mathrm{sca}}$}]\begingroup Angular scattering intensity\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AS1$S_1$@[{$S_1$}]\begingroup First angular scattering amplitude\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AS2$S_2$@[{$S_2$}]\begingroup Second angular scattering amplitude\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{ACext$C_{\mathrm{ext}}$@[{$C_{\mathrm{ext}}$}]\begingroup Extinction cross section~$\mathrm{m^2}$\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{ACsca$C_{\mathrm{sca}}$@[{$C_{\mathrm{sca}}$}]\begingroup Scattering cross section~$\mathrm{m^2}$\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{ACabs$C_{\mathrm{abs}}$@[{$C_{\mathrm{abs}}$}]\begingroup Absorption cross section~$\mathrm{m^2}$\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AQext$Q_{\mathrm{ext}}$@[{$Q_{\mathrm{ext}}$}]\begingroup Extinction efficiency\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AQsca$Q_{\mathrm{sca}}$@[{$Q_{\mathrm{sca}}$}]\begingroup Scattering efficiency\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AQabs$Q_{\mathrm{abs}}$@[{$Q_{\mathrm{abs}}$}]\begingroup Absorption efficiency\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AQFS$Q_{\mathrm{FS}}$@[{$Q_{\mathrm{FS}}$}]\begingroup Forward scattering efficiency collected by the detector\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{AI0fit$I_{0,\mathrm{fit}}$@[{$I_{0,\mathrm{fit}}$}]\begingroup Scale factor for the particle contribution\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{ABfit$B$@[{$B$}]\begingroup Wavelength-independent absorbance offset\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{ANpdf$\mathcal{LN}(\mu,\sigma,r)$@[{$\mathcal{LN}(\mu,\sigma,r)$}]\begingroup Lognormal radius probability density\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Amu$\mu$@[{$\mu$}]\begingroup Median of the lognormal radius distribution~$\mathrm{\mu m}$\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Asigma$\sigma$@[{$\sigma$}]\begingroup Standard deviation of log-radius\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Aphi$\boldsymbol{\phi}$@[{$\boldsymbol{\phi}$}]\begingroup Vector of unknown model parameters\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Ay$\mathbf{y}$@[{$\mathbf{y}$}]\begingroup Vector of measured absorbance values\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Aq$\pi(\boldsymbol{\phi})$@[{$\pi(\boldsymbol{\phi})$}]\begingroup Prior density of the model parameters\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Alambda$\lambda$@[{$\lambda$}]\begingroup Wavelength~$\mathrm{\mu m}$\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Aeta$\eta$@[{$\eta$}]\begingroup Logarithm of the measurement noise standard deviation\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{Asnoise$s_\varepsilon$@[{$s_\varepsilon$}]\begingroup Measurement noise standard deviation\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{ANobs$n$@[{$n$}]\begingroup Number of measured wavelengths\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{EMCMCMCMC@[{MCMC}]\begingroup Markov chain Monte Carlo\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{ENIRNIR@[{NIR}]\begingroup Near-infrared\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{EDRAMDRAM@[{DRAM}]\begingroup Delayed rejection adaptive Metropolis\nomeqref {1}|nompageref}{14}
+\nomenclatureentry{ENANA@[{NA}]\begingroup Numerical aperture\nomeqref {1}|nompageref}{14}

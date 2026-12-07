@@ -1,112 +1,42 @@
 
 \begin{thenomenclature} 
 \nomgroup{A}
-  \item [{$A$}]\begingroup Absorbance\nomeqref {20}\nompageref{15}
-  \item [{$A$}]\begingroup area\nomunit{$\mathrm{m^2}$}\nomeqref {0}\nompageref{8}
-  \item [{$a$}]\begingroup constant\nomeqref {0}\nompageref{8}
-  \item [{$b$}]\begingroup Optical path length\nomeqref {20}\nompageref{15}
-  \item [{$c$}]\begingroup Concentration\nomeqref {20}\nompageref{15}
-  \item [{$C_\mathrm{D}$}]\begingroup drag coefficient\nomeqref {0}\nompageref{8}
-  \item [{$c_p$}]\begingroup specific heat capacity at constant pressure\nomunit{$\mathrm{J/(kgK)}$}\nomeqref {0}\nompageref{8}
-  \item [{$c_v$}]\begingroup specific heat capacity at constant volume\nomunit{$\mathrm{J/(kgK)}$}\nomeqref {0}\nompageref{8}
-  \item [{$d$}]\begingroup diameter\nomunit{$\mathrm{m}$}\nomeqref {0}\nompageref{8}
-  \item [{$\mathbf{F}$}]\begingroup force vector\nomunit{$\mathrm{N}$}\nomeqref {0}\nompageref{8}
-  \item [{$f$}]\begingroup frequency\nomunit{$\mathrm{1/s,Hz}$}\nomeqref {0}\nompageref{8}
-  \item [{$g$}]\begingroup acceleration due to gravity\nomunit{$\mathrm{m/s^2}$}\nomeqref {0}\nompageref{8}
-  \item [{$h$}]\begingroup heat transfer coefficient\nomunit{$\mathrm{W/(m^2K)}$}\nomeqref {0}\nompageref{8}
-  \item [{$I$}]\begingroup Transmitted light intensity\nomeqref {20}\nompageref{15}
-  \item [{$I_0$}]\begingroup Reference light intensity\nomeqref {20}\nompageref{15}
-  \item [{$\mathbf{j}$}]\begingroup flux vector\nomunit{$\mathrm{m/s}$}\nomeqref {0}\nompageref{8}
-  \item [{$L$}]\begingroup characteristic length\nomunit{$\mathrm{m}$}\nomeqref {0}\nompageref{8}
-  \item [{$l$}]\begingroup length\nomunit{$\mathrm{m}$}\nomeqref {0}\nompageref{8}
-  \item [{$M$}]\begingroup torque\nomunit{$\mathrm{Nm}$}\nomeqref {0}\nompageref{8}
-  \item [{$m$}]\begingroup mass\nomunit{$\mathrm{kg}$}\nomeqref {0}\nompageref{8}
-  \item [{$N$}]\begingroup number of particles\nomeqref {0}\nompageref{8}
-  \item [{$\mathbf{n}$}]\begingroup unit normal vector\nomeqref {0}\nompageref{8}
-  \item [{$p$}]\begingroup pressure\nomunit{$\mathrm{Pa}$}\nomeqref {0}\nompageref{8}
-  \item [{$q$}]\begingroup heat flux\nomunit{$\mathrm{W/m^2}$}\nomeqref {0}\nompageref{8}
-  \item [{$q_\mathrm{m}$}]\begingroup mass flow rate\nomunit{$\mathrm{kg/s}$}\nomeqref {0}\nompageref{8}
-  \item [{$r$}]\begingroup radius\nomunit{$\mathrm{m}$}\nomeqref {0}\nompageref{8}
-  \item [{$T$}]\begingroup Transmittance\nomeqref {20}\nompageref{15}
-  \item [{$T$}]\begingroup temperature\nomunit{$\mathrm{K}$}\nomeqref {0}\nompageref{8}
-  \item [{$t$}]\begingroup time\nomunit{$\mathrm{s}$}\nomeqref {0}\nompageref{8}
-  \item [{$V$}]\begingroup volume\nomunit{$\mathrm{m^3}$}\nomeqref {0}\nompageref{8}
-  \item [{$v$}]\begingroup velocity magnitude\nomunit{$\mathrm{m/s}$}\nomeqref {0}\nompageref{8}
-  \item [{$\mathbf{v}$}]\begingroup velocity vector\nomunit{$\mathrm{m/s}$}\nomeqref {0}\nompageref{8}
-  \item [{$x$}]\begingroup x-coordinate (width)\nomunit{$\mathrm{m}$}\nomeqref {0}\nompageref{8}
-  \item [{$y$}]\begingroup y-coordinate (depth)\nomunit{$\mathrm{m}$}\nomeqref {0}\nompageref{8}
-  \item [{$z$}]\begingroup z-coordinate (height)\nomunit{$\mathrm{m}$}\nomeqref {0}\nompageref{8}
-\nomgroup{B}
-  \item [{$\alpha$}]\begingroup (alfa)\nomunit{$\mathrm{1/K}$}\nomeqref {0}\nompageref{8}
-  \item [{$\beta$}]\begingroup (beta)\nomeqref {0}\nompageref{8}
-  \item [{$\Delta$}]\begingroup (Delta) usually used for change/difference\nomeqref {0}\nompageref{8}
-  \item [{$\varDelta$}]\begingroup (varDelta)\nomeqref {0}\nompageref{8}
-  \item [{$\delta$}]\begingroup (delta) notice the difference to $\partial$ (partial differential)\nomeqref {0}\nompageref{8}
-  \item [{$\varepsilon$}]\begingroup Molar absorptivity\nomeqref {20}\nompageref{15}
-  \item [{$\epsilon$}]\begingroup (epsilon)\nomeqref {0}\nompageref{8}
-  \item [{$\upepsilon$}]\begingroup (upepsilon)\nomeqref {0}\nompageref{8}
-  \item [{$\eta$}]\begingroup (eta)\nomeqref {0}\nompageref{8}
-  \item [{$\Gamma$}]\begingroup (Gamma)\nomeqref {0}\nompageref{8}
-  \item [{$\gamma$}]\begingroup (gamma)\nomeqref {0}\nompageref{8}
-  \item [{$\iota$}]\begingroup (iota)\nomeqref {0}\nompageref{8}
-  \item [{$\kappa$}]\begingroup (kappa)\nomeqref {0}\nompageref{8}
-  \item [{$\Lambda$}]\begingroup (Lambda)\nomeqref {0}\nompageref{8}
-  \item [{$\lambda$}]\begingroup (lambda)\nomeqref {0}\nompageref{8}
-  \item [{$\mu$}]\begingroup (mu)\nomeqref {0}\nompageref{8}
-  \item [{$\upmu$}]\begingroup (upmu)\nomeqref {0}\nompageref{8}
-  \item [{$\nu$}]\begingroup (nu)\nomeqref {0}\nompageref{8}
-  \item [{$\Omega$}]\begingroup (Omega)\nomeqref {0}\nompageref{8}
-  \item [{$\omega$}]\begingroup (omega)\nomeqref {0}\nompageref{8}
-  \item [{$\Pi$}]\begingroup (Pi)\nomeqref {0}\nompageref{8}
-  \item [{$\pi$}]\begingroup (pi) e.g. pressure ratio, note the difference with (uppi) constant $\uppi=3.14\ldots$\nomeqref {0}\nompageref{8}
-  \item [{$\Phi$}]\begingroup (Phi)\nomeqref {0}\nompageref{8}
-  \item [{$\phi$}]\begingroup (phi)\nomeqref {0}\nompageref{8}
-  \item [{$\varphi$}]\begingroup (varphi)\nomeqref {0}\nompageref{8}
-  \item [{$\Psi$}]\begingroup (Psi)\nomeqref {0}\nompageref{8}
-  \item [{$\psi$}]\begingroup (psi)\nomeqref {0}\nompageref{8}
-  \item [{$\rho$}]\begingroup (rho)\nomeqref {0}\nompageref{8}
-  \item [{$\uprho$}]\begingroup (uprho)\nomeqref {0}\nompageref{8}
-  \item [{$\Sigma$}]\begingroup (Sigma)\nomeqref {0}\nompageref{8}
-  \item [{$\sigma$}]\begingroup (sigma)\nomeqref {0}\nompageref{8}
-  \item [{$\varsigma$}]\begingroup (varsigma)\nomeqref {0}\nompageref{8}
-  \item [{$\tau$}]\begingroup (tau)\nomeqref {0}\nompageref{8}
-  \item [{$\Theta$}]\begingroup (Theta)\nomeqref {0}\nompageref{8}
-  \item [{$\theta$}]\begingroup (theta)\nomeqref {0}\nompageref{8}
-  \item [{$\vartheta$}]\begingroup (vartheta)\nomeqref {0}\nompageref{8}
-  \item [{$\upsilon$}]\begingroup (upsilon)\nomeqref {0}\nompageref{8}
-  \item [{$\chi$}]\begingroup (chi)\nomeqref {0}\nompageref{8}
-  \item [{$\Xi$}]\begingroup (Xi)\nomeqref {0}\nompageref{8}
-  \item [{$\xi$}]\begingroup (xi)\nomeqref {0}\nompageref{8}
-  \item [{$\zeta$}]\begingroup (zeta)\nomeqref {0}\nompageref{8}
-\nomgroup{C}
-  \item [{eff}]\begingroup effective\nomeqref {0}\nompageref{8}
-  \item [{g}]\begingroup gas\nomeqref {0}\nompageref{8}
-  \item [{l}]\begingroup liquid\nomeqref {0}\nompageref{8}
-  \item [{max}]\begingroup maximum\nomeqref {0}\nompageref{8}
-  \item [{min}]\begingroup minimum\nomeqref {0}\nompageref{8}
-  \item [{p}]\begingroup particle\nomeqref {0}\nompageref{8}
-  \item [{s}]\begingroup solid\nomeqref {0}\nompageref{8}
-  \item [{tot}]\begingroup total\nomeqref {0}\nompageref{8}
-\nomgroup{D}
-  \item [{p}]\begingroup partial layer\nomeqref {0}\nompageref{8}
-  \item [{*}]\begingroup dimensionless\nomeqref {0}\nompageref{8}
+  \item [{$A$}]\begingroup Absorbance\nomeqref {1}\nompageref{16}
+  \item [{$b$}]\begingroup Optical path length\nomeqref {1}\nompageref{16}
+  \item [{$B$}]\begingroup Wavelength-independent absorbance offset\nomeqref {1}\nompageref{16}
+  \item [{$c$}]\begingroup Concentration\nomeqref {1}\nompageref{16}
+  \item [{$C_{\mathrm{abs}}$}]\begingroup Absorption cross section~$\mathrm{m^2}$\nomeqref {1}\nompageref{16}
+  \item [{$C_{\mathrm{ext}}$}]\begingroup Extinction cross section~$\mathrm{m^2}$\nomeqref {1}\nompageref{16}
+  \item [{$C_{\mathrm{sca}}$}]\begingroup Scattering cross section~$\mathrm{m^2}$\nomeqref {1}\nompageref{16}
+  \item [{$\eta$}]\begingroup Logarithm of the measurement noise standard deviation\nomeqref {1}\nompageref{16}
+  \item [{$I$}]\begingroup Transmitted light intensity\nomeqref {1}\nompageref{16}
+  \item [{$I_0$}]\begingroup Reference light intensity\nomeqref {1}\nompageref{16}
+  \item [{$I_{0,\mathrm{fit}}$}]\begingroup Scale factor for the particle contribution\nomeqref {1}\nompageref{16}
+  \item [{$I_{\mathrm{sca}}$}]\begingroup Angular scattering intensity\nomeqref {1}\nompageref{16}
+  \item [{$\lambda$}]\begingroup Wavelength~$\mathrm{\mu m}$\nomeqref {1}\nompageref{16}
+  \item [{$\mu$}]\begingroup Median of the lognormal radius distribution~$\mathrm{\mu m}$\nomeqref {1}\nompageref{16}
+  \item [{$n$}]\begingroup Number of measured wavelengths\nomeqref {1}\nompageref{16}
+  \item [{$\mathcal{LN}(\mu,\sigma,r)$}]\begingroup Lognormal radius probability density\nomeqref {1}\nompageref{16}
+  \item [{$\boldsymbol{\phi}$}]\begingroup Vector of unknown model parameters\nomeqref {1}\nompageref{16}
+  \item [{$\pi(\boldsymbol{\phi})$}]\begingroup Prior density of the model parameters\nomeqref {1}\nompageref{16}
+  \item [{$Q_{\mathrm{abs}}$}]\begingroup Absorption efficiency\nomeqref {1}\nompageref{16}
+  \item [{$Q_{\mathrm{ext}}$}]\begingroup Extinction efficiency\nomeqref {1}\nompageref{16}
+  \item [{$Q_{\mathrm{FS}}$}]\begingroup Forward scattering efficiency collected by the detector\nomeqref {1}\nompageref{16}
+  \item [{$Q_{\mathrm{sca}}$}]\begingroup Scattering efficiency\nomeqref {1}\nompageref{16}
+  \item [{$r$}]\begingroup Particle radius~$\mathrm{\mu m}$\nomeqref {1}\nompageref{16}
+  \item [{$r_{\max}$}]\begingroup Upper radius bound~$\mathrm{\mu m}$\nomeqref {1}\nompageref{16}
+  \item [{$r_{\min}$}]\begingroup Lower radius bound~$\mathrm{\mu m}$\nomeqref {1}\nompageref{16}
+  \item [{$S_1$}]\begingroup First angular scattering amplitude\nomeqref {1}\nompageref{16}
+  \item [{$S_2$}]\begingroup Second angular scattering amplitude\nomeqref {1}\nompageref{16}
+  \item [{$\sigma$}]\begingroup Standard deviation of log-radius\nomeqref {1}\nompageref{16}
+  \item [{$s_\varepsilon$}]\begingroup Measurement noise standard deviation\nomeqref {1}\nompageref{16}
+  \item [{$T$}]\begingroup Transmittance\nomeqref {1}\nompageref{16}
+  \item [{$\mathbf{y}$}]\begingroup Vector of measured absorbance values\nomeqref {1}\nompageref{16}
+  \item [{$\varepsilon$}]\begingroup Molar absorptivity\nomeqref {1}\nompageref{16}
 \nomgroup{E}
-  \item [{2D}]\begingroup two dimensional\nomeqref {0}\nompageref{8}
-  \item [{3D}]\begingroup three dimensional\nomeqref {0}\nompageref{8}
-  \item [{CFD}]\begingroup computational fluid dynamics\nomeqref {0}\nompageref{8}
-  \item [{LES}]\begingroup large eddy simulation\nomeqref {0}\nompageref{8}
-  \item [{PDF}]\begingroup probability density function\nomeqref {0}\nompageref{8}
-\nomgroup{F}
-  \item [{Ar}]\begingroup Archimedes number\nomeqref {0}\nompageref{8}
-  \item [{Bi}]\begingroup Biot number\nomeqref {0}\nompageref{8}
-  \item [{Fo}]\begingroup Fourier number\nomeqref {0}\nompageref{8}
-  \item [{Gr}]\begingroup Grashof number\nomeqref {0}\nompageref{8}
-  \item [{Nu}]\begingroup Nusselt number\nomeqref {0}\nompageref{8}
-  \item [{Pr}]\begingroup Prandtl number\nomeqref {0}\nompageref{8}
-  \item [{Re}]\begingroup Reynolds number\nomeqref {0}\nompageref{8}
-  \item [{Sh}]\begingroup Sherwood number\nomeqref {0}\nompageref{8}
-  \item [{St}]\begingroup Stanton number\nomeqref {0}\nompageref{8}
-  \item [{Ste}]\begingroup Stefan number\nomeqref {0}\nompageref{8}
-  \item [{Stk}]\begingroup Stokes number\nomeqref {0}\nompageref{8}
+  \item [{DRAM}]\begingroup Delayed rejection adaptive Metropolis\nomeqref {1}\nompageref{16}
+  \item [{MCMC}]\begingroup Markov chain Monte Carlo\nomeqref {1}\nompageref{16}
+  \item [{NA}]\begingroup Numerical aperture\nomeqref {1}\nompageref{16}
+  \item [{NIR}]\begingroup Near-infrared\nomeqref {1}\nompageref{16}
 
 \end{thenomenclature}

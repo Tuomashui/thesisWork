@@ -161,6 +161,16 @@ $1.525+0.010i$ (0.5--25 $\mu$m)
 \end{table}
 
 \subsection{Effect of constraining the absorbance baseline}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{figs/fermentation/spectra_nonnegative.pdf}
+    \caption{Shifted fermentation spectra with the Mie baseline restricted
+    to $[0,3]$ absorbance units. The observations, fits, residuals and
+    pointwise Mie credible bands use the conventions of
+    Figure~\ref{fig:comparison-raw}.}\label{fig:comparison-nonnegative}
+\end{figure}
+
 Adding 0.9284 absorbance units made the measured spectra nonnegative
 which is physically accurate respect to absorbance.
 Each shifted spectrum was then fitted independently with its Mie baseline
@@ -180,14 +190,6 @@ parameter also shifted from 6.21--6.23~$\mu$m for the raw spectra to
 measured spectral shapes. Their differing radius estimates show the
 sensitivity of the inferred size to the assumed background.
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=\linewidth]{figs/fermentation/spectra_nonnegative.pdf}
-    \caption{Shifted fermentation spectra with the Mie baseline restricted
-    to $[0,3]$ absorbance units. The observations, fits, residuals and
-    pointwise Mie credible bands use the conventions of
-    Figure~\ref{fig:comparison-raw}.}\label{fig:comparison-nonnegative}
-\end{figure}
 
 \subsection{Parameter recovery on synthetic spectra}
 The simulations used known parameter values. The radius
