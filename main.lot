@@ -1,7 +1,3 @@
 \babel@toc {english}{}\relax 
 \babel@toc {finnish}{}\relax 
 \babel@toc {english}{}\relax 
-\contentsline {table}{\numberline {1}{\ignorespaces In-sample RMSE in absorbance units. Measured EMSC uses the full raw time series as its reference. Each synthetic EMSC reference excludes the spectrum being fitted. Times apply to the measured rows.}}{27}{table.caption.34}%
-\contentsline {table}{\numberline {2}{\ignorespaces Posterior medians for Mie fits. Radius is the lognormal scale radius in micrometres (median before truncation). Synthetic cases use the listed rows as comparison labels. The true log-width, scale, baseline and noise standard deviation are 0.15, 0.20, 0.15 and 0.15, respectively.}}{28}{table.caption.35}%
-\contentsline {table}{\numberline {3}{\ignorespaces Joint MCMC acceptance (percent of iterations accepting an update, including delayed rejection). All five parameters are updated together. Each chain ran for 15,000 iterations, with 3,500 discarded and every fifth subsequent draw retained (2,300 draws).}}{28}{table.caption.36}%
-\contentsline {table}{\numberline {4}{\ignorespaces Raw-spectrum RMSE in absorbance units for the seven complex refractive-index Mie grids. Each entry represents the best fit on the radius and distribution-width search grid, with a fitted scale and signed baseline. All grids contained 800 radii.}}{29}{table.caption.37}%
