@@ -1,14 +1,57 @@
 \section{Conclusions}
 
-The mie scattering theory gave a satisfactory estimate of the yeast cell distribution, 
-when the yeast cell distribution was modeled as a log-normal distribution.
-However, the mie scattering theory is not a perfect model for the yeast cell distribution,
-because the yeast cells are not perfect spheres
-and the refractive index of the yeast cells is not constant.
-However the NIR absorbance might not have enough information to estimate the yeast cell distribution 
-with a more complex model.
-Further research is needed to find out if the mie scattering theory is a good model for the yeast cell distribution.
-For real time applications a Kalman filter could be used to estimate the yeast cell distribution 
-from the NIR absorbance data with the help of the mie scattering theory and the MCMC methods.
+This study investigated whether near-infrared (NIR) absorbance spectra can
+be used to estimate yeast cell size distributions by combining Mie
+scattering theory with Markov chain Monte Carlo (MCMC) sampling. The
+results show that the model can reproduce broad wavelength-dependent
+features in the measured spectra. For the four raw fermentation spectra
+analysed, the Mie model reduced the in-sample RMSE from 0.2407--0.3190
+absorbance units for a constant baseline to 0.0650--0.0880. However, the
+estimated median radius was sensitive to modelling assumptions and
+sampling, so spectral agreement alone does not establish that the inferred
+cell size distribution is accurate.
+
+The synthetic recovery experiments demonstrated this distinction. A
+spectrum generated with a known radius could be fitted closely while the
+sampled radius remained far from its generating value. In a separate
+initialization comparison for a synthetic spectrum with a 7~$\mu$m
+median radius, chains started at 1, 4 and 7~$\mu$m produced median
+estimates of 3.16, 4.96 and 6.95~$\mu$m, respectively. Profile
+likelihoods also contained separated regions of plausible radii. These
+results indicate that the measured wavelength dependence can be
+insufficient to distinguish radius from changes in distribution width,
+particle scale, baseline and noise.
+
+For the measured fermentation spectra, the fitted median radius was close
+to 6.2~$\mu$m at the four acquisition times considered. The fits improved
+substantially over a wavelength-independent baseline, but the residuals
+retained wavelength structure. Further, constraining the baseline to be
+nonnegative shifted the fitted radius to approximately 1~$\mu$m and
+increased the RMSE. The inferred radius is therefore conditional on the
+reference treatment and the assumed offset as well as on the Mie model.
+The experimental comparison supports the use of the model to describe
+parts of the spectral variation. It does not independently validate the
+estimated yeast cell radii.
+
+Several limitations define the scope of these conclusions. Mie theory
+represents cells as homogeneous spheres, whereas yeast cells vary in
+shape, internal structure and refractive index. The analysis also uses a
+lognormal radius distribution and a simplified wavelength-independent
+baseline. The available spectra were measured relative to a reference
+that already contained yeast, which makes the fitted scale relative to
+that reference rather than a direct cell concentration. No independent
+cell size distribution was available here to validate the real-data
+estimates.
+
+Future work should first compare the inferred distributions with
+independent measurements, such as microscopy or image analysis, collected
+at matching fermentation times. It should also assess sensitivity to the
+refractive index, reference spectrum, baseline model, radius bounds and
+distribution family. For the inverse problem, profile likelihoods and
+multiple chains started in distinct supported regions can reveal
+ambiguity that a single chain may miss. Only after the estimates are
+validated and the temporal behavior is characterized would it be
+appropriate to evaluate sequential estimation methods for online
+monitoring.
 
 \clearpage
