@@ -62,8 +62,8 @@
   </rdf:Description> 
   <rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/"> 
    <dc:format>application/pdf</dc:format> 
-   <dc:title><rdf:Alt><rdf:li xml:lang="x-default">Bayesian estimation of yeast cell size distribution from near-infrared absorbance</rdf:li></rdf:Alt></dc:title>
-   <dc:creator><rdf:Seq><rdf:li>Tuomas Huilla</rdf:li></rdf:Seq></dc:creator>
+   <dc:title><rdf:Alt><rdf:li xml:lang="x-default">Yeast cell distribution estimation from Near-infrared absorbance data using Markov Chain Monte Carlo</rdf:li></rdf:Alt></dc:title>
+   <dc:creator><rdf:Seq><rdf:li>Author_firstname Author_lastname</rdf:li></rdf:Seq></dc:creator>
    <dc:language><rdf:Bag><rdf:li>en-GB</rdf:li></rdf:Bag></dc:language>
    <dc:description><rdf:Alt><rdf:li xml:lang="x-default">The abstract or short description.</rdf:li></rdf:Alt></dc:description>
    <dc:subject><rdf:Bag><rdf:li>template</rdf:li>
@@ -80,25 +80,15 @@
   </rdf:Description> 
   <rdf:Description rdf:about="" xmlns:xmp="http://ns.adobe.com/xap/1.0/"> 
    <xmp:CreatorTool>LaTeX with hyperref</xmp:CreatorTool> 
-<<<<<<< HEAD
-   <xmp:ModifyDate>2026-12-07T20:30:32+02:00</xmp:ModifyDate> 
-   <xmp:CreateDate>2026-12-07T20:30:32+02:00</xmp:CreateDate> 
-   <xmp:MetadataDate>2026-12-07T20:30:32+02:00</xmp:MetadataDate> 
-=======
-   <xmp:ModifyDate>2026-11-30T16:57:15+02:00</xmp:ModifyDate> 
-   <xmp:CreateDate>2026-11-30T16:57:15+02:00</xmp:CreateDate> 
-   <xmp:MetadataDate>2026-11-30T16:57:15+02:00</xmp:MetadataDate> 
->>>>>>> parent of 905b766 (pusku pöytäkoneelta)
+   <xmp:ModifyDate>2026-12-02T20:36:13+02:00</xmp:ModifyDate> 
+   <xmp:CreateDate>2026-12-02T20:36:13+02:00</xmp:CreateDate> 
+   <xmp:MetadataDate>2026-12-02T20:36:13+02:00</xmp:MetadataDate> 
   </rdf:Description> 
   <rdf:Description rdf:about="" xmlns:xmpRights = "http://ns.adobe.com/xap/1.0/rights/"> 
   </rdf:Description> 
   <rdf:Description rdf:about="" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"> 
    <xmpMM:DocumentID>uuid:DF005B57-2A06-8753-7167-92D8CE935460</xmpMM:DocumentID> 
-<<<<<<< HEAD
-   <xmpMM:InstanceID>uuid:D865058B-C18A-95C3-40D3-E1A0DAA2F838</xmpMM:InstanceID> 
-=======
-   <xmpMM:InstanceID>uuid:ABE79E0F-5E56-62CA-D17A-68B44DF514F0</xmpMM:InstanceID> 
->>>>>>> parent of 905b766 (pusku pöytäkoneelta)
+   <xmpMM:InstanceID>uuid:015F6042-79FD-37D7-7783-83CA63D4C0CA</xmpMM:InstanceID> 
   </rdf:Description> 
  </rdf:RDF> 
 </x:xmpmeta> 
