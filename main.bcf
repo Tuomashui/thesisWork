@@ -2413,8 +2413,6 @@
     <bcf:citekey order="15" intorder="1">oceanOptics2016</bcf:citekey>
     <bcf:citekey order="16" intorder="1">laine2020mcmcstat</bcf:citekey>
     <bcf:citekey order="17" intorder="1">huilla2025</bcf:citekey>
-    <bcf:citekey order="18" intorder="1">huilla2025</bcf:citekey>
-    <bcf:citekey order="19" intorder="1">huilla2025</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="nyt">
