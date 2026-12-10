@@ -19,15 +19,33 @@ If relevant (double or triple degrees), In co-operation with partner university/
 \thesisyear\\
 \pageref{myLastPage} pages, \totalfigures~figures, \totaltables~tables and XX appendices\\
 Examiners: \examinerA~and \examinerB\\
-Keywords: key1, key2
+Keywords: Mie scattering, Bayesian estimation, near-infrared, fermentation, absorbance
 \end{spacing}
 
 \vspace{1em}
 \begin{spacing}{1.0}
-In this work will be discussed the possibility to estimate growing yeast cells based on the light scattering that is happening in near-infrared absorbance spectra. 
+In this work will be introduced a method fo the estimation of yeast cell size distributions 
+from near-infrared absorbance spectra using Mie scattering theory and 
+Markov chain Monte Carlo (MCMC). A forward model integrates scattering
+contributions over a particle size distribution to predict the measured
+spectrum. MCMC is then used to estimate model parameters and quantify
+their uncertainty.
 
-Nowadays it is more and more crucial to have fast measurements and analysis which is often the bottle neck of the process. 
+The method was evaluated using synthetic spectra and applied to measured
+fermentation spectra. Synthetic tests showed that parameter recovery 
+depends on identifiability: estimates were less reliable for larger 
+particle sizes, where the spectra provide weaker distinction between 
+parameter values. For measured spectra, Mie model fits were compared 
+with an empirical baseline correction, and raw spectra were compared 
+with nonnegative spectra. These comparisons showed that preprocessing 
+affects the inferred parameter values and that a good spectral fit alone
+does not ensure that the particle size distribution is uniquely determined.
 
-Data gathering is getting cheaper and more accessable 
+The results demonstrate the potential of Mie-based Bayesian modelling 
+for estimating yeast cell size distributions from near-infrared data, 
+while highlighting the need to interpret posterior uncertainty and 
+parameter identifiability carefully. Further validation against 
+independent particle size measurements is needed before the method 
+can be used to draw reliable conclusions about changes in fermentation.
 \end{spacing}
 \clearpage % This command will start the next section from the new page

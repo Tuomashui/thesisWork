@@ -161,16 +161,14 @@ $1.525+0.010i$ (0.5--25 $\mu$m)
 \end{table}
 
 \subsection{Effect of constraining the absorbance baseline}
-
 \begin{figure}[H]
     \centering
-    \includegraphics[width=\linewidth]{figs/fermentation/spectra_nonnegative.pdf}
+    \includegraphics[width=0.85\linewidth]{figs/fermentation/spectra_nonnegative.pdf}
     \caption{Shifted fermentation spectra with the Mie baseline restricted
     to $[0,3]$ absorbance units. The observations, fits, residuals and
     pointwise Mie credible bands use the conventions of
     Figure~\ref{fig:comparison-raw}.}\label{fig:comparison-nonnegative}
 \end{figure}
-
 Adding 0.9284 absorbance units made the measured spectra nonnegative
 which is physically accurate respect to absorbance.
 Each shifted spectrum was then fitted independently with its Mie baseline
@@ -192,6 +190,15 @@ sensitivity of the inferred size to the assumed background.
 
 
 \subsection{Parameter recovery on synthetic spectra}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\linewidth]{figs/fermentation/spectra_synthetic.pdf}
+    \caption{Synthetic absorbance spectra, fitted curves and residuals,
+    labelled by the generating radius parameter. Red points show simulated
+    observations. The solid blue Mie fits, dashed blue EMSC reconstructions
+    and gray credible bands follow Figure~\ref{fig:comparison-raw}.
+    Each synthetic EMSC reference was calculated from the other three cases.}\label{fig:comparison-synthetic}
+\end{figure}
 The simulations used known parameter values. The radius
 parameter is $\exp(\mu)$, the median of the underlying lognormal
 distribution before applying the lower particle-radius cutoff of
@@ -204,29 +211,15 @@ In the 1.91~$\mu$m case, the spectral RMSE was 0.1691 absorbance
 units, close to the simulated noise standard deviation of 0.15,
 despite the large radius error. Thus, a fit close to the noise level
 could still give poor radius recovery in an individual chain.
-
 \begin{figure}[H]
     \centering
-    \includegraphics[width=\linewidth]{figs/fermentation/spectra_synthetic.pdf}
-    \caption{Synthetic absorbance spectra, fitted curves and residuals,
-    labelled by the generating radius parameter. Red points show simulated
-    observations. The solid blue Mie fits, dashed blue EMSC reconstructions
-    and gray credible bands follow Figure~\ref{fig:comparison-raw}.
-    Each synthetic EMSC reference was calculated from the other three cases.}\label{fig:comparison-synthetic}
+    \includegraphics[width=0.75\linewidth]{figs/fermentation/spectra_parameter_medians.pdf}
+    \caption{Posterior medians and 95\% credible intervals for the five Mie
+    parameters, shown separately for synthetic, raw and nonnegative spectra.
+    Lines connect the four acquisition rows. Squares denote synthetic fits,
+    triangles raw fits, circles nonnegative fits, and diamonds the synthetic
+    generating values.}\label{fig:spectra-parameter-medians}
 \end{figure}
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=\linewidth]{figs/fermentation/spectra_parameter_medians.pdf}
-    \caption{Posterior medians of the five Mie parameters. The horizontal
-    coordinates identify acquisition rows for the measured spectra and
-    matched case labels for the simulations. Crosses indicate the synthetic
-    generating values. The baseline and noise standard deviation are in
-absorbance units.}\label{fig:spectra-parameter-medians}
-\end{figure}
-
-\subsection{Multimodality}
-
 
 
 \clearpage

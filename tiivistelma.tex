@@ -19,15 +19,39 @@ Mikäli yhteistutkinto-ohjelma, Yhteistyöyliopisto: Yliopiston nimi
 \thesisyear\\
 \pageref{myLastPage} sivua, \totalfigures~kuvaa, \totaltables~taulukkoa and XX liitettä\\
 Tarkastajat: \examinerAFIN~ja \examinerBFIN\\
-Avainsanat: Bayesian estimation, Mie scattering, near-infrared, yeast cells
+Avainsanat: Mie sironta, Bayesiläinen estimointi, lähi-infrapuna, käymisreaktio, absorbanssi
 \end{spacing}
 
 \vspace{1em}
 \begin{spacing}{1.0}
-Tässä työssä esitellään menetelmiä joilla mahdollisesti voidaan arvioida hiivasolujen kasvua perustuen lähi-infrapuna absorbanssista ja valon systemaattisesta sironnasta
+Tässä työssä esitellään menetelmä hiivasolujen kokojakaumien
+estimointiin lähi-infrapuna-absorbanssispektreistä
+Mie sirontateorian ja Markovin ketju Monte Carlo-menetelmän
+(MCMC) avulla. Työssä muodostetaan 
+malli, jossa sironta integroidaan
+hiukkaskokojakauman yli, mitatun spektrin ennustamiseksi. 
+MCMC-menetelmällä estimoidaan mallin parametreja ja niiden 
+epävarmuutta.
 
-Nykyään isommassa ja isommassa roolissa on mittausnopeus ja sen käsittely. Myös paremmista teknologioista on tullut halvempia ja tarkempia vuosi vuodelta
+Menetelmää arvioidaan synteettisillä spektreillä ja sovelletaan
+käymisprosessin aikana mitattuihin spektreihin. Synteettiset 
+testit osoittavat, että parametrien palautuminen riippuu niiden 
+identifioitavuudesta. Suurempien hiukkaskokojen estimointi on 
+epävarmempaa, sillä spektrit erottavat parametrien arvoja heikommin
+toisistaan. Mitattujen spektrien kohdalla Mie-mallin sovituksia
+verrataan empiiriseen perusviivakorjaukseen, ja raakaspektrejä 
+verrataan ei-negatiivisiksi käsiteltyihin spektreihin. Vertailu
+osoittaa, että esikäsittely vaikuttaa estimoituihin parametreihin.
+Hyvä spektrisovitus ei myöskään yksin takaa, että hiukkaskokojakauma
+olisi yksikäsitteisesti määritettävissä.
 
+Tulokset osoittavat, että Mie-teoriaan perustuva bayesilainen 
+mallinnus tarjoaa mahdollisuuden estimoida hiivasolujen kokojakaumia
+lähi-infrapunadatan sironnan perusteella. Posterioriepävarmuuteen ja parametrien
+identifioitavuuteen on kuitenkin kiinnitettävä huomiota tuloksia 
+tulkittaessa. Menetelmän luotettavuus käymisprosessin muutosten 
+arvioinnissa edellyttää vielä jatkovalidointia riippumattomilla 
+hiukkaskokomittauksilla.
 \end{spacing}
 \end{otherlanguage}
 \clearpage % This command will start the next section from the new page
